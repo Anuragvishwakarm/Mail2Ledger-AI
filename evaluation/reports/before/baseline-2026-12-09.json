@@ -1,0 +1,2189 @@
+{
+  "label": "baseline-parseq",
+  "run_at": "2026-12-09 09:03",
+  "ocr_engine": "OnnxTR fast_base + parseq",
+  "extraction_version": 1,
+  "machine": {
+    "system": "Linux 6.18.44-fc-v1422",
+    "cpu": "x86_64",
+    "cpus": 4,
+    "python": "3.13.18"
+  },
+  "model_load_seconds": 1.8,
+  "total_seconds": 47.9,
+  "peak_ram_mb": 1831.7,
+  "summary": {
+    "CA/en digital_pdf": {
+      "files": 2,
+      "cer": 0.0,
+      "word_recall": 1.0,
+      "accent_word_recall": null,
+      "must_read": "11/11",
+      "fields": "12/22",
+      "seconds_per_page": 0.02
+    },
+    "CA/en scan_jpg": {
+      "files": 2,
+      "cer": 0.0201,
+      "word_recall": 0.9901,
+      "accent_word_recall": null,
+      "must_read": "11/11",
+      "fields": "12/22",
+      "seconds_per_page": 2.455
+    },
+    "CA/en scan_pdf": {
+      "files": 2,
+      "cer": 0.0152,
+      "word_recall": 0.9951,
+      "accent_word_recall": null,
+      "must_read": "11/11",
+      "fields": "12/22",
+      "seconds_per_page": 2.785
+    },
+    "DE/de digital_pdf": {
+      "files": 1,
+      "cer": 0.0,
+      "word_recall": 1.0,
+      "accent_word_recall": 1.0,
+      "must_read": "15/15",
+      "fields": "2/12",
+      "seconds_per_page": 0.03
+    },
+    "DE/de photo_jpg": {
+      "files": 1,
+      "cer": 0.082,
+      "word_recall": 0.8538,
+      "accent_word_recall": 0.0,
+      "must_read": "7/15",
+      "fields": "1/12",
+      "seconds_per_page": 3.4
+    },
+    "DE/de scan_jpg": {
+      "files": 1,
+      "cer": 0.0192,
+      "word_recall": 0.8692,
+      "accent_word_recall": 0.0,
+      "must_read": "7/15",
+      "fields": "1/12",
+      "seconds_per_page": 3.54
+    },
+    "DE/de scan_pdf": {
+      "files": 1,
+      "cer": 0.0852,
+      "word_recall": 0.8692,
+      "accent_word_recall": 0.0,
+      "must_read": "7/15",
+      "fields": "1/12",
+      "seconds_per_page": 3.78
+    },
+    "FR/fr digital_pdf": {
+      "files": 1,
+      "cer": 0.0,
+      "word_recall": 1.0,
+      "accent_word_recall": 1.0,
+      "must_read": "11/11",
+      "fields": "-",
+      "seconds_per_page": 0.02
+    },
+    "FR/fr scan_jpg": {
+      "files": 1,
+      "cer": 0.0236,
+      "word_recall": 0.9619,
+      "accent_word_recall": 0.9286,
+      "must_read": "10/11",
+      "fields": "-",
+      "seconds_per_page": 2.94
+    },
+    "FR/fr scan_pdf": {
+      "files": 1,
+      "cer": 0.0147,
+      "word_recall": 0.9714,
+      "accent_word_recall": 0.9286,
+      "must_read": "10/11",
+      "fields": "-",
+      "seconds_per_page": 3.35
+    },
+    "GB/en digital_pdf": {
+      "files": 1,
+      "cer": 0.0,
+      "word_recall": 1.0,
+      "accent_word_recall": null,
+      "must_read": "7/7",
+      "fields": "6/11",
+      "seconds_per_page": 0.1
+    },
+    "GB/en photo_jpg": {
+      "files": 1,
+      "cer": 0.0091,
+      "word_recall": 1.0,
+      "accent_word_recall": null,
+      "must_read": "7/7",
+      "fields": "6/11",
+      "seconds_per_page": 3.31
+    },
+    "GB/en scan_jpg": {
+      "files": 1,
+      "cer": 0.0091,
+      "word_recall": 0.9839,
+      "accent_word_recall": null,
+      "must_read": "7/7",
+      "fields": "6/11",
+      "seconds_per_page": 3.34
+    },
+    "GB/en scan_pdf": {
+      "files": 1,
+      "cer": 0.0183,
+      "word_recall": 0.9758,
+      "accent_word_recall": null,
+      "must_read": "7/7",
+      "fields": "6/11",
+      "seconds_per_page": 3.49
+    },
+    "IN/en digital_pdf": {
+      "files": 3,
+      "cer": null,
+      "word_recall": null,
+      "accent_word_recall": null,
+      "must_read": "9/9",
+      "fields": "30/30",
+      "seconds_per_page": 0.03
+    },
+    "IN/en scan_jpg": {
+      "files": 1,
+      "cer": null,
+      "word_recall": null,
+      "accent_word_recall": null,
+      "must_read": "3/3",
+      "fields": "11/11",
+      "seconds_per_page": 3.66
+    },
+    "IN/en scan_pdf": {
+      "files": 1,
+      "cer": null,
+      "word_recall": null,
+      "accent_word_recall": null,
+      "must_read": "3/3",
+      "fields": "11/11",
+      "seconds_per_page": 2.9
+    }
+  },
+  "results": {
+    "ca/ca-bc-invoice-scan.jpg": {
+      "kind": "scan_jpg",
+      "language": "en",
+      "country": "CA",
+      "purpose": [
+        "ocr",
+        "extraction"
+      ],
+      "pages": 1,
+      "seconds": 2.68,
+      "seconds_per_page": 2.68,
+      "must_read": {
+        "found": 6,
+        "total": 6,
+        "missing": []
+      },
+      "cer": 0.0256,
+      "word_recall": 0.9902,
+      "accent_word_recall": null,
+      "mean_word_confidence": 0.998,
+      "fields": {
+        "number": {
+          "expected": "CCO-10477",
+          "found": "CCO-10477",
+          "ok": true
+        },
+        "date": {
+          "expected": "2026-12-05",
+          "found": "2026-12-05",
+          "ok": true
+        },
+        "seller_name": {
+          "expected": "Cedar Coast Office Supply Inc. (SAMPLE)",
+          "found": "Cedar Coast Office Supply Inc. (SAMPLE)",
+          "ok": true
+        },
+        "buyer_name": {
+          "expected": "Maple Ridge Accounting Ltd. (SAMPLE)",
+          "found": "Maple Ridge Accounting Ltd. (SAMPLE)",
+          "ok": true
+        },
+        "seller_tax_id": {
+          "expected": "718452931RT0001",
+          "found": null,
+          "ok": false
+        },
+        "subtotal": {
+          "expected": 343.48,
+          "found": 343.48,
+          "ok": true
+        },
+        "total": {
+          "expected": 384.69,
+          "found": null,
+          "ok": false
+        },
+        "currency": {
+          "expected": "CAD",
+          "found": "USD",
+          "ok": false
+        },
+        "tax_total": {
+          "expected": 41.21,
+          "found": null,
+          "ok": false
+        },
+        "tax_lines": {
+          "expected": 2,
+          "found": 0,
+          "ok": false
+        },
+        "line_items": {
+          "expected": 2,
+          "found": 2,
+          "ok": true
+        }
+      },
+      "fields_ok": 6,
+      "fields_total": 11,
+      "tax_ids": {
+        "seller_tax_id": {
+          "expected": "718452931RT0001",
+          "read": null,
+          "read_ok": false,
+          "expected_status": {
+            "type": "CA_BN",
+            "format": true,
+            "checksum": true,
+            "official": "not_checked"
+          },
+          "read_status": null
+        }
+      }
+    },
+    "ca/ca-bc-invoice-scan.pdf": {
+      "kind": "scan_pdf",
+      "language": "en",
+      "country": "CA",
+      "purpose": [
+        "ocr",
+        "extraction"
+      ],
+      "pages": 1,
+      "seconds": 3.01,
+      "seconds_per_page": 3.01,
+      "must_read": {
+        "found": 6,
+        "total": 6,
+        "missing": []
+      },
+      "cer": 0.0208,
+      "word_recall": 0.9902,
+      "accent_word_recall": null,
+      "mean_word_confidence": 0.999,
+      "fields": {
+        "number": {
+          "expected": "CCO-10477",
+          "found": "CCO-10477",
+          "ok": true
+        },
+        "date": {
+          "expected": "2026-12-05",
+          "found": "2026-12-05",
+          "ok": true
+        },
+        "seller_name": {
+          "expected": "Cedar Coast Office Supply Inc. (SAMPLE)",
+          "found": "Cedar Coast Office Supply Inc. (SAMPLE)",
+          "ok": true
+        },
+        "buyer_name": {
+          "expected": "Maple Ridge Accounting Ltd. (SAMPLE)",
+          "found": "Maple Ridge Accounting Ltd. (SAMPLE)",
+          "ok": true
+        },
+        "seller_tax_id": {
+          "expected": "718452931RT0001",
+          "found": null,
+          "ok": false
+        },
+        "subtotal": {
+          "expected": 343.48,
+          "found": 343.48,
+          "ok": true
+        },
+        "total": {
+          "expected": 384.69,
+          "found": null,
+          "ok": false
+        },
+        "currency": {
+          "expected": "CAD",
+          "found": "USD",
+          "ok": false
+        },
+        "tax_total": {
+          "expected": 41.21,
+          "found": null,
+          "ok": false
+        },
+        "tax_lines": {
+          "expected": 2,
+          "found": 0,
+          "ok": false
+        },
+        "line_items": {
+          "expected": 2,
+          "found": 2,
+          "ok": true
+        }
+      },
+      "fields_ok": 6,
+      "fields_total": 11,
+      "tax_ids": {
+        "seller_tax_id": {
+          "expected": "718452931RT0001",
+          "read": null,
+          "read_ok": false,
+          "expected_status": {
+            "type": "CA_BN",
+            "format": true,
+            "checksum": true,
+            "official": "not_checked"
+          },
+          "read_status": null
+        }
+      }
+    },
+    "ca/ca-bc-invoice.pdf": {
+      "kind": "digital_pdf",
+      "language": "en",
+      "country": "CA",
+      "purpose": [
+        "ocr",
+        "extraction"
+      ],
+      "pages": 1,
+      "seconds": 0.02,
+      "seconds_per_page": 0.02,
+      "must_read": {
+        "found": 6,
+        "total": 6,
+        "missing": []
+      },
+      "cer": 0.0,
+      "word_recall": 1.0,
+      "accent_word_recall": null,
+      "fields": {
+        "number": {
+          "expected": "CCO-10477",
+          "found": "CCO-10477",
+          "ok": true
+        },
+        "date": {
+          "expected": "2026-12-05",
+          "found": "2026-12-05",
+          "ok": true
+        },
+        "seller_name": {
+          "expected": "Cedar Coast Office Supply Inc. (SAMPLE)",
+          "found": "Cedar Coast Office Supply Inc. (SAMPLE)",
+          "ok": true
+        },
+        "buyer_name": {
+          "expected": "Maple Ridge Accounting Ltd. (SAMPLE)",
+          "found": "Maple Ridge Accounting Ltd. (SAMPLE)",
+          "ok": true
+        },
+        "seller_tax_id": {
+          "expected": "718452931RT0001",
+          "found": null,
+          "ok": false
+        },
+        "subtotal": {
+          "expected": 343.48,
+          "found": 343.48,
+          "ok": true
+        },
+        "total": {
+          "expected": 384.69,
+          "found": null,
+          "ok": false
+        },
+        "currency": {
+          "expected": "CAD",
+          "found": "USD",
+          "ok": false
+        },
+        "tax_total": {
+          "expected": 41.21,
+          "found": null,
+          "ok": false
+        },
+        "tax_lines": {
+          "expected": 2,
+          "found": 0,
+          "ok": false
+        },
+        "line_items": {
+          "expected": 2,
+          "found": 2,
+          "ok": true
+        }
+      },
+      "fields_ok": 6,
+      "fields_total": 11,
+      "tax_ids": {
+        "seller_tax_id": {
+          "expected": "718452931RT0001",
+          "read": null,
+          "read_ok": false,
+          "expected_status": {
+            "type": "CA_BN",
+            "format": true,
+            "checksum": true,
+            "official": "not_checked"
+          },
+          "read_status": null
+        }
+      }
+    },
+    "ca/ca-on-invoice-scan.jpg": {
+      "kind": "scan_jpg",
+      "language": "en",
+      "country": "CA",
+      "purpose": [
+        "ocr",
+        "extraction"
+      ],
+      "pages": 1,
+      "seconds": 2.23,
+      "seconds_per_page": 2.23,
+      "must_read": {
+        "found": 5,
+        "total": 5,
+        "missing": []
+      },
+      "cer": 0.0145,
+      "word_recall": 0.99,
+      "accent_word_recall": null,
+      "mean_word_confidence": 0.998,
+      "fields": {
+        "number": {
+          "expected": "GL-2026-311",
+          "found": "GL-2026-311",
+          "ok": true
+        },
+        "date": {
+          "expected": "2026-12-05",
+          "found": "2026-12-05",
+          "ok": true
+        },
+        "seller_name": {
+          "expected": "Great Lakes IT Services Inc. (SAMPLE)",
+          "found": "Great Lakes IT Services Inc. (SAMPLE)",
+          "ok": true
+        },
+        "buyer_name": {
+          "expected": "Northern Pine Retail Corp. (SAMPLE)",
+          "found": "Northern Pine Retail Corp. (SAMPLE)",
+          "ok": true
+        },
+        "seller_tax_id": {
+          "expected": "802133744RT0001",
+          "found": null,
+          "ok": false
+        },
+        "subtotal": {
+          "expected": 1650.0,
+          "found": 1650.0,
+          "ok": true
+        },
+        "total": {
+          "expected": 1864.5,
+          "found": null,
+          "ok": false
+        },
+        "currency": {
+          "expected": "CAD",
+          "found": "USD",
+          "ok": false
+        },
+        "tax_total": {
+          "expected": 214.5,
+          "found": null,
+          "ok": false
+        },
+        "tax_lines": {
+          "expected": 1,
+          "found": 0,
+          "ok": false
+        },
+        "line_items": {
+          "expected": 2,
+          "found": 2,
+          "ok": true
+        }
+      },
+      "fields_ok": 6,
+      "fields_total": 11,
+      "tax_ids": {
+        "seller_tax_id": {
+          "expected": "802133744RT0001",
+          "read": null,
+          "read_ok": false,
+          "expected_status": {
+            "type": "CA_BN",
+            "format": true,
+            "checksum": true,
+            "official": "not_checked"
+          },
+          "read_status": null
+        }
+      }
+    },
+    "ca/ca-on-invoice-scan.pdf": {
+      "kind": "scan_pdf",
+      "language": "en",
+      "country": "CA",
+      "purpose": [
+        "ocr",
+        "extraction"
+      ],
+      "pages": 1,
+      "seconds": 2.56,
+      "seconds_per_page": 2.56,
+      "must_read": {
+        "found": 5,
+        "total": 5,
+        "missing": []
+      },
+      "cer": 0.0097,
+      "word_recall": 1.0,
+      "accent_word_recall": null,
+      "mean_word_confidence": 0.999,
+      "fields": {
+        "number": {
+          "expected": "GL-2026-311",
+          "found": "GL-2026-311",
+          "ok": true
+        },
+        "date": {
+          "expected": "2026-12-05",
+          "found": "2026-12-05",
+          "ok": true
+        },
+        "seller_name": {
+          "expected": "Great Lakes IT Services Inc. (SAMPLE)",
+          "found": "Great Lakes IT Services Inc. (SAMPLE)",
+          "ok": true
+        },
+        "buyer_name": {
+          "expected": "Northern Pine Retail Corp. (SAMPLE)",
+          "found": "Northern Pine Retail Corp. (SAMPLE)",
+          "ok": true
+        },
+        "seller_tax_id": {
+          "expected": "802133744RT0001",
+          "found": null,
+          "ok": false
+        },
+        "subtotal": {
+          "expected": 1650.0,
+          "found": 1650.0,
+          "ok": true
+        },
+        "total": {
+          "expected": 1864.5,
+          "found": null,
+          "ok": false
+        },
+        "currency": {
+          "expected": "CAD",
+          "found": "USD",
+          "ok": false
+        },
+        "tax_total": {
+          "expected": 214.5,
+          "found": null,
+          "ok": false
+        },
+        "tax_lines": {
+          "expected": 1,
+          "found": 0,
+          "ok": false
+        },
+        "line_items": {
+          "expected": 2,
+          "found": 2,
+          "ok": true
+        }
+      },
+      "fields_ok": 6,
+      "fields_total": 11,
+      "tax_ids": {
+        "seller_tax_id": {
+          "expected": "802133744RT0001",
+          "read": null,
+          "read_ok": false,
+          "expected_status": {
+            "type": "CA_BN",
+            "format": true,
+            "checksum": true,
+            "official": "not_checked"
+          },
+          "read_status": null
+        }
+      }
+    },
+    "ca/ca-on-invoice.pdf": {
+      "kind": "digital_pdf",
+      "language": "en",
+      "country": "CA",
+      "purpose": [
+        "ocr",
+        "extraction"
+      ],
+      "pages": 1,
+      "seconds": 0.02,
+      "seconds_per_page": 0.02,
+      "must_read": {
+        "found": 5,
+        "total": 5,
+        "missing": []
+      },
+      "cer": 0.0,
+      "word_recall": 1.0,
+      "accent_word_recall": null,
+      "fields": {
+        "number": {
+          "expected": "GL-2026-311",
+          "found": "GL-2026-311",
+          "ok": true
+        },
+        "date": {
+          "expected": "2026-12-05",
+          "found": "2026-12-05",
+          "ok": true
+        },
+        "seller_name": {
+          "expected": "Great Lakes IT Services Inc. (SAMPLE)",
+          "found": "Great Lakes IT Services Inc. (SAMPLE)",
+          "ok": true
+        },
+        "buyer_name": {
+          "expected": "Northern Pine Retail Corp. (SAMPLE)",
+          "found": "Northern Pine Retail Corp. (SAMPLE)",
+          "ok": true
+        },
+        "seller_tax_id": {
+          "expected": "802133744RT0001",
+          "found": null,
+          "ok": false
+        },
+        "subtotal": {
+          "expected": 1650.0,
+          "found": 1650.0,
+          "ok": true
+        },
+        "total": {
+          "expected": 1864.5,
+          "found": null,
+          "ok": false
+        },
+        "currency": {
+          "expected": "CAD",
+          "found": "USD",
+          "ok": false
+        },
+        "tax_total": {
+          "expected": 214.5,
+          "found": null,
+          "ok": false
+        },
+        "tax_lines": {
+          "expected": 1,
+          "found": 0,
+          "ok": false
+        },
+        "line_items": {
+          "expected": 2,
+          "found": 2,
+          "ok": true
+        }
+      },
+      "fields_ok": 6,
+      "fields_total": 11,
+      "tax_ids": {
+        "seller_tax_id": {
+          "expected": "802133744RT0001",
+          "read": null,
+          "read_ok": false,
+          "expected_status": {
+            "type": "CA_BN",
+            "format": true,
+            "checksum": true,
+            "official": "not_checked"
+          },
+          "read_status": null
+        }
+      }
+    },
+    "de/de-rechnung-photo.jpg": {
+      "kind": "photo_jpg",
+      "language": "de",
+      "country": "DE",
+      "purpose": [
+        "ocr",
+        "extraction"
+      ],
+      "pages": 1,
+      "seconds": 3.4,
+      "seconds_per_page": 3.4,
+      "must_read": {
+        "found": 7,
+        "total": 15,
+        "missing": [
+          "Fälligkeitsdatum",
+          "Bürobedarf",
+          "Schäfer",
+          "Söhne",
+          "Hauptstraße",
+          "München",
+          "Buchführung",
+          "Stück"
+        ]
+      },
+      "cer": 0.082,
+      "word_recall": 0.8538,
+      "accent_word_recall": 0.0,
+      "mean_word_confidence": 0.998,
+      "fields": {
+        "number": {
+          "expected": "RE-2026-1042",
+          "found": null,
+          "ok": false
+        },
+        "date": {
+          "expected": "2026-12-05",
+          "found": null,
+          "ok": false
+        },
+        "seller_name": {
+          "expected": "Bergmann Bürobedarf GmbH (SAMPLE)",
+          "found": "Bergmann Burobedarf GmbH (SAMPLE) RECHNUNG",
+          "ok": false
+        },
+        "buyer_name": {
+          "expected": "Schäfer & Söhne Handels KG (SAMPLE)",
+          "found": null,
+          "ok": false
+        },
+        "seller_tax_id": {
+          "expected": "DE815472932",
+          "found": null,
+          "ok": false
+        },
+        "buyer_tax_id": {
+          "expected": "DE273604187",
+          "found": null,
+          "ok": false
+        },
+        "subtotal": {
+          "expected": 201.4,
+          "found": null,
+          "ok": false
+        },
+        "total": {
+          "expected": 234.88,
+          "found": null,
+          "ok": false
+        },
+        "currency": {
+          "expected": "EUR",
+          "found": "EUR",
+          "ok": true
+        },
+        "tax_total": {
+          "expected": 33.48,
+          "found": null,
+          "ok": false
+        },
+        "tax_lines": {
+          "expected": 2,
+          "found": 0,
+          "ok": false
+        },
+        "line_items": {
+          "expected": 3,
+          "found": 0,
+          "ok": false
+        }
+      },
+      "fields_ok": 1,
+      "fields_total": 12,
+      "tax_ids": {
+        "seller_tax_id": {
+          "expected": "DE815472932",
+          "read": null,
+          "read_ok": false,
+          "expected_status": {
+            "type": "DE_VAT",
+            "format": true,
+            "checksum": true,
+            "official": "not_checked"
+          },
+          "read_status": null
+        },
+        "buyer_tax_id": {
+          "expected": "DE273604187",
+          "read": null,
+          "read_ok": false,
+          "expected_status": {
+            "type": "DE_VAT",
+            "format": true,
+            "checksum": true,
+            "official": "not_checked"
+          },
+          "read_status": null
+        }
+      }
+    },
+    "de/de-rechnung-scan.jpg": {
+      "kind": "scan_jpg",
+      "language": "de",
+      "country": "DE",
+      "purpose": [
+        "ocr",
+        "extraction"
+      ],
+      "pages": 1,
+      "seconds": 3.54,
+      "seconds_per_page": 3.54,
+      "must_read": {
+        "found": 7,
+        "total": 15,
+        "missing": [
+          "Fälligkeitsdatum",
+          "Bürobedarf",
+          "Schäfer",
+          "Söhne",
+          "Hauptstraße",
+          "München",
+          "Buchführung",
+          "Stück"
+        ]
+      },
+      "cer": 0.0192,
+      "word_recall": 0.8692,
+      "accent_word_recall": 0.0,
+      "mean_word_confidence": 0.997,
+      "fields": {
+        "number": {
+          "expected": "RE-2026-1042",
+          "found": null,
+          "ok": false
+        },
+        "date": {
+          "expected": "2026-12-05",
+          "found": null,
+          "ok": false
+        },
+        "seller_name": {
+          "expected": "Bergmann Bürobedarf GmbH (SAMPLE)",
+          "found": "Bergmann Burobedarf GmbH (SAMPLE) RECHNUNG",
+          "ok": false
+        },
+        "buyer_name": {
+          "expected": "Schäfer & Söhne Handels KG (SAMPLE)",
+          "found": null,
+          "ok": false
+        },
+        "seller_tax_id": {
+          "expected": "DE815472932",
+          "found": null,
+          "ok": false
+        },
+        "buyer_tax_id": {
+          "expected": "DE273604187",
+          "found": null,
+          "ok": false
+        },
+        "subtotal": {
+          "expected": 201.4,
+          "found": null,
+          "ok": false
+        },
+        "total": {
+          "expected": 234.88,
+          "found": null,
+          "ok": false
+        },
+        "currency": {
+          "expected": "EUR",
+          "found": "EUR",
+          "ok": true
+        },
+        "tax_total": {
+          "expected": 33.48,
+          "found": null,
+          "ok": false
+        },
+        "tax_lines": {
+          "expected": 2,
+          "found": 0,
+          "ok": false
+        },
+        "line_items": {
+          "expected": 3,
+          "found": 0,
+          "ok": false
+        }
+      },
+      "fields_ok": 1,
+      "fields_total": 12,
+      "tax_ids": {
+        "seller_tax_id": {
+          "expected": "DE815472932",
+          "read": null,
+          "read_ok": false,
+          "expected_status": {
+            "type": "DE_VAT",
+            "format": true,
+            "checksum": true,
+            "official": "not_checked"
+          },
+          "read_status": null
+        },
+        "buyer_tax_id": {
+          "expected": "DE273604187",
+          "read": null,
+          "read_ok": false,
+          "expected_status": {
+            "type": "DE_VAT",
+            "format": true,
+            "checksum": true,
+            "official": "not_checked"
+          },
+          "read_status": null
+        }
+      }
+    },
+    "de/de-rechnung-scan.pdf": {
+      "kind": "scan_pdf",
+      "language": "de",
+      "country": "DE",
+      "purpose": [
+        "ocr",
+        "extraction"
+      ],
+      "pages": 1,
+      "seconds": 3.78,
+      "seconds_per_page": 3.78,
+      "must_read": {
+        "found": 7,
+        "total": 15,
+        "missing": [
+          "Fälligkeitsdatum",
+          "Bürobedarf",
+          "Schäfer",
+          "Söhne",
+          "Hauptstraße",
+          "München",
+          "Buchführung",
+          "Stück"
+        ]
+      },
+      "cer": 0.0852,
+      "word_recall": 0.8692,
+      "accent_word_recall": 0.0,
+      "mean_word_confidence": 0.996,
+      "fields": {
+        "number": {
+          "expected": "RE-2026-1042",
+          "found": null,
+          "ok": false
+        },
+        "date": {
+          "expected": "2026-12-05",
+          "found": null,
+          "ok": false
+        },
+        "seller_name": {
+          "expected": "Bergmann Bürobedarf GmbH (SAMPLE)",
+          "found": "Bergmann Burobedarf GmbH (SAMPLE) RECHNUNG",
+          "ok": false
+        },
+        "buyer_name": {
+          "expected": "Schäfer & Söhne Handels KG (SAMPLE)",
+          "found": null,
+          "ok": false
+        },
+        "seller_tax_id": {
+          "expected": "DE815472932",
+          "found": null,
+          "ok": false
+        },
+        "buyer_tax_id": {
+          "expected": "DE273604187",
+          "found": null,
+          "ok": false
+        },
+        "subtotal": {
+          "expected": 201.4,
+          "found": null,
+          "ok": false
+        },
+        "total": {
+          "expected": 234.88,
+          "found": null,
+          "ok": false
+        },
+        "currency": {
+          "expected": "EUR",
+          "found": "EUR",
+          "ok": true
+        },
+        "tax_total": {
+          "expected": 33.48,
+          "found": null,
+          "ok": false
+        },
+        "tax_lines": {
+          "expected": 2,
+          "found": 0,
+          "ok": false
+        },
+        "line_items": {
+          "expected": 3,
+          "found": 0,
+          "ok": false
+        }
+      },
+      "fields_ok": 1,
+      "fields_total": 12,
+      "tax_ids": {
+        "seller_tax_id": {
+          "expected": "DE815472932",
+          "read": null,
+          "read_ok": false,
+          "expected_status": {
+            "type": "DE_VAT",
+            "format": true,
+            "checksum": true,
+            "official": "not_checked"
+          },
+          "read_status": null
+        },
+        "buyer_tax_id": {
+          "expected": "DE273604187",
+          "read": null,
+          "read_ok": false,
+          "expected_status": {
+            "type": "DE_VAT",
+            "format": true,
+            "checksum": true,
+            "official": "not_checked"
+          },
+          "read_status": null
+        }
+      }
+    },
+    "de/de-rechnung.pdf": {
+      "kind": "digital_pdf",
+      "language": "de",
+      "country": "DE",
+      "purpose": [
+        "ocr",
+        "extraction"
+      ],
+      "pages": 1,
+      "seconds": 0.03,
+      "seconds_per_page": 0.03,
+      "must_read": {
+        "found": 15,
+        "total": 15,
+        "missing": []
+      },
+      "cer": 0.0,
+      "word_recall": 1.0,
+      "accent_word_recall": 1.0,
+      "fields": {
+        "number": {
+          "expected": "RE-2026-1042",
+          "found": null,
+          "ok": false
+        },
+        "date": {
+          "expected": "2026-12-05",
+          "found": null,
+          "ok": false
+        },
+        "seller_name": {
+          "expected": "Bergmann Bürobedarf GmbH (SAMPLE)",
+          "found": "Bergmann Bürobedarf GmbH (SAMPLE) RECHNUNG",
+          "ok": true
+        },
+        "buyer_name": {
+          "expected": "Schäfer & Söhne Handels KG (SAMPLE)",
+          "found": null,
+          "ok": false
+        },
+        "seller_tax_id": {
+          "expected": "DE815472932",
+          "found": null,
+          "ok": false
+        },
+        "buyer_tax_id": {
+          "expected": "DE273604187",
+          "found": null,
+          "ok": false
+        },
+        "subtotal": {
+          "expected": 201.4,
+          "found": null,
+          "ok": false
+        },
+        "total": {
+          "expected": 234.88,
+          "found": null,
+          "ok": false
+        },
+        "currency": {
+          "expected": "EUR",
+          "found": "EUR",
+          "ok": true
+        },
+        "tax_total": {
+          "expected": 33.48,
+          "found": null,
+          "ok": false
+        },
+        "tax_lines": {
+          "expected": 2,
+          "found": 0,
+          "ok": false
+        },
+        "line_items": {
+          "expected": 3,
+          "found": 0,
+          "ok": false
+        }
+      },
+      "fields_ok": 2,
+      "fields_total": 12,
+      "tax_ids": {
+        "seller_tax_id": {
+          "expected": "DE815472932",
+          "read": null,
+          "read_ok": false,
+          "expected_status": {
+            "type": "DE_VAT",
+            "format": true,
+            "checksum": true,
+            "official": "not_checked"
+          },
+          "read_status": null
+        },
+        "buyer_tax_id": {
+          "expected": "DE273604187",
+          "read": null,
+          "read_ok": false,
+          "expected_status": {
+            "type": "DE_VAT",
+            "format": true,
+            "checksum": true,
+            "official": "not_checked"
+          },
+          "read_status": null
+        }
+      }
+    },
+    "fr/fr-facture-scan.jpg": {
+      "kind": "scan_jpg",
+      "language": "fr",
+      "country": "FR",
+      "purpose": [
+        "ocr"
+      ],
+      "pages": 1,
+      "seconds": 2.94,
+      "seconds_per_page": 2.94,
+      "must_read": {
+        "found": 10,
+        "total": 11,
+        "missing": [
+          "œuvre"
+        ]
+      },
+      "cer": 0.0236,
+      "word_recall": 0.9619,
+      "accent_word_recall": 0.9286,
+      "mean_word_confidence": 0.997
+    },
+    "fr/fr-facture-scan.pdf": {
+      "kind": "scan_pdf",
+      "language": "fr",
+      "country": "FR",
+      "purpose": [
+        "ocr"
+      ],
+      "pages": 1,
+      "seconds": 3.35,
+      "seconds_per_page": 3.35,
+      "must_read": {
+        "found": 10,
+        "total": 11,
+        "missing": [
+          "œuvre"
+        ]
+      },
+      "cer": 0.0147,
+      "word_recall": 0.9714,
+      "accent_word_recall": 0.9286,
+      "mean_word_confidence": 0.996
+    },
+    "fr/fr-facture.pdf": {
+      "kind": "digital_pdf",
+      "language": "fr",
+      "country": "FR",
+      "purpose": [
+        "ocr"
+      ],
+      "pages": 1,
+      "seconds": 0.02,
+      "seconds_per_page": 0.02,
+      "must_read": {
+        "found": 11,
+        "total": 11,
+        "missing": []
+      },
+      "cer": 0.0,
+      "word_recall": 1.0,
+      "accent_word_recall": 1.0
+    },
+    "india/sample-payment-receipt.pdf": {
+      "kind": "digital_pdf",
+      "language": "en",
+      "country": "IN",
+      "purpose": [
+        "ocr",
+        "extraction"
+      ],
+      "pages": 1,
+      "seconds": 0.02,
+      "seconds_per_page": 0.02,
+      "must_read": {
+        "found": 3,
+        "total": 3,
+        "missing": []
+      },
+      "fields": {
+        "number": {
+          "expected": "SST/RCPT/0291",
+          "found": "SST/RCPT/0291",
+          "ok": true
+        },
+        "date": {
+          "expected": "2026-12-08",
+          "found": "2026-12-08",
+          "ok": true
+        },
+        "seller_name": {
+          "expected": "Sunrise Stationery Traders (SAMPLE)",
+          "found": "Sunrise Stationery Traders (SAMPLE)",
+          "ok": true
+        },
+        "seller_tax_id": {
+          "expected": "27AAKFS9876Q1Z2",
+          "found": "27AAKFS9876Q1Z2",
+          "ok": true
+        },
+        "buyer_tax_id": {
+          "expected": "27AABCD1234E1Z5",
+          "found": "27AABCD1234E1Z5",
+          "ok": true
+        },
+        "total": {
+          "expected": 18366.0,
+          "found": 18366.0,
+          "ok": true
+        },
+        "currency": {
+          "expected": "INR",
+          "found": "INR",
+          "ok": true
+        },
+        "line_items": {
+          "expected": 0,
+          "found": 0,
+          "ok": true
+        }
+      },
+      "fields_ok": 8,
+      "fields_total": 8,
+      "tax_ids": {
+        "seller_tax_id": {
+          "expected": "27AAKFS9876Q1Z2",
+          "read": "27AAKFS9876Q1Z2",
+          "read_ok": true,
+          "expected_status": {
+            "type": "IN_GSTIN",
+            "format": true,
+            "checksum": false,
+            "official": "not_checked"
+          },
+          "read_status": {
+            "type": "IN_GSTIN",
+            "format": true,
+            "checksum": false,
+            "official": "not_checked"
+          }
+        },
+        "buyer_tax_id": {
+          "expected": "27AABCD1234E1Z5",
+          "read": "27AABCD1234E1Z5",
+          "read_ok": true,
+          "expected_status": {
+            "type": "IN_GSTIN",
+            "format": true,
+            "checksum": false,
+            "official": "not_checked"
+          },
+          "read_status": {
+            "type": "IN_GSTIN",
+            "format": true,
+            "checksum": false,
+            "official": "not_checked"
+          }
+        }
+      }
+    },
+    "india/sample-purchase-invoice.pdf": {
+      "kind": "digital_pdf",
+      "language": "en",
+      "country": "IN",
+      "purpose": [
+        "ocr",
+        "extraction"
+      ],
+      "pages": 1,
+      "seconds": 0.04,
+      "seconds_per_page": 0.04,
+      "must_read": {
+        "found": 3,
+        "total": 3,
+        "missing": []
+      },
+      "fields": {
+        "number": {
+          "expected": "SST/2026-27/0418",
+          "found": "SST/2026-27/0418",
+          "ok": true
+        },
+        "date": {
+          "expected": "2026-12-05",
+          "found": "2026-12-05",
+          "ok": true
+        },
+        "seller_name": {
+          "expected": "Sunrise Stationery Traders (SAMPLE)",
+          "found": "Sunrise Stationery Traders (SAMPLE)",
+          "ok": true
+        },
+        "seller_tax_id": {
+          "expected": "27AAKFS9876Q1Z2",
+          "found": "27AAKFS9876Q1Z2",
+          "ok": true
+        },
+        "buyer_tax_id": {
+          "expected": "27AABCD1234E1Z5",
+          "found": "27AABCD1234E1Z5",
+          "ok": true
+        },
+        "subtotal": {
+          "expected": 16200.0,
+          "found": 16200.0,
+          "ok": true
+        },
+        "total": {
+          "expected": 18366.0,
+          "found": 18366.0,
+          "ok": true
+        },
+        "currency": {
+          "expected": "INR",
+          "found": "INR",
+          "ok": true
+        },
+        "tax_total": {
+          "expected": 2166.0,
+          "found": 2166.0,
+          "ok": true
+        },
+        "tax_lines": {
+          "expected": 2,
+          "found": 2,
+          "ok": true
+        },
+        "line_items": {
+          "expected": 3,
+          "found": 3,
+          "ok": true
+        }
+      },
+      "fields_ok": 11,
+      "fields_total": 11,
+      "tax_ids": {
+        "seller_tax_id": {
+          "expected": "27AAKFS9876Q1Z2",
+          "read": "27AAKFS9876Q1Z2",
+          "read_ok": true,
+          "expected_status": {
+            "type": "IN_GSTIN",
+            "format": true,
+            "checksum": false,
+            "official": "not_checked"
+          },
+          "read_status": {
+            "type": "IN_GSTIN",
+            "format": true,
+            "checksum": false,
+            "official": "not_checked"
+          }
+        },
+        "buyer_tax_id": {
+          "expected": "27AABCD1234E1Z5",
+          "read": "27AABCD1234E1Z5",
+          "read_ok": true,
+          "expected_status": {
+            "type": "IN_GSTIN",
+            "format": true,
+            "checksum": false,
+            "official": "not_checked"
+          },
+          "read_status": {
+            "type": "IN_GSTIN",
+            "format": true,
+            "checksum": false,
+            "official": "not_checked"
+          }
+        }
+      }
+    },
+    "india/sample-sales-invoice.pdf": {
+      "kind": "digital_pdf",
+      "language": "en",
+      "country": "IN",
+      "purpose": [
+        "ocr",
+        "extraction"
+      ],
+      "pages": 1,
+      "seconds": 0.03,
+      "seconds_per_page": 0.03,
+      "must_read": {
+        "found": 3,
+        "total": 3,
+        "missing": []
+      },
+      "fields": {
+        "number": {
+          "expected": "DLP/INV/2026/1107",
+          "found": "DLP/INV/2026/1107",
+          "ok": true
+        },
+        "date": {
+          "expected": "2026-12-01",
+          "found": "2026-12-01",
+          "ok": true
+        },
+        "seller_name": {
+          "expected": "Demo Ledger Pvt Ltd",
+          "found": "Demo Ledger Pvt Ltd",
+          "ok": true
+        },
+        "seller_tax_id": {
+          "expected": "27AABCD1234E1Z5",
+          "found": "27AABCD1234E1Z5",
+          "ok": true
+        },
+        "buyer_tax_id": {
+          "expected": "29AAQFB4321K1Z8",
+          "found": "29AAQFB4321K1Z8",
+          "ok": true
+        },
+        "subtotal": {
+          "expected": 23000.0,
+          "found": 23000.0,
+          "ok": true
+        },
+        "total": {
+          "expected": 27140.0,
+          "found": 27140.0,
+          "ok": true
+        },
+        "currency": {
+          "expected": "INR",
+          "found": "INR",
+          "ok": true
+        },
+        "tax_total": {
+          "expected": 4140.0,
+          "found": 4140.0,
+          "ok": true
+        },
+        "tax_lines": {
+          "expected": 1,
+          "found": 1,
+          "ok": true
+        },
+        "line_items": {
+          "expected": 2,
+          "found": 2,
+          "ok": true
+        }
+      },
+      "fields_ok": 11,
+      "fields_total": 11,
+      "tax_ids": {
+        "seller_tax_id": {
+          "expected": "27AABCD1234E1Z5",
+          "read": "27AABCD1234E1Z5",
+          "read_ok": true,
+          "expected_status": {
+            "type": "IN_GSTIN",
+            "format": true,
+            "checksum": false,
+            "official": "not_checked"
+          },
+          "read_status": {
+            "type": "IN_GSTIN",
+            "format": true,
+            "checksum": false,
+            "official": "not_checked"
+          }
+        },
+        "buyer_tax_id": {
+          "expected": "29AAQFB4321K1Z8",
+          "read": "29AAQFB4321K1Z8",
+          "read_ok": true,
+          "expected_status": {
+            "type": "IN_GSTIN",
+            "format": true,
+            "checksum": false,
+            "official": "not_checked"
+          },
+          "read_status": {
+            "type": "IN_GSTIN",
+            "format": true,
+            "checksum": false,
+            "official": "not_checked"
+          }
+        }
+      }
+    },
+    "india/sample-scanned-invoice.jpg": {
+      "kind": "scan_jpg",
+      "language": "en",
+      "country": "IN",
+      "purpose": [
+        "ocr",
+        "extraction"
+      ],
+      "pages": 1,
+      "seconds": 3.66,
+      "seconds_per_page": 3.66,
+      "must_read": {
+        "found": 3,
+        "total": 3,
+        "missing": []
+      },
+      "mean_word_confidence": 0.997,
+      "fields": {
+        "number": {
+          "expected": "GPH-2026-0733",
+          "found": "GPH-2026-0733",
+          "ok": true
+        },
+        "date": {
+          "expected": "2026-12-03",
+          "found": "2026-12-03",
+          "ok": true
+        },
+        "seller_name": {
+          "expected": "Greenleaf Print House (SAMPLE)",
+          "found": "Greenleaf Print House (SAMPLE)",
+          "ok": true
+        },
+        "seller_tax_id": {
+          "expected": "27AAGFG5555P1Z9",
+          "found": "27AAGFG5555P1Z9",
+          "ok": true
+        },
+        "buyer_tax_id": {
+          "expected": "27AABCD1234E1Z5",
+          "found": "27AABCD1234E1Z5",
+          "ok": true
+        },
+        "subtotal": {
+          "expected": 5150.0,
+          "found": 5150.0,
+          "ok": true
+        },
+        "total": {
+          "expected": 6077.0,
+          "found": 6077.0,
+          "ok": true
+        },
+        "currency": {
+          "expected": "INR",
+          "found": "INR",
+          "ok": true
+        },
+        "tax_total": {
+          "expected": 927.0,
+          "found": 927.0,
+          "ok": true
+        },
+        "tax_lines": {
+          "expected": 2,
+          "found": 2,
+          "ok": true
+        },
+        "line_items": {
+          "expected": 2,
+          "found": 2,
+          "ok": true
+        }
+      },
+      "fields_ok": 11,
+      "fields_total": 11,
+      "tax_ids": {
+        "seller_tax_id": {
+          "expected": "27AAGFG5555P1Z9",
+          "read": "27AAGFG5555P1Z9",
+          "read_ok": true,
+          "expected_status": {
+            "type": "IN_GSTIN",
+            "format": true,
+            "checksum": false,
+            "official": "not_checked"
+          },
+          "read_status": {
+            "type": "IN_GSTIN",
+            "format": true,
+            "checksum": false,
+            "official": "not_checked"
+          }
+        },
+        "buyer_tax_id": {
+          "expected": "27AABCD1234E1Z5",
+          "read": "27AABCD1234E1Z5",
+          "read_ok": true,
+          "expected_status": {
+            "type": "IN_GSTIN",
+            "format": true,
+            "checksum": false,
+            "official": "not_checked"
+          },
+          "read_status": {
+            "type": "IN_GSTIN",
+            "format": true,
+            "checksum": false,
+            "official": "not_checked"
+          }
+        }
+      }
+    },
+    "india/sample-scanned-invoice.pdf": {
+      "kind": "scan_pdf",
+      "language": "en",
+      "country": "IN",
+      "purpose": [
+        "ocr",
+        "extraction"
+      ],
+      "pages": 1,
+      "seconds": 2.9,
+      "seconds_per_page": 2.9,
+      "must_read": {
+        "found": 3,
+        "total": 3,
+        "missing": []
+      },
+      "mean_word_confidence": 0.993,
+      "fields": {
+        "number": {
+          "expected": "GPH-2026-0733",
+          "found": "GPH-2026-0733",
+          "ok": true
+        },
+        "date": {
+          "expected": "2026-12-03",
+          "found": "2026-12-03",
+          "ok": true
+        },
+        "seller_name": {
+          "expected": "Greenleaf Print House (SAMPLE)",
+          "found": "Greenleaf Print House (SAMPLE)",
+          "ok": true
+        },
+        "seller_tax_id": {
+          "expected": "27AAGFG5555P1Z9",
+          "found": "27AAGFG5555P1Z9",
+          "ok": true
+        },
+        "buyer_tax_id": {
+          "expected": "27AABCD1234E1Z5",
+          "found": "27AABCD1234E1Z5",
+          "ok": true
+        },
+        "subtotal": {
+          "expected": 5150.0,
+          "found": 5150.0,
+          "ok": true
+        },
+        "total": {
+          "expected": 6077.0,
+          "found": 6077.0,
+          "ok": true
+        },
+        "currency": {
+          "expected": "INR",
+          "found": "INR",
+          "ok": true
+        },
+        "tax_total": {
+          "expected": 927.0,
+          "found": 927.0,
+          "ok": true
+        },
+        "tax_lines": {
+          "expected": 2,
+          "found": 2,
+          "ok": true
+        },
+        "line_items": {
+          "expected": 2,
+          "found": 2,
+          "ok": true
+        }
+      },
+      "fields_ok": 11,
+      "fields_total": 11,
+      "tax_ids": {
+        "seller_tax_id": {
+          "expected": "27AAGFG5555P1Z9",
+          "read": "27AAGFG5555P1Z9",
+          "read_ok": true,
+          "expected_status": {
+            "type": "IN_GSTIN",
+            "format": true,
+            "checksum": false,
+            "official": "not_checked"
+          },
+          "read_status": {
+            "type": "IN_GSTIN",
+            "format": true,
+            "checksum": false,
+            "official": "not_checked"
+          }
+        },
+        "buyer_tax_id": {
+          "expected": "27AABCD1234E1Z5",
+          "read": "27AABCD1234E1Z5",
+          "read_ok": true,
+          "expected_status": {
+            "type": "IN_GSTIN",
+            "format": true,
+            "checksum": false,
+            "official": "not_checked"
+          },
+          "read_status": {
+            "type": "IN_GSTIN",
+            "format": true,
+            "checksum": false,
+            "official": "not_checked"
+          }
+        }
+      }
+    },
+    "uk/uk-vat-invoice-photo.jpg": {
+      "kind": "photo_jpg",
+      "language": "en",
+      "country": "GB",
+      "purpose": [
+        "ocr",
+        "extraction"
+      ],
+      "pages": 1,
+      "seconds": 3.31,
+      "seconds_per_page": 3.31,
+      "must_read": {
+        "found": 7,
+        "total": 7,
+        "missing": []
+      },
+      "cer": 0.0091,
+      "word_recall": 1.0,
+      "accent_word_recall": null,
+      "mean_word_confidence": 0.996,
+      "fields": {
+        "number": {
+          "expected": "TOS-58213",
+          "found": "TOS-58213",
+          "ok": true
+        },
+        "date": {
+          "expected": "2026-12-05",
+          "found": "2026-12-05",
+          "ok": true
+        },
+        "seller_name": {
+          "expected": "Thistle & Oak Supplies Ltd (SAMPLE)",
+          "found": "Thistle & Oak Supplies Ltd (SAMPLE) VAT",
+          "ok": true
+        },
+        "buyer_name": {
+          "expected": "Harbourview Consulting Ltd (SAMPLE)",
+          "found": "Harbourview Consulting Ltd (SAMPLE)",
+          "ok": true
+        },
+        "seller_tax_id": {
+          "expected": "GB482917318",
+          "found": null,
+          "ok": false
+        },
+        "subtotal": {
+          "expected": 473.0,
+          "found": 473.0,
+          "ok": true
+        },
+        "total": {
+          "expected": 554.85,
+          "found": null,
+          "ok": false
+        },
+        "currency": {
+          "expected": "GBP",
+          "found": "INR",
+          "ok": false
+        },
+        "tax_total": {
+          "expected": 81.85,
+          "found": null,
+          "ok": false
+        },
+        "tax_lines": {
+          "expected": 2,
+          "found": 0,
+          "ok": false
+        },
+        "line_items": {
+          "expected": 3,
+          "found": 3,
+          "ok": true
+        }
+      },
+      "fields_ok": 6,
+      "fields_total": 11,
+      "tax_ids": {
+        "seller_tax_id": {
+          "expected": "GB482917318",
+          "read": null,
+          "read_ok": false,
+          "expected_status": {
+            "type": "GB_VAT",
+            "format": true,
+            "checksum": true,
+            "official": "not_checked"
+          },
+          "read_status": null
+        }
+      }
+    },
+    "uk/uk-vat-invoice-scan.jpg": {
+      "kind": "scan_jpg",
+      "language": "en",
+      "country": "GB",
+      "purpose": [
+        "ocr",
+        "extraction"
+      ],
+      "pages": 1,
+      "seconds": 3.34,
+      "seconds_per_page": 3.34,
+      "must_read": {
+        "found": 7,
+        "total": 7,
+        "missing": []
+      },
+      "cer": 0.0091,
+      "word_recall": 0.9839,
+      "accent_word_recall": null,
+      "mean_word_confidence": 0.999,
+      "fields": {
+        "number": {
+          "expected": "TOS-58213",
+          "found": "TOS-58213",
+          "ok": true
+        },
+        "date": {
+          "expected": "2026-12-05",
+          "found": "2026-12-05",
+          "ok": true
+        },
+        "seller_name": {
+          "expected": "Thistle & Oak Supplies Ltd (SAMPLE)",
+          "found": "Thistle & Oak Supplies Ltd (SAMPLE) VAT",
+          "ok": true
+        },
+        "buyer_name": {
+          "expected": "Harbourview Consulting Ltd (SAMPLE)",
+          "found": "Harbourview Consulting Ltd (SAMPLE)",
+          "ok": true
+        },
+        "seller_tax_id": {
+          "expected": "GB482917318",
+          "found": null,
+          "ok": false
+        },
+        "subtotal": {
+          "expected": 473.0,
+          "found": 473.0,
+          "ok": true
+        },
+        "total": {
+          "expected": 554.85,
+          "found": null,
+          "ok": false
+        },
+        "currency": {
+          "expected": "GBP",
+          "found": "INR",
+          "ok": false
+        },
+        "tax_total": {
+          "expected": 81.85,
+          "found": null,
+          "ok": false
+        },
+        "tax_lines": {
+          "expected": 2,
+          "found": 0,
+          "ok": false
+        },
+        "line_items": {
+          "expected": 3,
+          "found": 3,
+          "ok": true
+        }
+      },
+      "fields_ok": 6,
+      "fields_total": 11,
+      "tax_ids": {
+        "seller_tax_id": {
+          "expected": "GB482917318",
+          "read": null,
+          "read_ok": false,
+          "expected_status": {
+            "type": "GB_VAT",
+            "format": true,
+            "checksum": true,
+            "official": "not_checked"
+          },
+          "read_status": null
+        }
+      }
+    },
+    "uk/uk-vat-invoice-scan.pdf": {
+      "kind": "scan_pdf",
+      "language": "en",
+      "country": "GB",
+      "purpose": [
+        "ocr",
+        "extraction"
+      ],
+      "pages": 1,
+      "seconds": 3.49,
+      "seconds_per_page": 3.49,
+      "must_read": {
+        "found": 7,
+        "total": 7,
+        "missing": []
+      },
+      "cer": 0.0183,
+      "word_recall": 0.9758,
+      "accent_word_recall": null,
+      "mean_word_confidence": 0.998,
+      "fields": {
+        "number": {
+          "expected": "TOS-58213",
+          "found": "TOS-58213",
+          "ok": true
+        },
+        "date": {
+          "expected": "2026-12-05",
+          "found": "2026-12-05",
+          "ok": true
+        },
+        "seller_name": {
+          "expected": "Thistle & Oak Supplies Ltd (SAMPLE)",
+          "found": "Thistle & Oak Supplies Ltd (SAMPLE) VAT",
+          "ok": true
+        },
+        "buyer_name": {
+          "expected": "Harbourview Consulting Ltd (SAMPLE)",
+          "found": "Harbourview Consulting Ltd (SAMPLE).",
+          "ok": true
+        },
+        "seller_tax_id": {
+          "expected": "GB482917318",
+          "found": null,
+          "ok": false
+        },
+        "subtotal": {
+          "expected": 473.0,
+          "found": 473.0,
+          "ok": true
+        },
+        "total": {
+          "expected": 554.85,
+          "found": null,
+          "ok": false
+        },
+        "currency": {
+          "expected": "GBP",
+          "found": "INR",
+          "ok": false
+        },
+        "tax_total": {
+          "expected": 81.85,
+          "found": null,
+          "ok": false
+        },
+        "tax_lines": {
+          "expected": 2,
+          "found": 0,
+          "ok": false
+        },
+        "line_items": {
+          "expected": 3,
+          "found": 3,
+          "ok": true
+        }
+      },
+      "fields_ok": 6,
+      "fields_total": 11,
+      "tax_ids": {
+        "seller_tax_id": {
+          "expected": "GB482917318",
+          "read": null,
+          "read_ok": false,
+          "expected_status": {
+            "type": "GB_VAT",
+            "format": true,
+            "checksum": true,
+            "official": "not_checked"
+          },
+          "read_status": null
+        }
+      }
+    },
+    "uk/uk-vat-invoice.pdf": {
+      "kind": "digital_pdf",
+      "language": "en",
+      "country": "GB",
+      "purpose": [
+        "ocr",
+        "extraction"
+      ],
+      "pages": 1,
+      "seconds": 0.1,
+      "seconds_per_page": 0.1,
+      "must_read": {
+        "found": 7,
+        "total": 7,
+        "missing": []
+      },
+      "cer": 0.0,
+      "word_recall": 1.0,
+      "accent_word_recall": null,
+      "fields": {
+        "number": {
+          "expected": "TOS-58213",
+          "found": "TOS-58213",
+          "ok": true
+        },
+        "date": {
+          "expected": "2026-12-05",
+          "found": "2026-12-05",
+          "ok": true
+        },
+        "seller_name": {
+          "expected": "Thistle & Oak Supplies Ltd (SAMPLE)",
+          "found": "Thistle & Oak Supplies Ltd (SAMPLE) VAT",
+          "ok": true
+        },
+        "buyer_name": {
+          "expected": "Harbourview Consulting Ltd (SAMPLE)",
+          "found": "Harbourview Consulting Ltd (SAMPLE)",
+          "ok": true
+        },
+        "seller_tax_id": {
+          "expected": "GB482917318",
+          "found": null,
+          "ok": false
+        },
+        "subtotal": {
+          "expected": 473.0,
+          "found": 473.0,
+          "ok": true
+        },
+        "total": {
+          "expected": 554.85,
+          "found": null,
+          "ok": false
+        },
+        "currency": {
+          "expected": "GBP",
+          "found": "INR",
+          "ok": false
+        },
+        "tax_total": {
+          "expected": 81.85,
+          "found": null,
+          "ok": false
+        },
+        "tax_lines": {
+          "expected": 2,
+          "found": 0,
+          "ok": false
+        },
+        "line_items": {
+          "expected": 3,
+          "found": 3,
+          "ok": true
+        }
+      },
+      "fields_ok": 6,
+      "fields_total": 11,
+      "tax_ids": {
+        "seller_tax_id": {
+          "expected": "GB482917318",
+          "read": null,
+          "read_ok": false,
+          "expected_status": {
+            "type": "GB_VAT",
+            "format": true,
+            "checksum": true,
+            "official": "not_checked"
+          },
+          "read_status": null
+        }
+      }
+    }
+  }
+}

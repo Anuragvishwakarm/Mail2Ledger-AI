@@ -1,0 +1,68 @@
+name: CI
+on: [push, pull_request]
+
+# Throwaway database for CI only. Change them here (one place); nothing else is built in.
+env:
+  CI_DB_NAME: mail2ledger
+  CI_DB_USER: mail2ledger
+  CI_DB_PASSWORD: ci-only-throwaway
+
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_DB: ${{ env.CI_DB_NAME }}
+          POSTGRES_USER: ${{ env.CI_DB_USER }}
+          POSTGRES_PASSWORD: ${{ env.CI_DB_PASSWORD }}
+        ports: ["5432:5432"]
+        options: --health-cmd pg_isready --health-interval 5s --health-retries 10
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements/dev.txt
+      # backend/.env for CI: the example file + a fresh random key and fake Google client each run.
+      - run: |
+          python - <<'PY'
+          import os, secrets
+          from cryptography.fernet import Fernet
+          values = {
+              "DJANGO_SECRET_KEY": secrets.token_urlsafe(50),
+              "DATABASE_URL": "postgres://{CI_DB_USER}:{CI_DB_PASSWORD}@localhost:5432/{CI_DB_NAME}".format(**os.environ),
+              "GOOGLE_CLIENT_ID": f"ci-{secrets.token_hex(8)}.apps.googleusercontent.com",
+              "GOOGLE_CLIENT_SECRET": secrets.token_urlsafe(24),
+              "TOKEN_ENCRYPTION_KEYS": Fernet.generate_key().decode(),
+          }
+          lines = []
+          for line in open(".env.example", encoding="utf-8").read().splitlines():
+              key = line.split("=", 1)[0]
+              lines.append(f"{key}={values[key]}" if key in values and "=" in line else line)
+          open(".env", "w", encoding="utf-8").write("\n".join(lines) + "\n")
+          PY
+      - run: python check_env.py
+      - run: ruff check .
+      - run: pytest
+      - run: python manage.py makemigrations --check --dry-run
+
+  frontend:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run build

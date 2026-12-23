@@ -1,0 +1,20 @@
+{
+  "_help": "Tax types (L4). You can edit this file: add a type, or add words for a type. code: short name used in the app and in Excel. name: plain English. words: how the tax is printed at the start of a line in the totals area (lower case, regex). indian_field: the old CGST/SGST/IGST/Cess column it also fills. 'Other' is used for a tax that you type in yourself. before_words: words that may come before the tax name (zzgl. MwSt.). included_words: the tax is already inside the amounts (inkl. MwSt.), so it is not added again. not_amount_words: the line is a number of the tax office, not an amount (GST No, USt-IdNr). base_words: the word before the amount the tax is on (19 % auf 161,50).",
+  "types": [
+    {"code": "CGST", "name": "Central GST (India)", "words": ["cgst"], "indian_field": "cgst"},
+    {"code": "SGST", "name": "State GST (India)", "words": ["sgst"], "indian_field": "sgst"},
+    {"code": "UTGST", "name": "Union Territory GST (India)", "words": ["utgst"], "indian_field": "sgst"},
+    {"code": "IGST", "name": "Integrated GST (India)", "words": ["igst"], "indian_field": "igst"},
+    {"code": "CESS", "name": "Cess (India)", "words": ["cess"], "indian_field": "cess"},
+    {"code": "VAT", "name": "VAT (MwSt / USt / TVA)", "words": ["vat", "mwst", "ust", "umsatzsteuer", "mehrwertsteuer", "tva"]},
+    {"code": "GST", "name": "GST (Canada and others)", "words": ["gst", "tps"]},
+    {"code": "HST", "name": "HST (Canada)", "words": ["hst", "tvh"]},
+    {"code": "PST", "name": "PST (Canada)", "words": ["pst", "rst"]},
+    {"code": "QST", "name": "QST (Quebec)", "words": ["qst", "tvq"]},
+    {"code": "OTHER", "name": "Other tax", "words": []}
+  ],
+  "before_words": ["zzgl", "zuzgl", "plus", "add", "inkl", "incl", "including", "enthaltene", "enthalten", "davon"],
+  "included_words": ["inkl", "incl", "including", "enthaltene", "enthalten", "davon"],
+  "not_amount_words": ["no", "nr", "reg", "number", "id", "idnr", "registration", "nummer", "reg-no", "#"],
+  "base_words": ["auf", "on", "of", "sur"]
+}

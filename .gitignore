@@ -1,0 +1,32 @@
+# Secrets
+.env
+.env.local
+backend/.env
+frontend/.env.local
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+backend/staticfiles/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Imported documents (encrypted user files)
+backend/data/
+
+# Environment backup files
+*.env.bak

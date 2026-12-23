@@ -1,0 +1,4321 @@
+{
+  "at/at-rechnung-3-scan.jpg": {
+    "kind": "scan_jpg",
+    "twin": "at/at-rechnung-3.pdf",
+    "purpose": [
+      "ocr",
+      "extraction"
+    ],
+    "heldout": true,
+    "heldout_set": "L3",
+    "language": "de",
+    "country": "AT",
+    "currency": "EUR",
+    "doc_type": "invoice",
+    "fields": {
+      "number": {
+        "value": "AT-2026-0931",
+        "printed": "AT-2026-0931",
+        "original_label": "Rechnungsnummer"
+      },
+      "date": {
+        "value": "2026-12-03",
+        "printed": "03.12.2026",
+        "original_label": "Rechnungsdatum"
+      },
+      "due_date": {
+        "value": "2026-12-17",
+        "printed": "17.12.2026",
+        "original_label": "Fällig bis"
+      },
+      "seller_name": {
+        "value": "Alpenblick Gastrotechnik GmbH (SAMPLE)"
+      },
+      "buyer_name": {
+        "value": "Café Sonnenschein KG (SAMPLE)",
+        "original_label": "Rechnungsempfänger"
+      },
+      "subtotal": {
+        "value": 231.6,
+        "printed": "231,60 €",
+        "original_label": "Zwischensumme"
+      },
+      "total": {
+        "value": 277.92,
+        "printed": "277,92 €",
+        "original_label": "Gesamtbetrag"
+      },
+      "seller_tax_id": {
+        "value": "ATU12345676",
+        "type": "AT_VAT",
+        "original_label": "UID-Nr.",
+        "checksum_expected": false
+      }
+    },
+    "tax_lines": [
+      {
+        "type": "VAT",
+        "name": "USt.",
+        "rate": 20,
+        "base": 231.6,
+        "amount": 46.32,
+        "original_label": "zzgl. 20 % USt."
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Wartung Kaffeemaschine",
+        "qty": 1,
+        "unit_price": 180.0,
+        "tax_rate": 20,
+        "amount": 180.0
+      },
+      {
+        "description": "Entkalkungstabletten (Packung)",
+        "qty": 4,
+        "unit_price": 12.9,
+        "tax_rate": 20,
+        "amount": 51.6
+      }
+    ],
+    "must_read": [
+      "AT-2026-0931",
+      "03.12.2026",
+      "277,92",
+      "Österreich",
+      "Straße",
+      "Fällig",
+      "Café"
+    ],
+    "note": "Austrian UID is made up. Its check digit is WRONG (the L3 generator passed the digits without the 'U' to python-stdnum), so the app is right to warn about it. Kept on purpose as a test of the warning."
+  },
+  "at/at-rechnung-3-scan.pdf": {
+    "kind": "scan_pdf",
+    "twin": "at/at-rechnung-3.pdf",
+    "purpose": [
+      "ocr",
+      "extraction"
+    ],
+    "heldout": true,
+    "heldout_set": "L3",
+    "language": "de",
+    "country": "AT",
+    "currency": "EUR",
+    "doc_type": "invoice",
+    "fields": {
+      "number": {
+        "value": "AT-2026-0931",
+        "printed": "AT-2026-0931",
+        "original_label": "Rechnungsnummer"
+      },
+      "date": {
+        "value": "2026-12-03",
+        "printed": "03.12.2026",
+        "original_label": "Rechnungsdatum"
+      },
+      "due_date": {
+        "value": "2026-12-17",
+        "printed": "17.12.2026",
+        "original_label": "Fällig bis"
+      },
+      "seller_name": {
+        "value": "Alpenblick Gastrotechnik GmbH (SAMPLE)"
+      },
+      "buyer_name": {
+        "value": "Café Sonnenschein KG (SAMPLE)",
+        "original_label": "Rechnungsempfänger"
+      },
+      "subtotal": {
+        "value": 231.6,
+        "printed": "231,60 €",
+        "original_label": "Zwischensumme"
+      },
+      "total": {
+        "value": 277.92,
+        "printed": "277,92 €",
+        "original_label": "Gesamtbetrag"
+      },
+      "seller_tax_id": {
+        "value": "ATU12345676",
+        "type": "AT_VAT",
+        "original_label": "UID-Nr.",
+        "checksum_expected": false
+      }
+    },
+    "tax_lines": [
+      {
+        "type": "VAT",
+        "name": "USt.",
+        "rate": 20,
+        "base": 231.6,
+        "amount": 46.32,
+        "original_label": "zzgl. 20 % USt."
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Wartung Kaffeemaschine",
+        "qty": 1,
+        "unit_price": 180.0,
+        "tax_rate": 20,
+        "amount": 180.0
+      },
+      {
+        "description": "Entkalkungstabletten (Packung)",
+        "qty": 4,
+        "unit_price": 12.9,
+        "tax_rate": 20,
+        "amount": 51.6
+      }
+    ],
+    "must_read": [
+      "AT-2026-0931",
+      "03.12.2026",
+      "277,92",
+      "Österreich",
+      "Straße",
+      "Fällig",
+      "Café"
+    ],
+    "note": "Austrian UID is made up. Its check digit is WRONG (the L3 generator passed the digits without the 'U' to python-stdnum), so the app is right to warn about it. Kept on purpose as a test of the warning."
+  },
+  "at/at-rechnung-3.pdf": {
+    "kind": "digital_pdf",
+    "twin": "at/at-rechnung-3.pdf",
+    "purpose": [
+      "ocr",
+      "extraction"
+    ],
+    "heldout": true,
+    "heldout_set": "L3",
+    "language": "de",
+    "country": "AT",
+    "currency": "EUR",
+    "doc_type": "invoice",
+    "fields": {
+      "number": {
+        "value": "AT-2026-0931",
+        "printed": "AT-2026-0931",
+        "original_label": "Rechnungsnummer"
+      },
+      "date": {
+        "value": "2026-12-03",
+        "printed": "03.12.2026",
+        "original_label": "Rechnungsdatum"
+      },
+      "due_date": {
+        "value": "2026-12-17",
+        "printed": "17.12.2026",
+        "original_label": "Fällig bis"
+      },
+      "seller_name": {
+        "value": "Alpenblick Gastrotechnik GmbH (SAMPLE)"
+      },
+      "buyer_name": {
+        "value": "Café Sonnenschein KG (SAMPLE)",
+        "original_label": "Rechnungsempfänger"
+      },
+      "subtotal": {
+        "value": 231.6,
+        "printed": "231,60 €",
+        "original_label": "Zwischensumme"
+      },
+      "total": {
+        "value": 277.92,
+        "printed": "277,92 €",
+        "original_label": "Gesamtbetrag"
+      },
+      "seller_tax_id": {
+        "value": "ATU12345676",
+        "type": "AT_VAT",
+        "original_label": "UID-Nr.",
+        "checksum_expected": false
+      }
+    },
+    "tax_lines": [
+      {
+        "type": "VAT",
+        "name": "USt.",
+        "rate": 20,
+        "base": 231.6,
+        "amount": 46.32,
+        "original_label": "zzgl. 20 % USt."
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Wartung Kaffeemaschine",
+        "qty": 1,
+        "unit_price": 180.0,
+        "tax_rate": 20,
+        "amount": 180.0
+      },
+      {
+        "description": "Entkalkungstabletten (Packung)",
+        "qty": 4,
+        "unit_price": 12.9,
+        "tax_rate": 20,
+        "amount": 51.6
+      }
+    ],
+    "must_read": [
+      "AT-2026-0931",
+      "03.12.2026",
+      "277,92",
+      "Österreich",
+      "Straße",
+      "Fällig",
+      "Café"
+    ],
+    "note": "Austrian UID is made up. Its check digit is WRONG (the L3 generator passed the digits without the 'U' to python-stdnum), so the app is right to warn about it. Kept on purpose as a test of the warning."
+  },
+  "ca/ca-ab-invoice-3-scan.jpg": {
+    "kind": "scan_jpg",
+    "twin": "ca/ca-ab-invoice-3.pdf",
+    "purpose": [
+      "ocr",
+      "extraction"
+    ],
+    "heldout": true,
+    "heldout_set": "L3",
+    "language": "en",
+    "country": "CA",
+    "region": "AB",
+    "currency": "CAD",
+    "doc_type": "invoice",
+    "fields": {
+      "number": {
+        "value": "PPS-2291",
+        "printed": "PPS-2291",
+        "original_label": "Invoice No."
+      },
+      "date": {
+        "value": "2026-12-05",
+        "printed": "05/12/2026",
+        "original_label": "Invoice Date",
+        "note": "Can be read as 5 December or May 12: the app must mark it yellow."
+      },
+      "seller_name": {
+        "value": "Prairie Peak Property Services Ltd. (SAMPLE)"
+      },
+      "seller_tax_id": {
+        "value": "827364514RT0001",
+        "type": "CA_BN",
+        "original_label": "GST Registration"
+      },
+      "buyer_name": {
+        "value": "Bow River Dental Clinic (SAMPLE)",
+        "original_label": "Customer"
+      },
+      "subtotal": {
+        "value": 585.0,
+        "printed": "$585.00",
+        "original_label": "Subtotal"
+      },
+      "total": {
+        "value": 614.25,
+        "printed": "$614.25",
+        "original_label": "Balance Due"
+      }
+    },
+    "expect_yellow": [
+      "date"
+    ],
+    "tax_lines": [
+      {
+        "type": "GST",
+        "name": "GST",
+        "rate": 5,
+        "base": 585.0,
+        "amount": 29.25,
+        "original_label": "GST (5%)"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Snow removal, parking lot (visit)",
+        "qty": 3,
+        "unit_price": 145.0,
+        "tax_rate": 5,
+        "amount": 435.0
+      },
+      {
+        "description": "Ice melt, 20 kg bag",
+        "qty": 8,
+        "unit_price": 18.75,
+        "tax_rate": 5,
+        "amount": 150.0
+      }
+    ],
+    "must_read": [
+      "PPS-2291",
+      "05/12/2026",
+      "827364514",
+      "614.25"
+    ]
+  },
+  "ca/ca-ab-invoice-3-scan.pdf": {
+    "kind": "scan_pdf",
+    "twin": "ca/ca-ab-invoice-3.pdf",
+    "purpose": [
+      "ocr",
+      "extraction"
+    ],
+    "heldout": true,
+    "heldout_set": "L3",
+    "language": "en",
+    "country": "CA",
+    "region": "AB",
+    "currency": "CAD",
+    "doc_type": "invoice",
+    "fields": {
+      "number": {
+        "value": "PPS-2291",
+        "printed": "PPS-2291",
+        "original_label": "Invoice No."
+      },
+      "date": {
+        "value": "2026-12-05",
+        "printed": "05/12/2026",
+        "original_label": "Invoice Date",
+        "note": "Can be read as 5 December or May 12: the app must mark it yellow."
+      },
+      "seller_name": {
+        "value": "Prairie Peak Property Services Ltd. (SAMPLE)"
+      },
+      "seller_tax_id": {
+        "value": "827364514RT0001",
+        "type": "CA_BN",
+        "original_label": "GST Registration"
+      },
+      "buyer_name": {
+        "value": "Bow River Dental Clinic (SAMPLE)",
+        "original_label": "Customer"
+      },
+      "subtotal": {
+        "value": 585.0,
+        "printed": "$585.00",
+        "original_label": "Subtotal"
+      },
+      "total": {
+        "value": 614.25,
+        "printed": "$614.25",
+        "original_label": "Balance Due"
+      }
+    },
+    "expect_yellow": [
+      "date"
+    ],
+    "tax_lines": [
+      {
+        "type": "GST",
+        "name": "GST",
+        "rate": 5,
+        "base": 585.0,
+        "amount": 29.25,
+        "original_label": "GST (5%)"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Snow removal, parking lot (visit)",
+        "qty": 3,
+        "unit_price": 145.0,
+        "tax_rate": 5,
+        "amount": 435.0
+      },
+      {
+        "description": "Ice melt, 20 kg bag",
+        "qty": 8,
+        "unit_price": 18.75,
+        "tax_rate": 5,
+        "amount": 150.0
+      }
+    ],
+    "must_read": [
+      "PPS-2291",
+      "05/12/2026",
+      "827364514",
+      "614.25"
+    ]
+  },
+  "ca/ca-ab-invoice-3.pdf": {
+    "kind": "digital_pdf",
+    "twin": "ca/ca-ab-invoice-3.pdf",
+    "purpose": [
+      "ocr",
+      "extraction"
+    ],
+    "heldout": true,
+    "heldout_set": "L3",
+    "language": "en",
+    "country": "CA",
+    "region": "AB",
+    "currency": "CAD",
+    "doc_type": "invoice",
+    "fields": {
+      "number": {
+        "value": "PPS-2291",
+        "printed": "PPS-2291",
+        "original_label": "Invoice No."
+      },
+      "date": {
+        "value": "2026-12-05",
+        "printed": "05/12/2026",
+        "original_label": "Invoice Date",
+        "note": "Can be read as 5 December or May 12: the app must mark it yellow."
+      },
+      "seller_name": {
+        "value": "Prairie Peak Property Services Ltd. (SAMPLE)"
+      },
+      "seller_tax_id": {
+        "value": "827364514RT0001",
+        "type": "CA_BN",
+        "original_label": "GST Registration"
+      },
+      "buyer_name": {
+        "value": "Bow River Dental Clinic (SAMPLE)",
+        "original_label": "Customer"
+      },
+      "subtotal": {
+        "value": 585.0,
+        "printed": "$585.00",
+        "original_label": "Subtotal"
+      },
+      "total": {
+        "value": 614.25,
+        "printed": "$614.25",
+        "original_label": "Balance Due"
+      }
+    },
+    "expect_yellow": [
+      "date"
+    ],
+    "tax_lines": [
+      {
+        "type": "GST",
+        "name": "GST",
+        "rate": 5,
+        "base": 585.0,
+        "amount": 29.25,
+        "original_label": "GST (5%)"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Snow removal, parking lot (visit)",
+        "qty": 3,
+        "unit_price": 145.0,
+        "tax_rate": 5,
+        "amount": 435.0
+      },
+      {
+        "description": "Ice melt, 20 kg bag",
+        "qty": 8,
+        "unit_price": 18.75,
+        "tax_rate": 5,
+        "amount": 150.0
+      }
+    ],
+    "must_read": [
+      "PPS-2291",
+      "05/12/2026",
+      "827364514",
+      "614.25"
+    ]
+  },
+  "ca/ca-bc-invoice-scan.jpg": {
+    "kind": "scan_jpg",
+    "twin": "ca/ca-bc-invoice.pdf",
+    "purpose": [
+      "ocr",
+      "extraction"
+    ],
+    "language": "en",
+    "country": "CA",
+    "region": "BC",
+    "currency": "CAD",
+    "doc_type": "invoice",
+    "fields": {
+      "number": {
+        "value": "CCO-10477",
+        "printed": "CCO-10477",
+        "original_label": "Invoice #"
+      },
+      "date": {
+        "value": "2026-12-05",
+        "printed": "Dec 5, 2026",
+        "original_label": "Invoice Date"
+      },
+      "due_date": {
+        "value": "2027-01-04",
+        "printed": "Jan 4, 2027",
+        "original_label": "Due Date"
+      },
+      "seller_name": {
+        "value": "Cedar Coast Office Supply Inc. (SAMPLE)"
+      },
+      "seller_tax_id": {
+        "value": "718452931RT0001",
+        "type": "CA_BN",
+        "original_label": "GST/HST No"
+      },
+      "buyer_name": {
+        "value": "Maple Ridge Accounting Ltd. (SAMPLE)",
+        "original_label": "Bill To"
+      },
+      "buyer_tax_id": {
+        "value": null
+      },
+      "subtotal": {
+        "value": 343.48,
+        "printed": "$343.48",
+        "original_label": "Subtotal"
+      },
+      "total": {
+        "value": 384.69,
+        "printed": "$384.69",
+        "original_label": "Total (CAD)"
+      }
+    },
+    "tax_lines": [
+      {
+        "type": "GST",
+        "name": "GST",
+        "rate": 5,
+        "base": 343.48,
+        "amount": 17.17,
+        "original_label": "GST 5%"
+      },
+      {
+        "type": "PST",
+        "name": "PST",
+        "rate": 7,
+        "base": 343.48,
+        "amount": 24.04,
+        "original_label": "PST 7%"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Laser printer toner cartridge",
+        "qty": 2,
+        "unit_price": 89.99,
+        "tax_rate": 12,
+        "amount": 179.98
+      },
+      {
+        "description": "Copy paper, case of 10 reams",
+        "qty": 3,
+        "unit_price": 54.5,
+        "tax_rate": 12,
+        "amount": 163.5
+      }
+    ],
+    "must_read": [
+      "CCO-10477",
+      "Dec 5, 2026",
+      "718452931",
+      "384.69",
+      "GST",
+      "PST"
+    ]
+  },
+  "ca/ca-bc-invoice-scan.pdf": {
+    "kind": "scan_pdf",
+    "twin": "ca/ca-bc-invoice.pdf",
+    "purpose": [
+      "ocr",
+      "extraction"
+    ],
+    "language": "en",
+    "country": "CA",
+    "region": "BC",
+    "currency": "CAD",
+    "doc_type": "invoice",
+    "fields": {
+      "number": {
+        "value": "CCO-10477",
+        "printed": "CCO-10477",
+        "original_label": "Invoice #"
+      },
+      "date": {
+        "value": "2026-12-05",
+        "printed": "Dec 5, 2026",
+        "original_label": "Invoice Date"
+      },
+      "due_date": {
+        "value": "2027-01-04",
+        "printed": "Jan 4, 2027",
+        "original_label": "Due Date"
+      },
+      "seller_name": {
+        "value": "Cedar Coast Office Supply Inc. (SAMPLE)"
+      },
+      "seller_tax_id": {
+        "value": "718452931RT0001",
+        "type": "CA_BN",
+        "original_label": "GST/HST No"
+      },
+      "buyer_name": {
+        "value": "Maple Ridge Accounting Ltd. (SAMPLE)",
+        "original_label": "Bill To"
+      },
+      "buyer_tax_id": {
+        "value": null
+      },
+      "subtotal": {
+        "value": 343.48,
+        "printed": "$343.48",
+        "original_label": "Subtotal"
+      },
+      "total": {
+        "value": 384.69,
+        "printed": "$384.69",
+        "original_label": "Total (CAD)"
+      }
+    },
+    "tax_lines": [
+      {
+        "type": "GST",
+        "name": "GST",
+        "rate": 5,
+        "base": 343.48,
+        "amount": 17.17,
+        "original_label": "GST 5%"
+      },
+      {
+        "type": "PST",
+        "name": "PST",
+        "rate": 7,
+        "base": 343.48,
+        "amount": 24.04,
+        "original_label": "PST 7%"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Laser printer toner cartridge",
+        "qty": 2,
+        "unit_price": 89.99,
+        "tax_rate": 12,
+        "amount": 179.98
+      },
+      {
+        "description": "Copy paper, case of 10 reams",
+        "qty": 3,
+        "unit_price": 54.5,
+        "tax_rate": 12,
+        "amount": 163.5
+      }
+    ],
+    "must_read": [
+      "CCO-10477",
+      "Dec 5, 2026",
+      "718452931",
+      "384.69",
+      "GST",
+      "PST"
+    ]
+  },
+  "ca/ca-bc-invoice.pdf": {
+    "kind": "digital_pdf",
+    "twin": "ca/ca-bc-invoice.pdf",
+    "purpose": [
+      "ocr",
+      "extraction"
+    ],
+    "language": "en",
+    "country": "CA",
+    "region": "BC",
+    "currency": "CAD",
+    "doc_type": "invoice",
+    "fields": {
+      "number": {
+        "value": "CCO-10477",
+        "printed": "CCO-10477",
+        "original_label": "Invoice #"
+      },
+      "date": {
+        "value": "2026-12-05",
+        "printed": "Dec 5, 2026",
+        "original_label": "Invoice Date"
+      },
+      "due_date": {
+        "value": "2027-01-04",
+        "printed": "Jan 4, 2027",
+        "original_label": "Due Date"
+      },
+      "seller_name": {
+        "value": "Cedar Coast Office Supply Inc. (SAMPLE)"
+      },
+      "seller_tax_id": {
+        "value": "718452931RT0001",
+        "type": "CA_BN",
+        "original_label": "GST/HST No"
+      },
+      "buyer_name": {
+        "value": "Maple Ridge Accounting Ltd. (SAMPLE)",
+        "original_label": "Bill To"
+      },
+      "buyer_tax_id": {
+        "value": null
+      },
+      "subtotal": {
+        "value": 343.48,
+        "printed": "$343.48",
+        "original_label": "Subtotal"
+      },
+      "total": {
+        "value": 384.69,
+        "printed": "$384.69",
+        "original_label": "Total (CAD)"
+      }
+    },
+    "tax_lines": [
+      {
+        "type": "GST",
+        "name": "GST",
+        "rate": 5,
+        "base": 343.48,
+        "amount": 17.17,
+        "original_label": "GST 5%"
+      },
+      {
+        "type": "PST",
+        "name": "PST",
+        "rate": 7,
+        "base": 343.48,
+        "amount": 24.04,
+        "original_label": "PST 7%"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Laser printer toner cartridge",
+        "qty": 2,
+        "unit_price": 89.99,
+        "tax_rate": 12,
+        "amount": 179.98
+      },
+      {
+        "description": "Copy paper, case of 10 reams",
+        "qty": 3,
+        "unit_price": 54.5,
+        "tax_rate": 12,
+        "amount": 163.5
+      }
+    ],
+    "must_read": [
+      "CCO-10477",
+      "Dec 5, 2026",
+      "718452931",
+      "384.69",
+      "GST",
+      "PST"
+    ]
+  },
+  "ca/ca-on-invoice-scan.jpg": {
+    "kind": "scan_jpg",
+    "twin": "ca/ca-on-invoice.pdf",
+    "purpose": [
+      "ocr",
+      "extraction"
+    ],
+    "language": "en",
+    "country": "CA",
+    "region": "ON",
+    "currency": "CAD",
+    "doc_type": "invoice",
+    "fields": {
+      "number": {
+        "value": "GL-2026-311",
+        "printed": "GL-2026-311",
+        "original_label": "Invoice Number"
+      },
+      "date": {
+        "value": "2026-12-05",
+        "printed": "2026-12-05",
+        "original_label": "Date"
+      },
+      "due_date": {
+        "value": "2027-01-04",
+        "printed": "2027-01-04",
+        "original_label": "Due"
+      },
+      "seller_name": {
+        "value": "Great Lakes IT Services Inc. (SAMPLE)"
+      },
+      "seller_tax_id": {
+        "value": "802133744RT0001",
+        "type": "CA_BN",
+        "original_label": "HST Reg. No"
+      },
+      "buyer_name": {
+        "value": "Northern Pine Retail Corp. (SAMPLE)",
+        "original_label": "Bill To"
+      },
+      "buyer_tax_id": {
+        "value": null
+      },
+      "subtotal": {
+        "value": 1650.0,
+        "printed": "1,650.00",
+        "original_label": "Subtotal"
+      },
+      "total": {
+        "value": 1864.5,
+        "printed": "$1,864.50",
+        "original_label": "Total CAD"
+      }
+    },
+    "tax_lines": [
+      {
+        "type": "HST",
+        "name": "HST",
+        "rate": 13,
+        "base": 1650.0,
+        "amount": 214.5,
+        "original_label": "HST 13% (ON)"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Managed IT support - December 2026",
+        "qty": 1,
+        "unit_price": 1200.0,
+        "tax_rate": 13,
+        "amount": 1200.0
+      },
+      {
+        "description": "Laptop setup and data migration",
+        "qty": 3,
+        "unit_price": 150.0,
+        "tax_rate": 13,
+        "amount": 450.0
+      }
+    ],
+    "must_read": [
+      "GL-2026-311",
+      "2026-12-05",
+      "802133744",
+      "1,864.50",
+      "HST"
+    ]
+  },
+  "ca/ca-on-invoice-scan.pdf": {
+    "kind": "scan_pdf",
+    "twin": "ca/ca-on-invoice.pdf",
+    "purpose": [
+      "ocr",
+      "extraction"
+    ],
+    "language": "en",
+    "country": "CA",
+    "region": "ON",
+    "currency": "CAD",
+    "doc_type": "invoice",
+    "fields": {
+      "number": {
+        "value": "GL-2026-311",
+        "printed": "GL-2026-311",
+        "original_label": "Invoice Number"
+      },
+      "date": {
+        "value": "2026-12-05",
+        "printed": "2026-12-05",
+        "original_label": "Date"
+      },
+      "due_date": {
+        "value": "2027-01-04",
+        "printed": "2027-01-04",
+        "original_label": "Due"
+      },
+      "seller_name": {
+        "value": "Great Lakes IT Services Inc. (SAMPLE)"
+      },
+      "seller_tax_id": {
+        "value": "802133744RT0001",
+        "type": "CA_BN",
+        "original_label": "HST Reg. No"
+      },
+      "buyer_name": {
+        "value": "Northern Pine Retail Corp. (SAMPLE)",
+        "original_label": "Bill To"
+      },
+      "buyer_tax_id": {
+        "value": null
+      },
+      "subtotal": {
+        "value": 1650.0,
+        "printed": "1,650.00",
+        "original_label": "Subtotal"
+      },
+      "total": {
+        "value": 1864.5,
+        "printed": "$1,864.50",
+        "original_label": "Total CAD"
+      }
+    },
+    "tax_lines": [
+      {
+        "type": "HST",
+        "name": "HST",
+        "rate": 13,
+        "base": 1650.0,
+        "amount": 214.5,
+        "original_label": "HST 13% (ON)"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Managed IT support - December 2026",
+        "qty": 1,
+        "unit_price": 1200.0,
+        "tax_rate": 13,
+        "amount": 1200.0
+      },
+      {
+        "description": "Laptop setup and data migration",
+        "qty": 3,
+        "unit_price": 150.0,
+        "tax_rate": 13,
+        "amount": 450.0
+      }
+    ],
+    "must_read": [
+      "GL-2026-311",
+      "2026-12-05",
+      "802133744",
+      "1,864.50",
+      "HST"
+    ]
+  },
+  "ca/ca-on-invoice.pdf": {
+    "kind": "digital_pdf",
+    "twin": "ca/ca-on-invoice.pdf",
+    "purpose": [
+      "ocr",
+      "extraction"
+    ],
+    "language": "en",
+    "country": "CA",
+    "region": "ON",
+    "currency": "CAD",
+    "doc_type": "invoice",
+    "fields": {
+      "number": {
+        "value": "GL-2026-311",
+        "printed": "GL-2026-311",
+        "original_label": "Invoice Number"
+      },
+      "date": {
+        "value": "2026-12-05",
+        "printed": "2026-12-05",
+        "original_label": "Date"
+      },
+      "due_date": {
+        "value": "2027-01-04",
+        "printed": "2027-01-04",
+        "original_label": "Due"
+      },
+      "seller_name": {
+        "value": "Great Lakes IT Services Inc. (SAMPLE)"
+      },
+      "seller_tax_id": {
+        "value": "802133744RT0001",
+        "type": "CA_BN",
+        "original_label": "HST Reg. No"
+      },
+      "buyer_name": {
+        "value": "Northern Pine Retail Corp. (SAMPLE)",
+        "original_label": "Bill To"
+      },
+      "buyer_tax_id": {
+        "value": null
+      },
+      "subtotal": {
+        "value": 1650.0,
+        "printed": "1,650.00",
+        "original_label": "Subtotal"
+      },
+      "total": {
+        "value": 1864.5,
+        "printed": "$1,864.50",
+        "original_label": "Total CAD"
+      }
+    },
+    "tax_lines": [
+      {
+        "type": "HST",
+        "name": "HST",
+        "rate": 13,
+        "base": 1650.0,
+        "amount": 214.5,
+        "original_label": "HST 13% (ON)"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Managed IT support - December 2026",
+        "qty": 1,
+        "unit_price": 1200.0,
+        "tax_rate": 13,
+        "amount": 1200.0
+      },
+      {
+        "description": "Laptop setup and data migration",
+        "qty": 3,
+        "unit_price": 150.0,
+        "tax_rate": 13,
+        "amount": 450.0
+      }
+    ],
+    "must_read": [
+      "GL-2026-311",
+      "2026-12-05",
+      "802133744",
+      "1,864.50",
+      "HST"
+    ]
+  },
+  "ca/ca-qc-invoice-5-scan.jpg": {
+    "kind": "scan_jpg",
+    "twin": "ca/ca-qc-invoice-5.pdf",
+    "purpose": [
+      "ocr",
+      "extraction"
+    ],
+    "heldout": true,
+    "heldout_set": "L4",
+    "language": "en",
+    "country": "CA",
+    "currency": "CAD",
+    "doc_type": "invoice",
+    "fields": {
+      "number": {
+        "value": "ASL-2026-118",
+        "printed": "ASL-2026-118",
+        "original_label": "Invoice #"
+      },
+      "date": {
+        "value": "2026-12-04",
+        "printed": "2026-12-04",
+        "original_label": "Date"
+      },
+      "seller_name": {
+        "value": "Atelier Saint-Laurent Inc. (SAMPLE)"
+      },
+      "buyer_name": {
+        "value": "Plateau Coworking (SAMPLE)",
+        "original_label": "Bill To"
+      },
+      "seller_tax_id": {
+        "value": "719203846RT0001",
+        "type": "CA_BN",
+        "original_label": "GST No."
+      },
+      "buyer_tax_id": {
+        "value": null
+      },
+      "subtotal": {
+        "value": 234.5,
+        "printed": "$234.50",
+        "original_label": "Subtotal"
+      },
+      "total": {
+        "value": 269.62,
+        "printed": "$269.62",
+        "original_label": "Total CAD"
+      }
+    },
+    "tax_lines": [
+      {
+        "type": "GST",
+        "name": "GST",
+        "rate": 5,
+        "base": 234.5,
+        "amount": 11.73,
+        "original_label": "GST (5%)"
+      },
+      {
+        "type": "QST",
+        "name": "QST",
+        "rate": 9.975,
+        "base": 234.5,
+        "amount": 23.39,
+        "original_label": "QST (9.975%)"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Office chair repair (labour)",
+        "qty": 2,
+        "unit_price": 85.0,
+        "tax_rate": 14.975,
+        "amount": 170.0
+      },
+      {
+        "description": "Replacement gas cylinder",
+        "qty": 1,
+        "unit_price": 64.5,
+        "tax_rate": 14.975,
+        "amount": 64.5
+      }
+    ],
+    "must_read": [
+      "ASL-2026-118",
+      "2026-12-04",
+      "269.62",
+      "23.39",
+      "Montreal"
+    ]
+  },
+  "ca/ca-qc-invoice-5-scan.pdf": {
+    "kind": "scan_pdf",
+    "twin": "ca/ca-qc-invoice-5.pdf",
+    "purpose": [
+      "ocr",
+      "extraction"
+    ],
+    "heldout": true,
+    "heldout_set": "L4",
+    "language": "en",
+    "country": "CA",
+    "currency": "CAD",
+    "doc_type": "invoice",
+    "fields": {
+      "number": {
+        "value": "ASL-2026-118",
+        "printed": "ASL-2026-118",
+        "original_label": "Invoice #"
+      },
+      "date": {
+        "value": "2026-12-04",
+        "printed": "2026-12-04",
+        "original_label": "Date"
+      },
+      "seller_name": {
+        "value": "Atelier Saint-Laurent Inc. (SAMPLE)"
+      },
+      "buyer_name": {
+        "value": "Plateau Coworking (SAMPLE)",
+        "original_label": "Bill To"
+      },
+      "seller_tax_id": {
+        "value": "719203846RT0001",
+        "type": "CA_BN",
+        "original_label": "GST No."
+      },
+      "buyer_tax_id": {
+        "value": null
+      },
+      "subtotal": {
+        "value": 234.5,
+        "printed": "$234.50",
+        "original_label": "Subtotal"
+      },
+      "total": {
+        "value": 269.62,
+        "printed": "$269.62",
+        "original_label": "Total CAD"
+      }
+    },
+    "tax_lines": [
+      {
+        "type": "GST",
+        "name": "GST",
+        "rate": 5,
+        "base": 234.5,
+        "amount": 11.73,
+        "original_label": "GST (5%)"
+      },
+      {
+        "type": "QST",
+        "name": "QST",
+        "rate": 9.975,
+        "base": 234.5,
+        "amount": 23.39,
+        "original_label": "QST (9.975%)"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Office chair repair (labour)",
+        "qty": 2,
+        "unit_price": 85.0,
+        "tax_rate": 14.975,
+        "amount": 170.0
+      },
+      {
+        "description": "Replacement gas cylinder",
+        "qty": 1,
+        "unit_price": 64.5,
+        "tax_rate": 14.975,
+        "amount": 64.5
+      }
+    ],
+    "must_read": [
+      "ASL-2026-118",
+      "2026-12-04",
+      "269.62",
+      "23.39",
+      "Montreal"
+    ]
+  },
+  "ca/ca-qc-invoice-5.pdf": {
+    "kind": "digital_pdf",
+    "twin": "ca/ca-qc-invoice-5.pdf",
+    "purpose": [
+      "ocr",
+      "extraction"
+    ],
+    "heldout": true,
+    "heldout_set": "L4",
+    "language": "en",
+    "country": "CA",
+    "currency": "CAD",
+    "doc_type": "invoice",
+    "fields": {
+      "number": {
+        "value": "ASL-2026-118",
+        "printed": "ASL-2026-118",
+        "original_label": "Invoice #"
+      },
+      "date": {
+        "value": "2026-12-04",
+        "printed": "2026-12-04",
+        "original_label": "Date"
+      },
+      "seller_name": {
+        "value": "Atelier Saint-Laurent Inc. (SAMPLE)"
+      },
+      "buyer_name": {
+        "value": "Plateau Coworking (SAMPLE)",
+        "original_label": "Bill To"
+      },
+      "seller_tax_id": {
+        "value": "719203846RT0001",
+        "type": "CA_BN",
+        "original_label": "GST No."
+      },
+      "buyer_tax_id": {
+        "value": null
+      },
+      "subtotal": {
+        "value": 234.5,
+        "printed": "$234.50",
+        "original_label": "Subtotal"
+      },
+      "total": {
+        "value": 269.62,
+        "printed": "$269.62",
+        "original_label": "Total CAD"
+      }
+    },
+    "tax_lines": [
+      {
+        "type": "GST",
+        "name": "GST",
+        "rate": 5,
+        "base": 234.5,
+        "amount": 11.73,
+        "original_label": "GST (5%)"
+      },
+      {
+        "type": "QST",
+        "name": "QST",
+        "rate": 9.975,
+        "base": 234.5,
+        "amount": 23.39,
+        "original_label": "QST (9.975%)"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Office chair repair (labour)",
+        "qty": 2,
+        "unit_price": 85.0,
+        "tax_rate": 14.975,
+        "amount": 170.0
+      },
+      {
+        "description": "Replacement gas cylinder",
+        "qty": 1,
+        "unit_price": 64.5,
+        "tax_rate": 14.975,
+        "amount": 64.5
+      }
+    ],
+    "must_read": [
+      "ASL-2026-118",
+      "2026-12-04",
+      "269.62",
+      "23.39",
+      "Montreal"
+    ]
+  },
+  "de/de-brutto-5-scan.jpg": {
+    "kind": "scan_jpg",
+    "twin": "de/de-brutto-5.pdf",
+    "purpose": [
+      "ocr",
+      "extraction"
+    ],
+    "heldout": true,
+    "heldout_set": "L4",
+    "language": "de",
+    "country": "DE",
+    "currency": "EUR",
+    "doc_type": "invoice",
+    "fields": {
+      "number": {
+        "value": "RW-26-0457",
+        "printed": "RW-26-0457",
+        "original_label": "Rechnungs-Nr."
+      },
+      "date": {
+        "value": "2026-12-07",
+        "printed": "07.12.2026",
+        "original_label": "Datum"
+      },
+      "seller_name": {
+        "value": "Radwerk Lindenau (SAMPLE)"
+      },
+      "buyer_name": {
+        "value": "Jonas Bäcker (SAMPLE)",
+        "original_label": "Kunde"
+      },
+      "seller_tax_id": {
+        "value": "DE309182756",
+        "type": "DE_VAT",
+        "original_label": "USt-IdNr."
+      },
+      "buyer_tax_id": {
+        "value": null
+      },
+      "subtotal": {
+        "value": 54.37,
+        "printed": "54,37 €",
+        "original_label": "Nettobetrag"
+      },
+      "total": {
+        "value": 64.7,
+        "printed": "64,70 €",
+        "original_label": "Gesamtbetrag"
+      }
+    },
+    "tax_lines": [
+      {
+        "type": "VAT",
+        "name": "MwSt.",
+        "rate": 19,
+        "base": null,
+        "amount": 10.33,
+        "included": true,
+        "original_label": "enthaltene MwSt. 19 %"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Fahrradschlauch 28 Zoll",
+        "qty": 2,
+        "unit_price": 8.9,
+        "tax_rate": 19,
+        "amount": 17.8
+      },
+      {
+        "description": "Bremsbeläge (Satz)",
+        "qty": 1,
+        "unit_price": 21.9,
+        "tax_rate": 19,
+        "amount": 21.9
+      },
+      {
+        "description": "Montage",
+        "qty": 1,
+        "unit_price": 25.0,
+        "tax_rate": 19,
+        "amount": 25.0
+      }
+    ],
+    "must_read": [
+      "RW-26-0457",
+      "07.12.2026",
+      "64,70",
+      "Bremsbeläge",
+      "Straße",
+      "Bäcker"
+    ]
+  },
+  "de/de-brutto-5-scan.pdf": {
+    "kind": "scan_pdf",
+    "twin": "de/de-brutto-5.pdf",
+    "purpose": [
+      "ocr",
+      "extraction"
+    ],
+    "heldout": true,
+    "heldout_set": "L4",
+    "language": "de",
+    "country": "DE",
+    "currency": "EUR",
+    "doc_type": "invoice",
+    "fields": {
+      "number": {
+        "value": "RW-26-0457",
+        "printed": "RW-26-0457",
+        "original_label": "Rechnungs-Nr."
+      },
+      "date": {
+        "value": "2026-12-07",
+        "printed": "07.12.2026",
+        "original_label": "Datum"
+      },
+      "seller_name": {
+        "value": "Radwerk Lindenau (SAMPLE)"
+      },
+      "buyer_name": {
+        "value": "Jonas Bäcker (SAMPLE)",
+        "original_label": "Kunde"
+      },
+      "seller_tax_id": {
+        "value": "DE309182756",
+        "type": "DE_VAT",
+        "original_label": "USt-IdNr."
+      },
+      "buyer_tax_id": {
+        "value": null
+      },
+      "subtotal": {
+        "value": 54.37,
+        "printed": "54,37 €",
+        "original_label": "Nettobetrag"
+      },
+      "total": {
+        "value": 64.7,
+        "printed": "64,70 €",
+        "original_label": "Gesamtbetrag"
+      }
+    },
+    "tax_lines": [
+      {
+        "type": "VAT",
+        "name": "MwSt.",
+        "rate": 19,
+        "base": null,
+        "amount": 10.33,
+        "included": true,
+        "original_label": "enthaltene MwSt. 19 %"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Fahrradschlauch 28 Zoll",
+        "qty": 2,
+        "unit_price": 8.9,
+        "tax_rate": 19,
+        "amount": 17.8
+      },
+      {
+        "description": "Bremsbeläge (Satz)",
+        "qty": 1,
+        "unit_price": 21.9,
+        "tax_rate": 19,
+        "amount": 21.9
+      },
+      {
+        "description": "Montage",
+        "qty": 1,
+        "unit_price": 25.0,
+        "tax_rate": 19,
+        "amount": 25.0
+      }
+    ],
+    "must_read": [
+      "RW-26-0457",
+      "07.12.2026",
+      "64,70",
+      "Bremsbeläge",
+      "Straße",
+      "Bäcker"
+    ]
+  },
+  "de/de-brutto-5.pdf": {
+    "kind": "digital_pdf",
+    "twin": "de/de-brutto-5.pdf",
+    "purpose": [
+      "ocr",
+      "extraction"
+    ],
+    "heldout": true,
+    "heldout_set": "L4",
+    "language": "de",
+    "country": "DE",
+    "currency": "EUR",
+    "doc_type": "invoice",
+    "fields": {
+      "number": {
+        "value": "RW-26-0457",
+        "printed": "RW-26-0457",
+        "original_label": "Rechnungs-Nr."
+      },
+      "date": {
+        "value": "2026-12-07",
+        "printed": "07.12.2026",
+        "original_label": "Datum"
+      },
+      "seller_name": {
+        "value": "Radwerk Lindenau (SAMPLE)"
+      },
+      "buyer_name": {
+        "value": "Jonas Bäcker (SAMPLE)",
+        "original_label": "Kunde"
+      },
+      "seller_tax_id": {
+        "value": "DE309182756",
+        "type": "DE_VAT",
+        "original_label": "USt-IdNr."
+      },
+      "buyer_tax_id": {
+        "value": null
+      },
+      "subtotal": {
+        "value": 54.37,
+        "printed": "54,37 €",
+        "original_label": "Nettobetrag"
+      },
+      "total": {
+        "value": 64.7,
+        "printed": "64,70 €",
+        "original_label": "Gesamtbetrag"
+      }
+    },
+    "tax_lines": [
+      {
+        "type": "VAT",
+        "name": "MwSt.",
+        "rate": 19,
+        "base": null,
+        "amount": 10.33,
+        "included": true,
+        "original_label": "enthaltene MwSt. 19 %"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Fahrradschlauch 28 Zoll",
+        "qty": 2,
+        "unit_price": 8.9,
+        "tax_rate": 19,
+        "amount": 17.8
+      },
+      {
+        "description": "Bremsbeläge (Satz)",
+        "qty": 1,
+        "unit_price": 21.9,
+        "tax_rate": 19,
+        "amount": 21.9
+      },
+      {
+        "description": "Montage",
+        "qty": 1,
+        "unit_price": 25.0,
+        "tax_rate": 19,
+        "amount": 25.0
+      }
+    ],
+    "must_read": [
+      "RW-26-0457",
+      "07.12.2026",
+      "64,70",
+      "Bremsbeläge",
+      "Straße",
+      "Bäcker"
+    ]
+  },
+  "de/de-english-invoice-4-scan.jpg": {
+    "kind": "scan_jpg",
+    "twin": "de/de-english-invoice-4.pdf",
+    "purpose": [
+      "ocr",
+      "extraction"
+    ],
+    "heldout": true,
+    "heldout_set": "L3",
+    "language": "en",
+    "country": "DE",
+    "currency": "EUR",
+    "doc_type": "invoice",
+    "fields": {
+      "number": {
+        "value": "RS-26-1184",
+        "printed": "RS-26-1184",
+        "original_label": "Invoice no."
+      },
+      "date": {
+        "value": "2026-12-09",
+        "printed": "9 December 2026",
+        "original_label": "Date"
+      },
+      "due_date": {
+        "value": "2027-01-08",
+        "printed": "8 January 2027",
+        "original_label": "Due date"
+      },
+      "seller_name": {
+        "value": "Rheintal Sensorik GmbH (SAMPLE)"
+      },
+      "seller_tax_id": {
+        "value": "DE273645199",
+        "type": "DE_VAT",
+        "original_label": "VAT ID"
+      },
+      "buyer_name": {
+        "value": "Northgate Automation B.V. (SAMPLE)",
+        "original_label": "Bill to"
+      },
+      "subtotal": {
+        "value": 1105.0,
+        "printed": "EUR 1,105.00",
+        "original_label": "Net amount"
+      },
+      "total": {
+        "value": 1314.95,
+        "printed": "EUR 1,314.95",
+        "original_label": "Total amount"
+      }
+    },
+    "tax_lines": [
+      {
+        "type": "VAT",
+        "name": "VAT",
+        "rate": 19,
+        "base": 1105.0,
+        "amount": 209.95,
+        "original_label": "VAT 19%"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Industrial sensor module TX-40",
+        "qty": 10,
+        "unit_price": 86.5,
+        "tax_rate": 19,
+        "amount": 865.0
+      },
+      {
+        "description": "Calibration service (per unit)",
+        "qty": 10,
+        "unit_price": 24.0,
+        "tax_rate": 19,
+        "amount": 240.0
+      }
+    ],
+    "must_read": [
+      "RS-26-1184",
+      "DE273645199",
+      "1,314.95",
+      "Mannheim"
+    ]
+  },
+  "de/de-english-invoice-4-scan.pdf": {
+    "kind": "scan_pdf",
+    "twin": "de/de-english-invoice-4.pdf",
+    "purpose": [
+      "ocr",
+      "extraction"
+    ],
+    "heldout": true,
+    "heldout_set": "L3",
+    "language": "en",
+    "country": "DE",
+    "currency": "EUR",
+    "doc_type": "invoice",
+    "fields": {
+      "number": {
+        "value": "RS-26-1184",
+        "printed": "RS-26-1184",
+        "original_label": "Invoice no."
+      },
+      "date": {
+        "value": "2026-12-09",
+        "printed": "9 December 2026",
+        "original_label": "Date"
+      },
+      "due_date": {
+        "value": "2027-01-08",
+        "printed": "8 January 2027",
+        "original_label": "Due date"
+      },
+      "seller_name": {
+        "value": "Rheintal Sensorik GmbH (SAMPLE)"
+      },
+      "seller_tax_id": {
+        "value": "DE273645199",
+        "type": "DE_VAT",
+        "original_label": "VAT ID"
+      },
+      "buyer_name": {
+        "value": "Northgate Automation B.V. (SAMPLE)",
+        "original_label": "Bill to"
+      },
+      "subtotal": {
+        "value": 1105.0,
+        "printed": "EUR 1,105.00",
+        "original_label": "Net amount"
+      },
+      "total": {
+        "value": 1314.95,
+        "printed": "EUR 1,314.95",
+        "original_label": "Total amount"
+      }
+    },
+    "tax_lines": [
+      {
+        "type": "VAT",
+        "name": "VAT",
+        "rate": 19,
+        "base": 1105.0,
+        "amount": 209.95,
+        "original_label": "VAT 19%"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Industrial sensor module TX-40",
+        "qty": 10,
+        "unit_price": 86.5,
+        "tax_rate": 19,
+        "amount": 865.0
+      },
+      {
+        "description": "Calibration service (per unit)",
+        "qty": 10,
+        "unit_price": 24.0,
+        "tax_rate": 19,
+        "amount": 240.0
+      }
+    ],
+    "must_read": [
+      "RS-26-1184",
+      "DE273645199",
+      "1,314.95",
+      "Mannheim"
+    ]
+  },
+  "de/de-english-invoice-4.pdf": {
+    "kind": "digital_pdf",
+    "twin": "de/de-english-invoice-4.pdf",
+    "purpose": [
+      "ocr",
+      "extraction"
+    ],
+    "heldout": true,
+    "heldout_set": "L3",
+    "language": "en",
+    "country": "DE",
+    "currency": "EUR",
+    "doc_type": "invoice",
+    "fields": {
+      "number": {
+        "value": "RS-26-1184",
+        "printed": "RS-26-1184",
+        "original_label": "Invoice no."
+      },
+      "date": {
+        "value": "2026-12-09",
+        "printed": "9 December 2026",
+        "original_label": "Date"
+      },
+      "due_date": {
+        "value": "2027-01-08",
+        "printed": "8 January 2027",
+        "original_label": "Due date"
+      },
+      "seller_name": {
+        "value": "Rheintal Sensorik GmbH (SAMPLE)"
+      },
+      "seller_tax_id": {
+        "value": "DE273645199",
+        "type": "DE_VAT",
+        "original_label": "VAT ID"
+      },
+      "buyer_name": {
+        "value": "Northgate Automation B.V. (SAMPLE)",
+        "original_label": "Bill to"
+      },
+      "subtotal": {
+        "value": 1105.0,
+        "printed": "EUR 1,105.00",
+        "original_label": "Net amount"
+      },
+      "total": {
+        "value": 1314.95,
+        "printed": "EUR 1,314.95",
+        "original_label": "Total amount"
+      }
+    },
+    "tax_lines": [
+      {
+        "type": "VAT",
+        "name": "VAT",
+        "rate": 19,
+        "base": 1105.0,
+        "amount": 209.95,
+        "original_label": "VAT 19%"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Industrial sensor module TX-40",
+        "qty": 10,
+        "unit_price": 86.5,
+        "tax_rate": 19,
+        "amount": 865.0
+      },
+      {
+        "description": "Calibration service (per unit)",
+        "qty": 10,
+        "unit_price": 24.0,
+        "tax_rate": 19,
+        "amount": 240.0
+      }
+    ],
+    "must_read": [
+      "RS-26-1184",
+      "DE273645199",
+      "1,314.95",
+      "Mannheim"
+    ]
+  },
+  "de/de-rechnung-2-scan.jpg": {
+    "kind": "scan_jpg",
+    "twin": "de/de-rechnung-2.pdf",
+    "purpose": [
+      "ocr",
+      "extraction"
+    ],
+    "heldout": true,
+    "language": "de",
+    "country": "DE",
+    "currency": "EUR",
+    "doc_type": "invoice",
+    "fields": {
+      "number": {
+        "value": "2026/00517",
+        "printed": "2026/00517",
+        "original_label": "Rechnungs-Nr."
+      },
+      "date": {
+        "value": "2026-11-28",
+        "printed": "28.11.2026",
+        "original_label": "Datum"
+      },
+      "due_date": {
+        "value": "2026-12-12",
+        "printed": "12.12.2026",
+        "original_label": "Zahlungsziel"
+      },
+      "seller_name": {
+        "value": "Hoffmann Elektrotechnik e.K. (SAMPLE)"
+      },
+      "seller_tax_id": {
+        "value": "DE147369255",
+        "type": "DE_VAT",
+        "original_label": "USt-ID"
+      },
+      "buyer_name": {
+        "value": "Müller Gastronomie GmbH (SAMPLE)",
+        "original_label": "Kunde"
+      },
+      "subtotal": {
+        "value": 1657.0,
+        "printed": "1.657,00 EUR",
+        "original_label": "Summe netto"
+      },
+      "total": {
+        "value": 1971.83,
+        "printed": "1.971,83 EUR",
+        "original_label": "Rechnungsbetrag"
+      }
+    },
+    "tax_lines": [
+      {
+        "type": "VAT",
+        "name": "USt.",
+        "rate": 19,
+        "base": 1657.0,
+        "amount": 314.83,
+        "original_label": "USt. 19 %"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "LED-Panel 60 x 60 cm, neutralweiß",
+        "qty": 4,
+        "unit_price": 312.25,
+        "tax_rate": 19,
+        "amount": 1249.0
+      },
+      {
+        "description": "Montage und Inbetriebnahme (Std.)",
+        "qty": 6,
+        "unit_price": 68.0,
+        "tax_rate": 19,
+        "amount": 408.0
+      }
+    ],
+    "must_read": [
+      "2026/00517",
+      "28.11.2026",
+      "1.971,83",
+      "1.657,00",
+      "Köln",
+      "Müller",
+      "Königsallee",
+      "Düsseldorf",
+      "neutralweiß",
+      "überweisen"
+    ]
+  },
+  "de/de-rechnung-2-scan.pdf": {
+    "kind": "scan_pdf",
+    "twin": "de/de-rechnung-2.pdf",
+    "purpose": [
+      "ocr",
+      "extraction"
+    ],
+    "heldout": true,
+    "language": "de",
+    "country": "DE",
+    "currency": "EUR",
+    "doc_type": "invoice",
+    "fields": {
+      "number": {
+        "value": "2026/00517",
+        "printed": "2026/00517",
+        "original_label": "Rechnungs-Nr."
+      },
+      "date": {
+        "value": "2026-11-28",
+        "printed": "28.11.2026",
+        "original_label": "Datum"
+      },
+      "due_date": {
+        "value": "2026-12-12",
+        "printed": "12.12.2026",
+        "original_label": "Zahlungsziel"
+      },
+      "seller_name": {
+        "value": "Hoffmann Elektrotechnik e.K. (SAMPLE)"
+      },
+      "seller_tax_id": {
+        "value": "DE147369255",
+        "type": "DE_VAT",
+        "original_label": "USt-ID"
+      },
+      "buyer_name": {
+        "value": "Müller Gastronomie GmbH (SAMPLE)",
+        "original_label": "Kunde"
+      },
+      "subtotal": {
+        "value": 1657.0,
+        "printed": "1.657,00 EUR",
+        "original_label": "Summe netto"
+      },
+      "total": {
+        "value": 1971.83,
+        "printed": "1.971,83 EUR",
+        "original_label": "Rechnungsbetrag"
+      }
+    },
+    "tax_lines": [
+      {
+        "type": "VAT",
+        "name": "USt.",
+        "rate": 19,
+        "base": 1657.0,
+        "amount": 314.83,
+        "original_label": "USt. 19 %"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "LED-Panel 60 x 60 cm, neutralweiß",
+        "qty": 4,
+        "unit_price": 312.25,
+        "tax_rate": 19,
+        "amount": 1249.0
+      },
+      {
+        "description": "Montage und Inbetriebnahme (Std.)",
+        "qty": 6,
+        "unit_price": 68.0,
+        "tax_rate": 19,
+        "amount": 408.0
+      }
+    ],
+    "must_read": [
+      "2026/00517",
+      "28.11.2026",
+      "1.971,83",
+      "1.657,00",
+      "Köln",
+      "Müller",
+      "Königsallee",
+      "Düsseldorf",
+      "neutralweiß",
+      "überweisen"
+    ]
+  },
+  "de/de-rechnung-2.pdf": {
+    "kind": "digital_pdf",
+    "twin": "de/de-rechnung-2.pdf",
+    "purpose": [
+      "ocr",
+      "extraction"
+    ],
+    "heldout": true,
+    "language": "de",
+    "country": "DE",
+    "currency": "EUR",
+    "doc_type": "invoice",
+    "fields": {
+      "number": {
+        "value": "2026/00517",
+        "printed": "2026/00517",
+        "original_label": "Rechnungs-Nr."
+      },
+      "date": {
+        "value": "2026-11-28",
+        "printed": "28.11.2026",
+        "original_label": "Datum"
+      },
+      "due_date": {
+        "value": "2026-12-12",
+        "printed": "12.12.2026",
+        "original_label": "Zahlungsziel"
+      },
+      "seller_name": {
+        "value": "Hoffmann Elektrotechnik e.K. (SAMPLE)"
+      },
+      "seller_tax_id": {
+        "value": "DE147369255",
+        "type": "DE_VAT",
+        "original_label": "USt-ID"
+      },
+      "buyer_name": {
+        "value": "Müller Gastronomie GmbH (SAMPLE)",
+        "original_label": "Kunde"
+      },
+      "subtotal": {
+        "value": 1657.0,
+        "printed": "1.657,00 EUR",
+        "original_label": "Summe netto"
+      },
+      "total": {
+        "value": 1971.83,
+        "printed": "1.971,83 EUR",
+        "original_label": "Rechnungsbetrag"
+      }
+    },
+    "tax_lines": [
+      {
+        "type": "VAT",
+        "name": "USt.",
+        "rate": 19,
+        "base": 1657.0,
+        "amount": 314.83,
+        "original_label": "USt. 19 %"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "LED-Panel 60 x 60 cm, neutralweiß",
+        "qty": 4,
+        "unit_price": 312.25,
+        "tax_rate": 19,
+        "amount": 1249.0
+      },
+      {
+        "description": "Montage und Inbetriebnahme (Std.)",
+        "qty": 6,
+        "unit_price": 68.0,
+        "tax_rate": 19,
+        "amount": 408.0
+      }
+    ],
+    "must_read": [
+      "2026/00517",
+      "28.11.2026",
+      "1.971,83",
+      "1.657,00",
+      "Köln",
+      "Müller",
+      "Königsallee",
+      "Düsseldorf",
+      "neutralweiß",
+      "überweisen"
+    ]
+  },
+  "de/de-rechnung-photo.jpg": {
+    "kind": "photo_jpg",
+    "twin": "de/de-rechnung.pdf",
+    "purpose": [
+      "ocr",
+      "extraction"
+    ],
+    "language": "de",
+    "country": "DE",
+    "currency": "EUR",
+    "doc_type": "invoice",
+    "fields": {
+      "number": {
+        "value": "RE-2026-1042",
+        "printed": "RE-2026-1042",
+        "original_label": "Rechnungsnummer"
+      },
+      "date": {
+        "value": "2026-12-05",
+        "printed": "05.12.2026",
+        "original_label": "Rechnungsdatum"
+      },
+      "service_date": {
+        "value": "2026-12-03",
+        "printed": "03.12.2026",
+        "original_label": "Leistungsdatum"
+      },
+      "due_date": {
+        "value": "2026-12-19",
+        "printed": "19.12.2026",
+        "original_label": "Fälligkeitsdatum"
+      },
+      "seller_name": {
+        "value": "Bergmann Bürobedarf GmbH (SAMPLE)"
+      },
+      "seller_tax_id": {
+        "value": "DE815472932",
+        "type": "DE_VAT",
+        "original_label": "USt-IdNr."
+      },
+      "buyer_name": {
+        "value": "Schäfer & Söhne Handels KG (SAMPLE)",
+        "original_label": "Rechnungsempfänger"
+      },
+      "buyer_tax_id": {
+        "value": "DE273604187",
+        "type": "DE_VAT",
+        "original_label": "USt-IdNr."
+      },
+      "subtotal": {
+        "value": 201.4,
+        "printed": "201,40 €",
+        "original_label": "Nettobetrag"
+      },
+      "total": {
+        "value": 234.88,
+        "printed": "234,88 €",
+        "original_label": "Gesamtbetrag (EUR)"
+      }
+    },
+    "tax_lines": [
+      {
+        "type": "VAT",
+        "name": "MwSt.",
+        "rate": 19,
+        "base": 161.5,
+        "amount": 30.69,
+        "original_label": "zzgl. MwSt. 19 % auf 161,50 €"
+      },
+      {
+        "type": "VAT",
+        "name": "MwSt.",
+        "rate": 7,
+        "base": 39.9,
+        "amount": 2.79,
+        "original_label": "zzgl. MwSt. 7 % auf 39,90 €"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Druckerpapier A4, 80 g/m² (Karton, 5 x 500 Blatt)",
+        "qty": 5,
+        "unit_price": 24.9,
+        "tax_rate": 19,
+        "amount": 124.5
+      },
+      {
+        "description": "Kugelschreiber blau (50 Stück)",
+        "qty": 2,
+        "unit_price": 18.5,
+        "tax_rate": 19,
+        "amount": 37.0
+      },
+      {
+        "description": "Fachbuch: Buchführung für Einsteiger",
+        "qty": 1,
+        "unit_price": 39.9,
+        "tax_rate": 7,
+        "amount": 39.9
+      }
+    ],
+    "must_read": [
+      "RE-2026-1042",
+      "05.12.2026",
+      "DE815472932",
+      "DE273604187",
+      "234,88",
+      "201,40",
+      "Rechnungsnummer",
+      "Fälligkeitsdatum",
+      "Bürobedarf",
+      "Schäfer",
+      "Söhne",
+      "Hauptstraße",
+      "München",
+      "Buchführung",
+      "Stück"
+    ]
+  },
+  "de/de-rechnung-scan.jpg": {
+    "kind": "scan_jpg",
+    "twin": "de/de-rechnung.pdf",
+    "purpose": [
+      "ocr",
+      "extraction"
+    ],
+    "language": "de",
+    "country": "DE",
+    "currency": "EUR",
+    "doc_type": "invoice",
+    "fields": {
+      "number": {
+        "value": "RE-2026-1042",
+        "printed": "RE-2026-1042",
+        "original_label": "Rechnungsnummer"
+      },
+      "date": {
+        "value": "2026-12-05",
+        "printed": "05.12.2026",
+        "original_label": "Rechnungsdatum"
+      },
+      "service_date": {
+        "value": "2026-12-03",
+        "printed": "03.12.2026",
+        "original_label": "Leistungsdatum"
+      },
+      "due_date": {
+        "value": "2026-12-19",
+        "printed": "19.12.2026",
+        "original_label": "Fälligkeitsdatum"
+      },
+      "seller_name": {
+        "value": "Bergmann Bürobedarf GmbH (SAMPLE)"
+      },
+      "seller_tax_id": {
+        "value": "DE815472932",
+        "type": "DE_VAT",
+        "original_label": "USt-IdNr."
+      },
+      "buyer_name": {
+        "value": "Schäfer & Söhne Handels KG (SAMPLE)",
+        "original_label": "Rechnungsempfänger"
+      },
+      "buyer_tax_id": {
+        "value": "DE273604187",
+        "type": "DE_VAT",
+        "original_label": "USt-IdNr."
+      },
+      "subtotal": {
+        "value": 201.4,
+        "printed": "201,40 €",
+        "original_label": "Nettobetrag"
+      },
+      "total": {
+        "value": 234.88,
+        "printed": "234,88 €",
+        "original_label": "Gesamtbetrag (EUR)"
+      }
+    },
+    "tax_lines": [
+      {
+        "type": "VAT",
+        "name": "MwSt.",
+        "rate": 19,
+        "base": 161.5,
+        "amount": 30.69,
+        "original_label": "zzgl. MwSt. 19 % auf 161,50 €"
+      },
+      {
+        "type": "VAT",
+        "name": "MwSt.",
+        "rate": 7,
+        "base": 39.9,
+        "amount": 2.79,
+        "original_label": "zzgl. MwSt. 7 % auf 39,90 €"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Druckerpapier A4, 80 g/m² (Karton, 5 x 500 Blatt)",
+        "qty": 5,
+        "unit_price": 24.9,
+        "tax_rate": 19,
+        "amount": 124.5
+      },
+      {
+        "description": "Kugelschreiber blau (50 Stück)",
+        "qty": 2,
+        "unit_price": 18.5,
+        "tax_rate": 19,
+        "amount": 37.0
+      },
+      {
+        "description": "Fachbuch: Buchführung für Einsteiger",
+        "qty": 1,
+        "unit_price": 39.9,
+        "tax_rate": 7,
+        "amount": 39.9
+      }
+    ],
+    "must_read": [
+      "RE-2026-1042",
+      "05.12.2026",
+      "DE815472932",
+      "DE273604187",
+      "234,88",
+      "201,40",
+      "Rechnungsnummer",
+      "Fälligkeitsdatum",
+      "Bürobedarf",
+      "Schäfer",
+      "Söhne",
+      "Hauptstraße",
+      "München",
+      "Buchführung",
+      "Stück"
+    ]
+  },
+  "de/de-rechnung-scan.pdf": {
+    "kind": "scan_pdf",
+    "twin": "de/de-rechnung.pdf",
+    "purpose": [
+      "ocr",
+      "extraction"
+    ],
+    "language": "de",
+    "country": "DE",
+    "currency": "EUR",
+    "doc_type": "invoice",
+    "fields": {
+      "number": {
+        "value": "RE-2026-1042",
+        "printed": "RE-2026-1042",
+        "original_label": "Rechnungsnummer"
+      },
+      "date": {
+        "value": "2026-12-05",
+        "printed": "05.12.2026",
+        "original_label": "Rechnungsdatum"
+      },
+      "service_date": {
+        "value": "2026-12-03",
+        "printed": "03.12.2026",
+        "original_label": "Leistungsdatum"
+      },
+      "due_date": {
+        "value": "2026-12-19",
+        "printed": "19.12.2026",
+        "original_label": "Fälligkeitsdatum"
+      },
+      "seller_name": {
+        "value": "Bergmann Bürobedarf GmbH (SAMPLE)"
+      },
+      "seller_tax_id": {
+        "value": "DE815472932",
+        "type": "DE_VAT",
+        "original_label": "USt-IdNr."
+      },
+      "buyer_name": {
+        "value": "Schäfer & Söhne Handels KG (SAMPLE)",
+        "original_label": "Rechnungsempfänger"
+      },
+      "buyer_tax_id": {
+        "value": "DE273604187",
+        "type": "DE_VAT",
+        "original_label": "USt-IdNr."
+      },
+      "subtotal": {
+        "value": 201.4,
+        "printed": "201,40 €",
+        "original_label": "Nettobetrag"
+      },
+      "total": {
+        "value": 234.88,
+        "printed": "234,88 €",
+        "original_label": "Gesamtbetrag (EUR)"
+      }
+    },
+    "tax_lines": [
+      {
+        "type": "VAT",
+        "name": "MwSt.",
+        "rate": 19,
+        "base": 161.5,
+        "amount": 30.69,
+        "original_label": "zzgl. MwSt. 19 % auf 161,50 €"
+      },
+      {
+        "type": "VAT",
+        "name": "MwSt.",
+        "rate": 7,
+        "base": 39.9,
+        "amount": 2.79,
+        "original_label": "zzgl. MwSt. 7 % auf 39,90 €"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Druckerpapier A4, 80 g/m² (Karton, 5 x 500 Blatt)",
+        "qty": 5,
+        "unit_price": 24.9,
+        "tax_rate": 19,
+        "amount": 124.5
+      },
+      {
+        "description": "Kugelschreiber blau (50 Stück)",
+        "qty": 2,
+        "unit_price": 18.5,
+        "tax_rate": 19,
+        "amount": 37.0
+      },
+      {
+        "description": "Fachbuch: Buchführung für Einsteiger",
+        "qty": 1,
+        "unit_price": 39.9,
+        "tax_rate": 7,
+        "amount": 39.9
+      }
+    ],
+    "must_read": [
+      "RE-2026-1042",
+      "05.12.2026",
+      "DE815472932",
+      "DE273604187",
+      "234,88",
+      "201,40",
+      "Rechnungsnummer",
+      "Fälligkeitsdatum",
+      "Bürobedarf",
+      "Schäfer",
+      "Söhne",
+      "Hauptstraße",
+      "München",
+      "Buchführung",
+      "Stück"
+    ]
+  },
+  "de/de-rechnung.pdf": {
+    "kind": "digital_pdf",
+    "twin": "de/de-rechnung.pdf",
+    "purpose": [
+      "ocr",
+      "extraction"
+    ],
+    "language": "de",
+    "country": "DE",
+    "currency": "EUR",
+    "doc_type": "invoice",
+    "fields": {
+      "number": {
+        "value": "RE-2026-1042",
+        "printed": "RE-2026-1042",
+        "original_label": "Rechnungsnummer"
+      },
+      "date": {
+        "value": "2026-12-05",
+        "printed": "05.12.2026",
+        "original_label": "Rechnungsdatum"
+      },
+      "service_date": {
+        "value": "2026-12-03",
+        "printed": "03.12.2026",
+        "original_label": "Leistungsdatum"
+      },
+      "due_date": {
+        "value": "2026-12-19",
+        "printed": "19.12.2026",
+        "original_label": "Fälligkeitsdatum"
+      },
+      "seller_name": {
+        "value": "Bergmann Bürobedarf GmbH (SAMPLE)"
+      },
+      "seller_tax_id": {
+        "value": "DE815472932",
+        "type": "DE_VAT",
+        "original_label": "USt-IdNr."
+      },
+      "buyer_name": {
+        "value": "Schäfer & Söhne Handels KG (SAMPLE)",
+        "original_label": "Rechnungsempfänger"
+      },
+      "buyer_tax_id": {
+        "value": "DE273604187",
+        "type": "DE_VAT",
+        "original_label": "USt-IdNr."
+      },
+      "subtotal": {
+        "value": 201.4,
+        "printed": "201,40 €",
+        "original_label": "Nettobetrag"
+      },
+      "total": {
+        "value": 234.88,
+        "printed": "234,88 €",
+        "original_label": "Gesamtbetrag (EUR)"
+      }
+    },
+    "tax_lines": [
+      {
+        "type": "VAT",
+        "name": "MwSt.",
+        "rate": 19,
+        "base": 161.5,
+        "amount": 30.69,
+        "original_label": "zzgl. MwSt. 19 % auf 161,50 €"
+      },
+      {
+        "type": "VAT",
+        "name": "MwSt.",
+        "rate": 7,
+        "base": 39.9,
+        "amount": 2.79,
+        "original_label": "zzgl. MwSt. 7 % auf 39,90 €"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Druckerpapier A4, 80 g/m² (Karton, 5 x 500 Blatt)",
+        "qty": 5,
+        "unit_price": 24.9,
+        "tax_rate": 19,
+        "amount": 124.5
+      },
+      {
+        "description": "Kugelschreiber blau (50 Stück)",
+        "qty": 2,
+        "unit_price": 18.5,
+        "tax_rate": 19,
+        "amount": 37.0
+      },
+      {
+        "description": "Fachbuch: Buchführung für Einsteiger",
+        "qty": 1,
+        "unit_price": 39.9,
+        "tax_rate": 7,
+        "amount": 39.9
+      }
+    ],
+    "must_read": [
+      "RE-2026-1042",
+      "05.12.2026",
+      "DE815472932",
+      "DE273604187",
+      "234,88",
+      "201,40",
+      "Rechnungsnummer",
+      "Fälligkeitsdatum",
+      "Bürobedarf",
+      "Schäfer",
+      "Söhne",
+      "Hauptstraße",
+      "München",
+      "Buchführung",
+      "Stück"
+    ]
+  },
+  "fr/fr-facture-scan.jpg": {
+    "kind": "scan_jpg",
+    "twin": "fr/fr-facture.pdf",
+    "purpose": [
+      "ocr"
+    ],
+    "language": "fr",
+    "country": "FR",
+    "currency": "EUR",
+    "doc_type": "invoice",
+    "fields": {
+      "number": {
+        "value": "F-2026-0587",
+        "printed": "F-2026-0587",
+        "original_label": "N° de facture"
+      },
+      "date": {
+        "value": "2026-12-05",
+        "printed": "05/12/2026",
+        "original_label": "Date de facture"
+      },
+      "due_date": {
+        "value": "2027-01-04",
+        "printed": "04/01/2027",
+        "original_label": "Date d'échéance"
+      },
+      "seller_name": {
+        "value": "Atelier Lumière SARL (SAMPLE)"
+      },
+      "seller_tax_id": {
+        "value": "FR44732829320",
+        "type": "FR_VAT",
+        "original_label": "N° TVA intracommunautaire"
+      },
+      "buyer_name": {
+        "value": "Boulangerie Dupré & Fils (SAMPLE)",
+        "original_label": "Facturé à"
+      },
+      "buyer_tax_id": {
+        "value": null
+      },
+      "subtotal": {
+        "value": 618.0,
+        "printed": "618,00 €",
+        "original_label": "Total HT"
+      },
+      "total": {
+        "value": 741.6,
+        "printed": "741,60 €",
+        "original_label": "Total TTC (EUR)"
+      }
+    },
+    "tax_lines": [
+      {
+        "type": "VAT",
+        "name": "TVA",
+        "rate": 20,
+        "base": 618.0,
+        "amount": 123.6,
+        "original_label": "TVA 20 %"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Éclairage LED pour vitrine",
+        "qty": 2,
+        "unit_price": 189.0,
+        "tax_rate": 20,
+        "amount": 378.0
+      },
+      {
+        "description": "Installation électrique (main-d'œuvre)",
+        "qty": 1,
+        "unit_price": 240.0,
+        "tax_rate": 20,
+        "amount": 240.0
+      }
+    ],
+    "must_read": [
+      "F-2026-0587",
+      "05/12/2026",
+      "FR44732829320",
+      "741,60",
+      "Lumière",
+      "Éclairage",
+      "électrique",
+      "œuvre",
+      "échéance",
+      "Désignation",
+      "Facturé"
+    ]
+  },
+  "fr/fr-facture-scan.pdf": {
+    "kind": "scan_pdf",
+    "twin": "fr/fr-facture.pdf",
+    "purpose": [
+      "ocr"
+    ],
+    "language": "fr",
+    "country": "FR",
+    "currency": "EUR",
+    "doc_type": "invoice",
+    "fields": {
+      "number": {
+        "value": "F-2026-0587",
+        "printed": "F-2026-0587",
+        "original_label": "N° de facture"
+      },
+      "date": {
+        "value": "2026-12-05",
+        "printed": "05/12/2026",
+        "original_label": "Date de facture"
+      },
+      "due_date": {
+        "value": "2027-01-04",
+        "printed": "04/01/2027",
+        "original_label": "Date d'échéance"
+      },
+      "seller_name": {
+        "value": "Atelier Lumière SARL (SAMPLE)"
+      },
+      "seller_tax_id": {
+        "value": "FR44732829320",
+        "type": "FR_VAT",
+        "original_label": "N° TVA intracommunautaire"
+      },
+      "buyer_name": {
+        "value": "Boulangerie Dupré & Fils (SAMPLE)",
+        "original_label": "Facturé à"
+      },
+      "buyer_tax_id": {
+        "value": null
+      },
+      "subtotal": {
+        "value": 618.0,
+        "printed": "618,00 €",
+        "original_label": "Total HT"
+      },
+      "total": {
+        "value": 741.6,
+        "printed": "741,60 €",
+        "original_label": "Total TTC (EUR)"
+      }
+    },
+    "tax_lines": [
+      {
+        "type": "VAT",
+        "name": "TVA",
+        "rate": 20,
+        "base": 618.0,
+        "amount": 123.6,
+        "original_label": "TVA 20 %"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Éclairage LED pour vitrine",
+        "qty": 2,
+        "unit_price": 189.0,
+        "tax_rate": 20,
+        "amount": 378.0
+      },
+      {
+        "description": "Installation électrique (main-d'œuvre)",
+        "qty": 1,
+        "unit_price": 240.0,
+        "tax_rate": 20,
+        "amount": 240.0
+      }
+    ],
+    "must_read": [
+      "F-2026-0587",
+      "05/12/2026",
+      "FR44732829320",
+      "741,60",
+      "Lumière",
+      "Éclairage",
+      "électrique",
+      "œuvre",
+      "échéance",
+      "Désignation",
+      "Facturé"
+    ]
+  },
+  "fr/fr-facture.pdf": {
+    "kind": "digital_pdf",
+    "twin": "fr/fr-facture.pdf",
+    "purpose": [
+      "ocr"
+    ],
+    "language": "fr",
+    "country": "FR",
+    "currency": "EUR",
+    "doc_type": "invoice",
+    "fields": {
+      "number": {
+        "value": "F-2026-0587",
+        "printed": "F-2026-0587",
+        "original_label": "N° de facture"
+      },
+      "date": {
+        "value": "2026-12-05",
+        "printed": "05/12/2026",
+        "original_label": "Date de facture"
+      },
+      "due_date": {
+        "value": "2027-01-04",
+        "printed": "04/01/2027",
+        "original_label": "Date d'échéance"
+      },
+      "seller_name": {
+        "value": "Atelier Lumière SARL (SAMPLE)"
+      },
+      "seller_tax_id": {
+        "value": "FR44732829320",
+        "type": "FR_VAT",
+        "original_label": "N° TVA intracommunautaire"
+      },
+      "buyer_name": {
+        "value": "Boulangerie Dupré & Fils (SAMPLE)",
+        "original_label": "Facturé à"
+      },
+      "buyer_tax_id": {
+        "value": null
+      },
+      "subtotal": {
+        "value": 618.0,
+        "printed": "618,00 €",
+        "original_label": "Total HT"
+      },
+      "total": {
+        "value": 741.6,
+        "printed": "741,60 €",
+        "original_label": "Total TTC (EUR)"
+      }
+    },
+    "tax_lines": [
+      {
+        "type": "VAT",
+        "name": "TVA",
+        "rate": 20,
+        "base": 618.0,
+        "amount": 123.6,
+        "original_label": "TVA 20 %"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Éclairage LED pour vitrine",
+        "qty": 2,
+        "unit_price": 189.0,
+        "tax_rate": 20,
+        "amount": 378.0
+      },
+      {
+        "description": "Installation électrique (main-d'œuvre)",
+        "qty": 1,
+        "unit_price": 240.0,
+        "tax_rate": 20,
+        "amount": 240.0
+      }
+    ],
+    "must_read": [
+      "F-2026-0587",
+      "05/12/2026",
+      "FR44732829320",
+      "741,60",
+      "Lumière",
+      "Éclairage",
+      "électrique",
+      "œuvre",
+      "échéance",
+      "Désignation",
+      "Facturé"
+    ]
+  },
+  "india/sample-payment-receipt.pdf": {
+    "kind": "digital_pdf",
+    "twin": null,
+    "purpose": [
+      "ocr",
+      "extraction"
+    ],
+    "language": "en",
+    "country": "IN",
+    "currency": "INR",
+    "doc_type": "payment_receipt",
+    "fields": {
+      "number": {
+        "value": "SST/RCPT/0291"
+      },
+      "date": {
+        "value": "2026-12-08"
+      },
+      "seller_name": {
+        "value": "Sunrise Stationery Traders (SAMPLE)"
+      },
+      "buyer_name": {
+        "value": "Demo Ledger Pvt Ltd"
+      },
+      "seller_tax_id": {
+        "value": "27AAKFS9876Q1ZT",
+        "type": "IN_GSTIN"
+      },
+      "buyer_tax_id": {
+        "value": "27AABCD1234E1Z8",
+        "type": "IN_GSTIN"
+      },
+      "total": {
+        "value": 18366.0
+      },
+      "against_invoice": {
+        "value": "SST/2026-27/0418"
+      }
+    },
+    "tax_lines": [],
+    "line_items_count": 0,
+    "must_read": [
+      "SST/RCPT/0291",
+      "27AAKFS9876Q1ZT",
+      "18,366.00"
+    ],
+    "note": "Indian sample, re-made in the L1 rework with made-up GSTINs that pass the format and check-digit rules (not registered)."
+  },
+  "india/sample-purchase-invoice.pdf": {
+    "kind": "digital_pdf",
+    "twin": null,
+    "purpose": [
+      "ocr",
+      "extraction"
+    ],
+    "language": "en",
+    "country": "IN",
+    "currency": "INR",
+    "doc_type": "invoice",
+    "fields": {
+      "number": {
+        "value": "SST/2026-27/0418"
+      },
+      "date": {
+        "value": "2026-12-05"
+      },
+      "seller_name": {
+        "value": "Sunrise Stationery Traders (SAMPLE)"
+      },
+      "buyer_name": {
+        "value": "Demo Ledger Pvt Ltd"
+      },
+      "seller_tax_id": {
+        "value": "27AAKFS9876Q1ZT",
+        "type": "IN_GSTIN"
+      },
+      "buyer_tax_id": {
+        "value": "27AABCD1234E1Z8",
+        "type": "IN_GSTIN"
+      },
+      "total": {
+        "value": 18366.0
+      },
+      "due_date": {
+        "value": "2026-12-20",
+        "printed": "20-12-2026"
+      },
+      "subtotal": {
+        "value": 16200.0
+      }
+    },
+    "tax_lines": [
+      {
+        "type": "CGST",
+        "name": "CGST",
+        "amount": 1083.0,
+        "base": 16200.0
+      },
+      {
+        "type": "SGST",
+        "name": "SGST",
+        "amount": 1083.0,
+        "base": 16200.0
+      }
+    ],
+    "line_items_count": 3,
+    "must_read": [
+      "SST/2026-27/0418",
+      "27AAKFS9876Q1ZT",
+      "18,366.00"
+    ],
+    "note": "Indian sample, re-made in the L1 rework with made-up GSTINs that pass the format and check-digit rules (not registered)."
+  },
+  "india/sample-sales-invoice.pdf": {
+    "kind": "digital_pdf",
+    "twin": null,
+    "purpose": [
+      "ocr",
+      "extraction"
+    ],
+    "language": "en",
+    "country": "IN",
+    "currency": "INR",
+    "doc_type": "invoice",
+    "fields": {
+      "number": {
+        "value": "DLP/INV/2026/1107"
+      },
+      "date": {
+        "value": "2026-12-01"
+      },
+      "seller_name": {
+        "value": "Demo Ledger Pvt Ltd"
+      },
+      "buyer_name": {
+        "value": "Bluewave Retail LLP (SAMPLE)"
+      },
+      "seller_tax_id": {
+        "value": "27AABCD1234E1Z8",
+        "type": "IN_GSTIN"
+      },
+      "buyer_tax_id": {
+        "value": "29AAQFB4321K1Z6",
+        "type": "IN_GSTIN"
+      },
+      "total": {
+        "value": 27140.0
+      },
+      "subtotal": {
+        "value": 23000.0
+      }
+    },
+    "tax_lines": [
+      {
+        "type": "IGST",
+        "name": "IGST",
+        "amount": 4140.0,
+        "base": 23000.0
+      }
+    ],
+    "line_items_count": 2,
+    "must_read": [
+      "DLP/INV/2026/1107",
+      "27AABCD1234E1Z8",
+      "27,140.00"
+    ],
+    "note": "Indian sample, re-made in the L1 rework with made-up GSTINs that pass the format and check-digit rules (not registered)."
+  },
+  "india/sample-scanned-invoice-digital.pdf": {
+    "kind": "digital_pdf",
+    "twin": null,
+    "purpose": [
+      "ocr",
+      "extraction"
+    ],
+    "language": "en",
+    "country": "IN",
+    "currency": "INR",
+    "doc_type": "invoice",
+    "fields": {
+      "number": {
+        "value": "GPH-2026-0733"
+      },
+      "date": {
+        "value": "2026-12-03"
+      },
+      "seller_name": {
+        "value": "Greenleaf Print House (SAMPLE)"
+      },
+      "buyer_name": {
+        "value": "Demo Ledger Pvt Ltd"
+      },
+      "seller_tax_id": {
+        "value": "27AAGFG5555P1ZR",
+        "type": "IN_GSTIN"
+      },
+      "buyer_tax_id": {
+        "value": "27AABCD1234E1Z8",
+        "type": "IN_GSTIN"
+      },
+      "total": {
+        "value": 6077.0
+      },
+      "subtotal": {
+        "value": 5150.0
+      }
+    },
+    "tax_lines": [
+      {
+        "type": "CGST",
+        "name": "CGST",
+        "amount": 463.5,
+        "base": 5150.0
+      },
+      {
+        "type": "SGST",
+        "name": "SGST",
+        "amount": 463.5,
+        "base": 5150.0
+      }
+    ],
+    "line_items_count": 2,
+    "must_read": [
+      "GPH-2026-0733",
+      "27AAGFG5555P1ZR",
+      "6,077.00"
+    ],
+    "note": "Indian sample, re-made in the L1 rework with made-up GSTINs that pass the format and check-digit rules (not registered)."
+  },
+  "india/sample-scanned-invoice.jpg": {
+    "kind": "scan_jpg",
+    "twin": "india/sample-scanned-invoice-digital.pdf",
+    "purpose": [
+      "ocr",
+      "extraction"
+    ],
+    "language": "en",
+    "country": "IN",
+    "currency": "INR",
+    "doc_type": "invoice",
+    "fields": {
+      "number": {
+        "value": "GPH-2026-0733"
+      },
+      "date": {
+        "value": "2026-12-03"
+      },
+      "seller_name": {
+        "value": "Greenleaf Print House (SAMPLE)"
+      },
+      "buyer_name": {
+        "value": "Demo Ledger Pvt Ltd"
+      },
+      "seller_tax_id": {
+        "value": "27AAGFG5555P1ZR",
+        "type": "IN_GSTIN"
+      },
+      "buyer_tax_id": {
+        "value": "27AABCD1234E1Z8",
+        "type": "IN_GSTIN"
+      },
+      "total": {
+        "value": 6077.0
+      },
+      "subtotal": {
+        "value": 5150.0
+      }
+    },
+    "tax_lines": [
+      {
+        "type": "CGST",
+        "name": "CGST",
+        "amount": 463.5,
+        "base": 5150.0
+      },
+      {
+        "type": "SGST",
+        "name": "SGST",
+        "amount": 463.5,
+        "base": 5150.0
+      }
+    ],
+    "line_items_count": 2,
+    "must_read": [
+      "GPH-2026-0733",
+      "27AAGFG5555P1ZR",
+      "6,077.00"
+    ],
+    "note": "Indian sample, re-made in the L1 rework with made-up GSTINs that pass the format and check-digit rules (not registered)."
+  },
+  "india/sample-scanned-invoice.pdf": {
+    "kind": "scan_pdf",
+    "twin": "india/sample-scanned-invoice-digital.pdf",
+    "purpose": [
+      "ocr",
+      "extraction"
+    ],
+    "language": "en",
+    "country": "IN",
+    "currency": "INR",
+    "doc_type": "invoice",
+    "fields": {
+      "number": {
+        "value": "GPH-2026-0733"
+      },
+      "date": {
+        "value": "2026-12-03"
+      },
+      "seller_name": {
+        "value": "Greenleaf Print House (SAMPLE)"
+      },
+      "buyer_name": {
+        "value": "Demo Ledger Pvt Ltd"
+      },
+      "seller_tax_id": {
+        "value": "27AAGFG5555P1ZR",
+        "type": "IN_GSTIN"
+      },
+      "buyer_tax_id": {
+        "value": "27AABCD1234E1Z8",
+        "type": "IN_GSTIN"
+      },
+      "total": {
+        "value": 6077.0
+      },
+      "subtotal": {
+        "value": 5150.0
+      }
+    },
+    "tax_lines": [
+      {
+        "type": "CGST",
+        "name": "CGST",
+        "amount": 463.5,
+        "base": 5150.0
+      },
+      {
+        "type": "SGST",
+        "name": "SGST",
+        "amount": 463.5,
+        "base": 5150.0
+      }
+    ],
+    "line_items_count": 2,
+    "must_read": [
+      "GPH-2026-0733",
+      "27AAGFG5555P1ZR",
+      "6,077.00"
+    ],
+    "note": "Indian sample, re-made in the L1 rework with made-up GSTINs that pass the format and check-digit rules (not registered)."
+  },
+  "uk/uk-invoice-2-photo.jpg": {
+    "kind": "photo_jpg",
+    "twin": "uk/uk-invoice-2.pdf",
+    "purpose": [
+      "ocr",
+      "extraction"
+    ],
+    "heldout": true,
+    "language": "en",
+    "country": "GB",
+    "currency": "GBP",
+    "doc_type": "invoice",
+    "fields": {
+      "number": {
+        "value": "PPW/2026/118",
+        "printed": "PPW/2026/118",
+        "original_label": "Invoice Number"
+      },
+      "date": {
+        "value": "2026-11-28",
+        "printed": "28 November 2026",
+        "original_label": "Date of issue"
+      },
+      "due_date": {
+        "value": "2026-12-28",
+        "printed": "28 December 2026",
+        "original_label": "Payment due"
+      },
+      "seller_name": {
+        "value": "Pennine Print Works Ltd (SAMPLE)"
+      },
+      "seller_tax_id": {
+        "value": "GB731624845",
+        "type": "GB_VAT",
+        "original_label": "VAT No."
+      },
+      "buyer_name": {
+        "value": "Moorside Events Ltd (SAMPLE)",
+        "original_label": "Invoice to"
+      },
+      "subtotal": {
+        "value": 470.3,
+        "printed": "£470.30",
+        "original_label": "Net total"
+      },
+      "total": {
+        "value": 564.36,
+        "printed": "£564.36",
+        "original_label": "Amount due"
+      }
+    },
+    "tax_lines": [
+      {
+        "type": "VAT",
+        "name": "VAT",
+        "rate": 20,
+        "base": 470.3,
+        "amount": 94.06,
+        "original_label": "VAT (20%)"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Business cards, 400gsm (box of 500)",
+        "qty": 6,
+        "unit_price": 38.4,
+        "tax_rate": 20,
+        "amount": 230.4
+      },
+      {
+        "description": "Roll-up banner 850 x 2000 mm",
+        "qty": 2,
+        "unit_price": 119.95,
+        "tax_rate": 20,
+        "amount": 239.9
+      }
+    ],
+    "must_read": [
+      "PPW/2026/118",
+      "GB731624845",
+      "564.36",
+      "470.30",
+      "November"
+    ]
+  },
+  "uk/uk-invoice-2-scan.jpg": {
+    "kind": "scan_jpg",
+    "twin": "uk/uk-invoice-2.pdf",
+    "purpose": [
+      "ocr",
+      "extraction"
+    ],
+    "heldout": true,
+    "language": "en",
+    "country": "GB",
+    "currency": "GBP",
+    "doc_type": "invoice",
+    "fields": {
+      "number": {
+        "value": "PPW/2026/118",
+        "printed": "PPW/2026/118",
+        "original_label": "Invoice Number"
+      },
+      "date": {
+        "value": "2026-11-28",
+        "printed": "28 November 2026",
+        "original_label": "Date of issue"
+      },
+      "due_date": {
+        "value": "2026-12-28",
+        "printed": "28 December 2026",
+        "original_label": "Payment due"
+      },
+      "seller_name": {
+        "value": "Pennine Print Works Ltd (SAMPLE)"
+      },
+      "seller_tax_id": {
+        "value": "GB731624845",
+        "type": "GB_VAT",
+        "original_label": "VAT No."
+      },
+      "buyer_name": {
+        "value": "Moorside Events Ltd (SAMPLE)",
+        "original_label": "Invoice to"
+      },
+      "subtotal": {
+        "value": 470.3,
+        "printed": "£470.30",
+        "original_label": "Net total"
+      },
+      "total": {
+        "value": 564.36,
+        "printed": "£564.36",
+        "original_label": "Amount due"
+      }
+    },
+    "tax_lines": [
+      {
+        "type": "VAT",
+        "name": "VAT",
+        "rate": 20,
+        "base": 470.3,
+        "amount": 94.06,
+        "original_label": "VAT (20%)"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Business cards, 400gsm (box of 500)",
+        "qty": 6,
+        "unit_price": 38.4,
+        "tax_rate": 20,
+        "amount": 230.4
+      },
+      {
+        "description": "Roll-up banner 850 x 2000 mm",
+        "qty": 2,
+        "unit_price": 119.95,
+        "tax_rate": 20,
+        "amount": 239.9
+      }
+    ],
+    "must_read": [
+      "PPW/2026/118",
+      "GB731624845",
+      "564.36",
+      "470.30",
+      "November"
+    ]
+  },
+  "uk/uk-invoice-2-scan.pdf": {
+    "kind": "scan_pdf",
+    "twin": "uk/uk-invoice-2.pdf",
+    "purpose": [
+      "ocr",
+      "extraction"
+    ],
+    "heldout": true,
+    "language": "en",
+    "country": "GB",
+    "currency": "GBP",
+    "doc_type": "invoice",
+    "fields": {
+      "number": {
+        "value": "PPW/2026/118",
+        "printed": "PPW/2026/118",
+        "original_label": "Invoice Number"
+      },
+      "date": {
+        "value": "2026-11-28",
+        "printed": "28 November 2026",
+        "original_label": "Date of issue"
+      },
+      "due_date": {
+        "value": "2026-12-28",
+        "printed": "28 December 2026",
+        "original_label": "Payment due"
+      },
+      "seller_name": {
+        "value": "Pennine Print Works Ltd (SAMPLE)"
+      },
+      "seller_tax_id": {
+        "value": "GB731624845",
+        "type": "GB_VAT",
+        "original_label": "VAT No."
+      },
+      "buyer_name": {
+        "value": "Moorside Events Ltd (SAMPLE)",
+        "original_label": "Invoice to"
+      },
+      "subtotal": {
+        "value": 470.3,
+        "printed": "£470.30",
+        "original_label": "Net total"
+      },
+      "total": {
+        "value": 564.36,
+        "printed": "£564.36",
+        "original_label": "Amount due"
+      }
+    },
+    "tax_lines": [
+      {
+        "type": "VAT",
+        "name": "VAT",
+        "rate": 20,
+        "base": 470.3,
+        "amount": 94.06,
+        "original_label": "VAT (20%)"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Business cards, 400gsm (box of 500)",
+        "qty": 6,
+        "unit_price": 38.4,
+        "tax_rate": 20,
+        "amount": 230.4
+      },
+      {
+        "description": "Roll-up banner 850 x 2000 mm",
+        "qty": 2,
+        "unit_price": 119.95,
+        "tax_rate": 20,
+        "amount": 239.9
+      }
+    ],
+    "must_read": [
+      "PPW/2026/118",
+      "GB731624845",
+      "564.36",
+      "470.30",
+      "November"
+    ]
+  },
+  "uk/uk-invoice-2.pdf": {
+    "kind": "digital_pdf",
+    "twin": "uk/uk-invoice-2.pdf",
+    "purpose": [
+      "ocr",
+      "extraction"
+    ],
+    "heldout": true,
+    "language": "en",
+    "country": "GB",
+    "currency": "GBP",
+    "doc_type": "invoice",
+    "fields": {
+      "number": {
+        "value": "PPW/2026/118",
+        "printed": "PPW/2026/118",
+        "original_label": "Invoice Number"
+      },
+      "date": {
+        "value": "2026-11-28",
+        "printed": "28 November 2026",
+        "original_label": "Date of issue"
+      },
+      "due_date": {
+        "value": "2026-12-28",
+        "printed": "28 December 2026",
+        "original_label": "Payment due"
+      },
+      "seller_name": {
+        "value": "Pennine Print Works Ltd (SAMPLE)"
+      },
+      "seller_tax_id": {
+        "value": "GB731624845",
+        "type": "GB_VAT",
+        "original_label": "VAT No."
+      },
+      "buyer_name": {
+        "value": "Moorside Events Ltd (SAMPLE)",
+        "original_label": "Invoice to"
+      },
+      "subtotal": {
+        "value": 470.3,
+        "printed": "£470.30",
+        "original_label": "Net total"
+      },
+      "total": {
+        "value": 564.36,
+        "printed": "£564.36",
+        "original_label": "Amount due"
+      }
+    },
+    "tax_lines": [
+      {
+        "type": "VAT",
+        "name": "VAT",
+        "rate": 20,
+        "base": 470.3,
+        "amount": 94.06,
+        "original_label": "VAT (20%)"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Business cards, 400gsm (box of 500)",
+        "qty": 6,
+        "unit_price": 38.4,
+        "tax_rate": 20,
+        "amount": 230.4
+      },
+      {
+        "description": "Roll-up banner 850 x 2000 mm",
+        "qty": 2,
+        "unit_price": 119.95,
+        "tax_rate": 20,
+        "amount": 239.9
+      }
+    ],
+    "must_read": [
+      "PPW/2026/118",
+      "GB731624845",
+      "564.36",
+      "470.30",
+      "November"
+    ]
+  },
+  "uk/uk-invoice-5-scan.jpg": {
+    "kind": "scan_jpg",
+    "twin": "uk/uk-invoice-5.pdf",
+    "purpose": [
+      "ocr",
+      "extraction"
+    ],
+    "heldout": true,
+    "heldout_set": "L4",
+    "language": "en",
+    "country": "GB",
+    "currency": "GBP",
+    "doc_type": "invoice",
+    "fields": {
+      "number": {
+        "value": "HD-5521",
+        "printed": "HD-5521",
+        "original_label": "Invoice No"
+      },
+      "date": {
+        "value": "2026-12-02",
+        "printed": "02/12/2026",
+        "original_label": "Invoice Date"
+      },
+      "due_date": {
+        "value": "2027-01-01",
+        "printed": "01/01/2027",
+        "original_label": "Payment Due"
+      },
+      "seller_name": {
+        "value": "Harbourside Digital Ltd (SAMPLE)"
+      },
+      "buyer_name": {
+        "value": "Meadow Lane Nursery Ltd (SAMPLE)",
+        "original_label": "Invoice To"
+      },
+      "seller_tax_id": {
+        "value": "GB441729352",
+        "type": "GB_VAT",
+        "original_label": "VAT Reg. No."
+      },
+      "buyer_tax_id": {
+        "value": "GB662015857",
+        "type": "GB_VAT",
+        "original_label": "Customer VAT No"
+      },
+      "subtotal": {
+        "value": 520.0,
+        "printed": "£520.00",
+        "original_label": "Net Total"
+      },
+      "total": {
+        "value": 606.0,
+        "printed": "£606.00",
+        "original_label": "Total Due (GBP)"
+      }
+    },
+    "tax_lines": [
+      {
+        "type": "VAT",
+        "name": "VAT",
+        "rate": 20,
+        "base": 400.0,
+        "amount": 80.0,
+        "original_label": "VAT @ 20% on £400.00"
+      },
+      {
+        "type": "VAT",
+        "name": "VAT",
+        "rate": 5,
+        "base": 120.0,
+        "amount": 6.0,
+        "original_label": "VAT @ 5% on £120.00"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Website maintenance (December)",
+        "qty": 1,
+        "unit_price": 400.0,
+        "tax_rate": 20,
+        "amount": 400.0
+      },
+      {
+        "description": "Children's safety signs (pack)",
+        "qty": 4,
+        "unit_price": 30.0,
+        "tax_rate": 5,
+        "amount": 120.0
+      }
+    ],
+    "must_read": [
+      "HD-5521",
+      "02/12/2026",
+      "606.00",
+      "80.00",
+      "6.00",
+      "Harbourside"
+    ]
+  },
+  "uk/uk-invoice-5-scan.pdf": {
+    "kind": "scan_pdf",
+    "twin": "uk/uk-invoice-5.pdf",
+    "purpose": [
+      "ocr",
+      "extraction"
+    ],
+    "heldout": true,
+    "heldout_set": "L4",
+    "language": "en",
+    "country": "GB",
+    "currency": "GBP",
+    "doc_type": "invoice",
+    "fields": {
+      "number": {
+        "value": "HD-5521",
+        "printed": "HD-5521",
+        "original_label": "Invoice No"
+      },
+      "date": {
+        "value": "2026-12-02",
+        "printed": "02/12/2026",
+        "original_label": "Invoice Date"
+      },
+      "due_date": {
+        "value": "2027-01-01",
+        "printed": "01/01/2027",
+        "original_label": "Payment Due"
+      },
+      "seller_name": {
+        "value": "Harbourside Digital Ltd (SAMPLE)"
+      },
+      "buyer_name": {
+        "value": "Meadow Lane Nursery Ltd (SAMPLE)",
+        "original_label": "Invoice To"
+      },
+      "seller_tax_id": {
+        "value": "GB441729352",
+        "type": "GB_VAT",
+        "original_label": "VAT Reg. No."
+      },
+      "buyer_tax_id": {
+        "value": "GB662015857",
+        "type": "GB_VAT",
+        "original_label": "Customer VAT No"
+      },
+      "subtotal": {
+        "value": 520.0,
+        "printed": "£520.00",
+        "original_label": "Net Total"
+      },
+      "total": {
+        "value": 606.0,
+        "printed": "£606.00",
+        "original_label": "Total Due (GBP)"
+      }
+    },
+    "tax_lines": [
+      {
+        "type": "VAT",
+        "name": "VAT",
+        "rate": 20,
+        "base": 400.0,
+        "amount": 80.0,
+        "original_label": "VAT @ 20% on £400.00"
+      },
+      {
+        "type": "VAT",
+        "name": "VAT",
+        "rate": 5,
+        "base": 120.0,
+        "amount": 6.0,
+        "original_label": "VAT @ 5% on £120.00"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Website maintenance (December)",
+        "qty": 1,
+        "unit_price": 400.0,
+        "tax_rate": 20,
+        "amount": 400.0
+      },
+      {
+        "description": "Children's safety signs (pack)",
+        "qty": 4,
+        "unit_price": 30.0,
+        "tax_rate": 5,
+        "amount": 120.0
+      }
+    ],
+    "must_read": [
+      "HD-5521",
+      "02/12/2026",
+      "606.00",
+      "80.00",
+      "6.00",
+      "Harbourside"
+    ]
+  },
+  "uk/uk-invoice-5.pdf": {
+    "kind": "digital_pdf",
+    "twin": "uk/uk-invoice-5.pdf",
+    "purpose": [
+      "ocr",
+      "extraction"
+    ],
+    "heldout": true,
+    "heldout_set": "L4",
+    "language": "en",
+    "country": "GB",
+    "currency": "GBP",
+    "doc_type": "invoice",
+    "fields": {
+      "number": {
+        "value": "HD-5521",
+        "printed": "HD-5521",
+        "original_label": "Invoice No"
+      },
+      "date": {
+        "value": "2026-12-02",
+        "printed": "02/12/2026",
+        "original_label": "Invoice Date"
+      },
+      "due_date": {
+        "value": "2027-01-01",
+        "printed": "01/01/2027",
+        "original_label": "Payment Due"
+      },
+      "seller_name": {
+        "value": "Harbourside Digital Ltd (SAMPLE)"
+      },
+      "buyer_name": {
+        "value": "Meadow Lane Nursery Ltd (SAMPLE)",
+        "original_label": "Invoice To"
+      },
+      "seller_tax_id": {
+        "value": "GB441729352",
+        "type": "GB_VAT",
+        "original_label": "VAT Reg. No."
+      },
+      "buyer_tax_id": {
+        "value": "GB662015857",
+        "type": "GB_VAT",
+        "original_label": "Customer VAT No"
+      },
+      "subtotal": {
+        "value": 520.0,
+        "printed": "£520.00",
+        "original_label": "Net Total"
+      },
+      "total": {
+        "value": 606.0,
+        "printed": "£606.00",
+        "original_label": "Total Due (GBP)"
+      }
+    },
+    "tax_lines": [
+      {
+        "type": "VAT",
+        "name": "VAT",
+        "rate": 20,
+        "base": 400.0,
+        "amount": 80.0,
+        "original_label": "VAT @ 20% on £400.00"
+      },
+      {
+        "type": "VAT",
+        "name": "VAT",
+        "rate": 5,
+        "base": 120.0,
+        "amount": 6.0,
+        "original_label": "VAT @ 5% on £120.00"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Website maintenance (December)",
+        "qty": 1,
+        "unit_price": 400.0,
+        "tax_rate": 20,
+        "amount": 400.0
+      },
+      {
+        "description": "Children's safety signs (pack)",
+        "qty": 4,
+        "unit_price": 30.0,
+        "tax_rate": 5,
+        "amount": 120.0
+      }
+    ],
+    "must_read": [
+      "HD-5521",
+      "02/12/2026",
+      "606.00",
+      "80.00",
+      "6.00",
+      "Harbourside"
+    ]
+  },
+  "uk/uk-vat-invoice-photo.jpg": {
+    "kind": "photo_jpg",
+    "twin": "uk/uk-vat-invoice.pdf",
+    "purpose": [
+      "ocr",
+      "extraction"
+    ],
+    "language": "en",
+    "country": "GB",
+    "currency": "GBP",
+    "doc_type": "invoice",
+    "fields": {
+      "number": {
+        "value": "TOS-58213",
+        "printed": "TOS-58213",
+        "original_label": "Invoice No"
+      },
+      "date": {
+        "value": "2026-12-05",
+        "printed": "05/12/2026",
+        "original_label": "Invoice Date"
+      },
+      "due_date": {
+        "value": "2027-01-04",
+        "printed": "04/01/2027",
+        "original_label": "Due Date"
+      },
+      "seller_name": {
+        "value": "Thistle & Oak Supplies Ltd (SAMPLE)"
+      },
+      "seller_tax_id": {
+        "value": "GB482917318",
+        "type": "GB_VAT",
+        "original_label": "VAT Reg No"
+      },
+      "buyer_name": {
+        "value": "Harbourview Consulting Ltd (SAMPLE)",
+        "original_label": "Bill To"
+      },
+      "buyer_tax_id": {
+        "value": null
+      },
+      "subtotal": {
+        "value": 473.0,
+        "printed": "£473.00",
+        "original_label": "Subtotal (net)"
+      },
+      "total": {
+        "value": 554.85,
+        "printed": "£554.85",
+        "original_label": "Total (GBP)"
+      }
+    },
+    "tax_lines": [
+      {
+        "type": "VAT",
+        "name": "VAT",
+        "rate": 20,
+        "base": 388.0,
+        "amount": 77.6,
+        "original_label": "VAT @ 20%"
+      },
+      {
+        "type": "VAT",
+        "name": "VAT",
+        "rate": 5,
+        "base": 85.0,
+        "amount": 4.25,
+        "original_label": "VAT @ 5%"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Office chairs, ergonomic, black",
+        "qty": 2,
+        "unit_price": 149.0,
+        "tax_rate": 20,
+        "amount": 298.0
+      },
+      {
+        "description": "LED desk lamps",
+        "qty": 4,
+        "unit_price": 22.5,
+        "tax_rate": 20,
+        "amount": 90.0
+      },
+      {
+        "description": "Children's car seat (reduced rate)",
+        "qty": 1,
+        "unit_price": 85.0,
+        "tax_rate": 5,
+        "amount": 85.0
+      }
+    ],
+    "must_read": [
+      "TOS-58213",
+      "05/12/2026",
+      "482",
+      "554.85",
+      "473.00",
+      "Children's",
+      "£"
+    ]
+  },
+  "uk/uk-vat-invoice-scan.jpg": {
+    "kind": "scan_jpg",
+    "twin": "uk/uk-vat-invoice.pdf",
+    "purpose": [
+      "ocr",
+      "extraction"
+    ],
+    "language": "en",
+    "country": "GB",
+    "currency": "GBP",
+    "doc_type": "invoice",
+    "fields": {
+      "number": {
+        "value": "TOS-58213",
+        "printed": "TOS-58213",
+        "original_label": "Invoice No"
+      },
+      "date": {
+        "value": "2026-12-05",
+        "printed": "05/12/2026",
+        "original_label": "Invoice Date"
+      },
+      "due_date": {
+        "value": "2027-01-04",
+        "printed": "04/01/2027",
+        "original_label": "Due Date"
+      },
+      "seller_name": {
+        "value": "Thistle & Oak Supplies Ltd (SAMPLE)"
+      },
+      "seller_tax_id": {
+        "value": "GB482917318",
+        "type": "GB_VAT",
+        "original_label": "VAT Reg No"
+      },
+      "buyer_name": {
+        "value": "Harbourview Consulting Ltd (SAMPLE)",
+        "original_label": "Bill To"
+      },
+      "buyer_tax_id": {
+        "value": null
+      },
+      "subtotal": {
+        "value": 473.0,
+        "printed": "£473.00",
+        "original_label": "Subtotal (net)"
+      },
+      "total": {
+        "value": 554.85,
+        "printed": "£554.85",
+        "original_label": "Total (GBP)"
+      }
+    },
+    "tax_lines": [
+      {
+        "type": "VAT",
+        "name": "VAT",
+        "rate": 20,
+        "base": 388.0,
+        "amount": 77.6,
+        "original_label": "VAT @ 20%"
+      },
+      {
+        "type": "VAT",
+        "name": "VAT",
+        "rate": 5,
+        "base": 85.0,
+        "amount": 4.25,
+        "original_label": "VAT @ 5%"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Office chairs, ergonomic, black",
+        "qty": 2,
+        "unit_price": 149.0,
+        "tax_rate": 20,
+        "amount": 298.0
+      },
+      {
+        "description": "LED desk lamps",
+        "qty": 4,
+        "unit_price": 22.5,
+        "tax_rate": 20,
+        "amount": 90.0
+      },
+      {
+        "description": "Children's car seat (reduced rate)",
+        "qty": 1,
+        "unit_price": 85.0,
+        "tax_rate": 5,
+        "amount": 85.0
+      }
+    ],
+    "must_read": [
+      "TOS-58213",
+      "05/12/2026",
+      "482",
+      "554.85",
+      "473.00",
+      "Children's",
+      "£"
+    ]
+  },
+  "uk/uk-vat-invoice-scan.pdf": {
+    "kind": "scan_pdf",
+    "twin": "uk/uk-vat-invoice.pdf",
+    "purpose": [
+      "ocr",
+      "extraction"
+    ],
+    "language": "en",
+    "country": "GB",
+    "currency": "GBP",
+    "doc_type": "invoice",
+    "fields": {
+      "number": {
+        "value": "TOS-58213",
+        "printed": "TOS-58213",
+        "original_label": "Invoice No"
+      },
+      "date": {
+        "value": "2026-12-05",
+        "printed": "05/12/2026",
+        "original_label": "Invoice Date"
+      },
+      "due_date": {
+        "value": "2027-01-04",
+        "printed": "04/01/2027",
+        "original_label": "Due Date"
+      },
+      "seller_name": {
+        "value": "Thistle & Oak Supplies Ltd (SAMPLE)"
+      },
+      "seller_tax_id": {
+        "value": "GB482917318",
+        "type": "GB_VAT",
+        "original_label": "VAT Reg No"
+      },
+      "buyer_name": {
+        "value": "Harbourview Consulting Ltd (SAMPLE)",
+        "original_label": "Bill To"
+      },
+      "buyer_tax_id": {
+        "value": null
+      },
+      "subtotal": {
+        "value": 473.0,
+        "printed": "£473.00",
+        "original_label": "Subtotal (net)"
+      },
+      "total": {
+        "value": 554.85,
+        "printed": "£554.85",
+        "original_label": "Total (GBP)"
+      }
+    },
+    "tax_lines": [
+      {
+        "type": "VAT",
+        "name": "VAT",
+        "rate": 20,
+        "base": 388.0,
+        "amount": 77.6,
+        "original_label": "VAT @ 20%"
+      },
+      {
+        "type": "VAT",
+        "name": "VAT",
+        "rate": 5,
+        "base": 85.0,
+        "amount": 4.25,
+        "original_label": "VAT @ 5%"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Office chairs, ergonomic, black",
+        "qty": 2,
+        "unit_price": 149.0,
+        "tax_rate": 20,
+        "amount": 298.0
+      },
+      {
+        "description": "LED desk lamps",
+        "qty": 4,
+        "unit_price": 22.5,
+        "tax_rate": 20,
+        "amount": 90.0
+      },
+      {
+        "description": "Children's car seat (reduced rate)",
+        "qty": 1,
+        "unit_price": 85.0,
+        "tax_rate": 5,
+        "amount": 85.0
+      }
+    ],
+    "must_read": [
+      "TOS-58213",
+      "05/12/2026",
+      "482",
+      "554.85",
+      "473.00",
+      "Children's",
+      "£"
+    ]
+  },
+  "uk/uk-vat-invoice.pdf": {
+    "kind": "digital_pdf",
+    "twin": "uk/uk-vat-invoice.pdf",
+    "purpose": [
+      "ocr",
+      "extraction"
+    ],
+    "language": "en",
+    "country": "GB",
+    "currency": "GBP",
+    "doc_type": "invoice",
+    "fields": {
+      "number": {
+        "value": "TOS-58213",
+        "printed": "TOS-58213",
+        "original_label": "Invoice No"
+      },
+      "date": {
+        "value": "2026-12-05",
+        "printed": "05/12/2026",
+        "original_label": "Invoice Date"
+      },
+      "due_date": {
+        "value": "2027-01-04",
+        "printed": "04/01/2027",
+        "original_label": "Due Date"
+      },
+      "seller_name": {
+        "value": "Thistle & Oak Supplies Ltd (SAMPLE)"
+      },
+      "seller_tax_id": {
+        "value": "GB482917318",
+        "type": "GB_VAT",
+        "original_label": "VAT Reg No"
+      },
+      "buyer_name": {
+        "value": "Harbourview Consulting Ltd (SAMPLE)",
+        "original_label": "Bill To"
+      },
+      "buyer_tax_id": {
+        "value": null
+      },
+      "subtotal": {
+        "value": 473.0,
+        "printed": "£473.00",
+        "original_label": "Subtotal (net)"
+      },
+      "total": {
+        "value": 554.85,
+        "printed": "£554.85",
+        "original_label": "Total (GBP)"
+      }
+    },
+    "tax_lines": [
+      {
+        "type": "VAT",
+        "name": "VAT",
+        "rate": 20,
+        "base": 388.0,
+        "amount": 77.6,
+        "original_label": "VAT @ 20%"
+      },
+      {
+        "type": "VAT",
+        "name": "VAT",
+        "rate": 5,
+        "base": 85.0,
+        "amount": 4.25,
+        "original_label": "VAT @ 5%"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Office chairs, ergonomic, black",
+        "qty": 2,
+        "unit_price": 149.0,
+        "tax_rate": 20,
+        "amount": 298.0
+      },
+      {
+        "description": "LED desk lamps",
+        "qty": 4,
+        "unit_price": 22.5,
+        "tax_rate": 20,
+        "amount": 90.0
+      },
+      {
+        "description": "Children's car seat (reduced rate)",
+        "qty": 1,
+        "unit_price": 85.0,
+        "tax_rate": 5,
+        "amount": 85.0
+      }
+    ],
+    "must_read": [
+      "TOS-58213",
+      "05/12/2026",
+      "482",
+      "554.85",
+      "473.00",
+      "Children's",
+      "£"
+    ]
+  }
+}

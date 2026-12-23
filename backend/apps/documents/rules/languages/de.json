@@ -1,0 +1,53 @@
+{
+  "_help": "German label words (Deutsch). Each entry is a pattern (regular expression, lower case, umlauts allowed). The language is only a hint: labels of ALL language files are always used. Never used to decide the country.",
+  "language": "de",
+  "name": "German",
+  "fields": {
+    "due_date": ["^f[äa]lligkeit(sdatum)?$", "^f[äa]llig\\s*(am|bis)?$", "^zahlbar\\s*bis$", "^zahlungsziel$"],
+    "number": [
+      "^rechnungs?[\\s-]*(nummer|nr\\.?)$",
+      "^re[\\s.-]*nr\\.?$",
+      "^beleg(nummer|[\\s-]*nr\\.?)$",
+      "^gutschrifts?[\\s-]*(nummer|nr\\.?)$",
+      "^quittungs?[\\s-]*(nummer|nr\\.?)$"
+    ],
+    "date": ["^rechnungsdatum$", "^belegdatum$", "^datum$", "^ausstellungsdatum$", "^leistungsdatum$"],
+    "payment_reference": ["^verwendungszweck$"],
+    "taxable_value": [
+      "^(nettobetrag|zwischensumme|summe\\s*netto|netto(summe|betrag)?|gesamt\\s*netto|warenwert)\\b",
+      "^summe\\s*\\(?netto\\)?"
+    ],
+    "total": [
+      "^(gesamtbetrag|rechnungsbetrag|endbetrag|bruttobetrag|gesamtsumme|zahlbetrag|summe\\s*brutto|gesamt\\s*brutto|zu\\s*zahlen(der\\s*betrag)?)\\b",
+      "^gesamt$",
+      "^summe$"
+    ]
+  },
+  "total_rank": [
+    ["^(gesamtbetrag|rechnungsbetrag|endbetrag|zahlbetrag|zu\\s*zahlen)", 5],
+    ["^(bruttobetrag|gesamtsumme|summe\\s*brutto|gesamt\\s*brutto)", 4]
+  ],
+  "buyer_labels": [
+    "rechnungsempf[äa]nger", "rechnungsadresse", "empf[äa]nger", "kunde", "auftraggeber", "lieferanschrift"
+  ],
+  "title_words": ["rechnung", "gutschrift", "quittung", "proforma[-\\s]*rechnung", "storno(rechnung)?"],
+  "receipt_words": ["quittung", "zahlungsbest[äa]tigung"],
+  "invoice_words": ["rechnung", "gutschrift"],
+  "columns": {
+    "description": ["(beschreibung|bezeichnung|artikel|leistung|position\\s*text|produkt)"],
+    "qty": ["^(menge|anzahl|stk|stück)\\b"],
+    "rate": ["^(einzelpreis|e-?preis|preis|stückpreis)"],
+    "gst_rate": ["(mwst|ust|steuer)\\s*(%|satz)?"],
+    "amount": ["(gesamtpreis|gesamt|betrag|summe|netto)"]
+  },
+  "header_words": [
+    "pos", "pos.", "position", "beschreibung", "bezeichnung", "artikel", "leistung", "menge", "anzahl", "einheit",
+    "stk", "einzelpreis", "e-preis", "preis", "gesamtpreis", "gesamt", "betrag", "summe", "mwst", "ust", "netto",
+    "artikelnr", "art.-nr", "rabatt"
+  ],
+  "months": {
+    "januar": 1, "jänner": 1, "jan": 1, "februar": 2, "feb": 2, "märz": 3, "mär": 3, "mrz": 3, "april": 4,
+    "apr": 4, "mai": 5, "juni": 6, "jun": 6, "juli": 7, "jul": 7, "august": 8, "aug": 8, "september": 9,
+    "sep": 9, "sept": 9, "oktober": 10, "okt": 10, "november": 11, "nov": 11, "dezember": 12, "dez": 12
+  }
+}

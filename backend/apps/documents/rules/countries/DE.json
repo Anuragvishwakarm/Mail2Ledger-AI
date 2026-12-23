@@ -1,0 +1,22 @@
+{
+  "_help": "Rules for one country. decimal: the decimal mark ('.' in 1,234.56 or ',' in 1.234,56). date_order: DMY (day first), MDY (month first) or unclear (both are used, so a date like 03/04/2026 is marked yellow). currency: ISO code. dollar: what a '$' means here (null = not used). tax_ids: [name, pattern] used as evidence for the country. address_words / postal_code / tax_names: more evidence. The language of the invoice is never used.",
+  "code": "DE",
+  "name": "Germany",
+  "decimal": ",",
+  "date_order": "DMY",
+  "currency": "EUR",
+  "dollar": null,
+  "tax_ids": [
+    [
+      "DE_VAT",
+      "\\bDE\\s?\\d{3}\\s?\\d{3}\\s?\\d{3}(?!\\d)"
+    ]
+  ],
+  "address_words": [
+    "\\b(deutschland|germany)\\b"
+  ],
+  "postal_code": null,
+  "tax_names": [
+    "\\b(mwst|ust)\\b"
+  ]
+}

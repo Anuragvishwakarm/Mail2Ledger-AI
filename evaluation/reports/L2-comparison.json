@@ -1,0 +1,3114 @@
+{
+  "current": {
+    "label": "l2-current",
+    "summary": {
+      "ocr": {
+        "Canada": {
+          "files": 4,
+          "char_accuracy": 0.9824,
+          "word_accuracy": 0.9926,
+          "accented_word_accuracy": null,
+          "must_read": [
+            22,
+            22
+          ],
+          "mean_confidence": 0.9982,
+          "seconds_per_page": 2.875
+        },
+        "Germany held-out": {
+          "files": 2,
+          "char_accuracy": 0.9071,
+          "word_accuracy": 0.8807,
+          "accented_word_accuracy": 0.0,
+          "must_read": [
+            8,
+            20
+          ],
+          "mean_confidence": 0.9876,
+          "seconds_per_page": 2.48
+        },
+        "Germany": {
+          "files": 3,
+          "char_accuracy": 0.9379,
+          "word_accuracy": 0.8641,
+          "accented_word_accuracy": 0.0,
+          "must_read": [
+            21,
+            45
+          ],
+          "mean_confidence": 0.9972,
+          "seconds_per_page": 4.15
+        },
+        "France": {
+          "files": 2,
+          "char_accuracy": 0.9808,
+          "word_accuracy": 0.9667,
+          "accented_word_accuracy": 0.9286,
+          "must_read": [
+            20,
+            22
+          ],
+          "mean_confidence": 0.9964,
+          "seconds_per_page": 3.125
+        },
+        "India": {
+          "files": 2,
+          "char_accuracy": 0.9866,
+          "word_accuracy": 0.991,
+          "accented_word_accuracy": null,
+          "must_read": [
+            6,
+            6
+          ],
+          "mean_confidence": 0.995,
+          "seconds_per_page": 3.045
+        },
+        "UK held-out": {
+          "files": 3,
+          "char_accuracy": 0.9819,
+          "word_accuracy": 0.9762,
+          "accented_word_accuracy": null,
+          "must_read": [
+            15,
+            15
+          ],
+          "mean_confidence": 0.9947,
+          "seconds_per_page": 2.6067
+        },
+        "UK": {
+          "files": 3,
+          "char_accuracy": 0.9878,
+          "word_accuracy": 0.9866,
+          "accented_word_accuracy": null,
+          "must_read": [
+            21,
+            21
+          ],
+          "mean_confidence": 0.9977,
+          "seconds_per_page": 3.8067
+        }
+      },
+      "extraction": {
+        "Canada, digital PDF": {
+          "app": {
+            "key_fields": [
+              12,
+              14
+            ],
+            "currency": [
+              0,
+              2
+            ],
+            "tax_lines": [
+              0,
+              3
+            ],
+            "tax_ids": [
+              0,
+              2
+            ],
+            "line_items": [
+              2,
+              2
+            ]
+          },
+          "proposed": {
+            "key_fields": [
+              14,
+              14
+            ],
+            "currency": [
+              2,
+              2
+            ],
+            "tax_lines": [
+              3,
+              3
+            ],
+            "tax_ids": [
+              2,
+              2
+            ],
+            "line_items": [
+              2,
+              2
+            ]
+          }
+        },
+        "Canada, scan/photo": {
+          "app": {
+            "key_fields": [
+              24,
+              28
+            ],
+            "currency": [
+              0,
+              4
+            ],
+            "tax_lines": [
+              0,
+              6
+            ],
+            "tax_ids": [
+              0,
+              4
+            ],
+            "line_items": [
+              4,
+              4
+            ]
+          },
+          "proposed": {
+            "key_fields": [
+              28,
+              28
+            ],
+            "currency": [
+              4,
+              4
+            ],
+            "tax_lines": [
+              6,
+              6
+            ],
+            "tax_ids": [
+              4,
+              4
+            ],
+            "line_items": [
+              4,
+              4
+            ]
+          }
+        },
+        "Germany held-out, digital PDF": {
+          "app": {
+            "key_fields": [
+              0,
+              7
+            ],
+            "currency": [
+              1,
+              1
+            ],
+            "tax_lines": [
+              0,
+              1
+            ],
+            "tax_ids": [
+              0,
+              1
+            ],
+            "line_items": [
+              0,
+              1
+            ]
+          },
+          "proposed": {
+            "key_fields": [
+              6,
+              7
+            ],
+            "currency": [
+              1,
+              1
+            ],
+            "tax_lines": [
+              1,
+              1
+            ],
+            "tax_ids": [
+              1,
+              1
+            ],
+            "line_items": [
+              0,
+              1
+            ]
+          }
+        },
+        "Germany held-out, scan/photo": {
+          "app": {
+            "key_fields": [
+              0,
+              14
+            ],
+            "currency": [
+              2,
+              2
+            ],
+            "tax_lines": [
+              0,
+              2
+            ],
+            "tax_ids": [
+              0,
+              2
+            ],
+            "line_items": [
+              0,
+              2
+            ]
+          },
+          "proposed": {
+            "key_fields": [
+              10,
+              14
+            ],
+            "currency": [
+              2,
+              2
+            ],
+            "tax_lines": [
+              2,
+              2
+            ],
+            "tax_ids": [
+              2,
+              2
+            ],
+            "line_items": [
+              0,
+              2
+            ]
+          }
+        },
+        "Germany, digital PDF": {
+          "app": {
+            "key_fields": [
+              0,
+              7
+            ],
+            "currency": [
+              1,
+              1
+            ],
+            "tax_lines": [
+              0,
+              2
+            ],
+            "tax_ids": [
+              0,
+              2
+            ],
+            "line_items": [
+              0,
+              1
+            ]
+          },
+          "proposed": {
+            "key_fields": [
+              7,
+              7
+            ],
+            "currency": [
+              1,
+              1
+            ],
+            "tax_lines": [
+              2,
+              2
+            ],
+            "tax_ids": [
+              2,
+              2
+            ],
+            "line_items": [
+              1,
+              1
+            ]
+          }
+        },
+        "Germany, scan/photo": {
+          "app": {
+            "key_fields": [
+              0,
+              21
+            ],
+            "currency": [
+              3,
+              3
+            ],
+            "tax_lines": [
+              0,
+              6
+            ],
+            "tax_ids": [
+              0,
+              6
+            ],
+            "line_items": [
+              0,
+              3
+            ]
+          },
+          "proposed": {
+            "key_fields": [
+              15,
+              21
+            ],
+            "currency": [
+              3,
+              3
+            ],
+            "tax_lines": [
+              6,
+              6
+            ],
+            "tax_ids": [
+              6,
+              6
+            ],
+            "line_items": [
+              3,
+              3
+            ]
+          }
+        },
+        "India, digital PDF": {
+          "app": {
+            "key_fields": [
+              24,
+              24
+            ],
+            "currency": [
+              4,
+              4
+            ],
+            "tax_lines": [
+              5,
+              5
+            ],
+            "tax_ids": [
+              8,
+              8
+            ],
+            "line_items": [
+              3,
+              3
+            ]
+          },
+          "proposed": {
+            "key_fields": [
+              24,
+              24
+            ],
+            "currency": [
+              4,
+              4
+            ],
+            "tax_lines": [
+              5,
+              5
+            ],
+            "tax_ids": [
+              8,
+              8
+            ],
+            "line_items": [
+              3,
+              3
+            ]
+          }
+        },
+        "India, scan/photo": {
+          "app": {
+            "key_fields": [
+              12,
+              12
+            ],
+            "currency": [
+              2,
+              2
+            ],
+            "tax_lines": [
+              4,
+              4
+            ],
+            "tax_ids": [
+              4,
+              4
+            ],
+            "line_items": [
+              2,
+              2
+            ]
+          },
+          "proposed": {
+            "key_fields": [
+              12,
+              12
+            ],
+            "currency": [
+              2,
+              2
+            ],
+            "tax_lines": [
+              4,
+              4
+            ],
+            "tax_ids": [
+              4,
+              4
+            ],
+            "line_items": [
+              2,
+              2
+            ]
+          }
+        },
+        "UK held-out, digital PDF": {
+          "app": {
+            "key_fields": [
+              6,
+              7
+            ],
+            "currency": [
+              0,
+              1
+            ],
+            "tax_lines": [
+              0,
+              1
+            ],
+            "tax_ids": [
+              0,
+              1
+            ],
+            "line_items": [
+              1,
+              1
+            ]
+          },
+          "proposed": {
+            "key_fields": [
+              5,
+              7
+            ],
+            "currency": [
+              1,
+              1
+            ],
+            "tax_lines": [
+              1,
+              1
+            ],
+            "tax_ids": [
+              1,
+              1
+            ],
+            "line_items": [
+              1,
+              1
+            ]
+          }
+        },
+        "UK held-out, scan/photo": {
+          "app": {
+            "key_fields": [
+              18,
+              21
+            ],
+            "currency": [
+              0,
+              3
+            ],
+            "tax_lines": [
+              0,
+              3
+            ],
+            "tax_ids": [
+              0,
+              3
+            ],
+            "line_items": [
+              3,
+              3
+            ]
+          },
+          "proposed": {
+            "key_fields": [
+              15,
+              21
+            ],
+            "currency": [
+              3,
+              3
+            ],
+            "tax_lines": [
+              3,
+              3
+            ],
+            "tax_ids": [
+              3,
+              3
+            ],
+            "line_items": [
+              3,
+              3
+            ]
+          }
+        },
+        "UK, digital PDF": {
+          "app": {
+            "key_fields": [
+              5,
+              7
+            ],
+            "currency": [
+              0,
+              1
+            ],
+            "tax_lines": [
+              0,
+              2
+            ],
+            "tax_ids": [
+              0,
+              1
+            ],
+            "line_items": [
+              1,
+              1
+            ]
+          },
+          "proposed": {
+            "key_fields": [
+              7,
+              7
+            ],
+            "currency": [
+              1,
+              1
+            ],
+            "tax_lines": [
+              2,
+              2
+            ],
+            "tax_ids": [
+              1,
+              1
+            ],
+            "line_items": [
+              1,
+              1
+            ]
+          }
+        },
+        "UK, scan/photo": {
+          "app": {
+            "key_fields": [
+              15,
+              21
+            ],
+            "currency": [
+              0,
+              3
+            ],
+            "tax_lines": [
+              0,
+              6
+            ],
+            "tax_ids": [
+              0,
+              3
+            ],
+            "line_items": [
+              3,
+              3
+            ]
+          },
+          "proposed": {
+            "key_fields": [
+              21,
+              21
+            ],
+            "currency": [
+              3,
+              3
+            ],
+            "tax_lines": [
+              6,
+              6
+            ],
+            "tax_ids": [
+              3,
+              3
+            ],
+            "line_items": [
+              3,
+              3
+            ]
+          }
+        }
+      },
+      "causes": {
+        "Canada": {
+          "app": {
+            "ocr": 0,
+            "rules": 27
+          },
+          "proposed": {
+            "ocr": 0,
+            "rules": 0
+          }
+        },
+        "Germany held-out": {
+          "app": {
+            "ocr": 0,
+            "rules": 30
+          },
+          "proposed": {
+            "ocr": 2,
+            "rules": 6
+          }
+        },
+        "Germany": {
+          "app": {
+            "ocr": 0,
+            "rules": 48
+          },
+          "proposed": {
+            "ocr": 6,
+            "rules": 0
+          }
+        },
+        "India": {
+          "app": {
+            "ocr": 0,
+            "rules": 0
+          },
+          "proposed": {
+            "ocr": 0,
+            "rules": 0
+          }
+        },
+        "UK held-out": {
+          "app": {
+            "ocr": 0,
+            "rules": 16
+          },
+          "proposed": {
+            "ocr": 0,
+            "rules": 8
+          }
+        },
+        "UK": {
+          "app": {
+            "ocr": 0,
+            "rules": 24
+          },
+          "proposed": {
+            "ocr": 0,
+            "rules": 0
+          }
+        }
+      },
+      "speed": {
+        "digital_seconds_per_page": 0.0182,
+        "scan_seconds_per_page": 3.1837,
+        "scan_slowest_seconds": 4.58
+      },
+      "overall": {
+        "app": {
+          "key_fields": [
+            116,
+            183
+          ],
+          "currency": [
+            13,
+            27
+          ],
+          "tax_lines": [
+            9,
+            41
+          ],
+          "tax_ids": [
+            12,
+            37
+          ],
+          "line_items": [
+            19,
+            26
+          ],
+          "causes": {
+            "ocr": 0,
+            "rules": 145
+          }
+        },
+        "proposed": {
+          "key_fields": [
+            164,
+            183
+          ],
+          "currency": [
+            27,
+            27
+          ],
+          "tax_lines": [
+            41,
+            41
+          ],
+          "tax_ids": [
+            37,
+            37
+          ],
+          "line_items": [
+            23,
+            26
+          ],
+          "causes": {
+            "ocr": 8,
+            "rules": 14
+          }
+        }
+      },
+      "language": {
+        "langdetect": [
+          30,
+          30
+        ],
+        "lingua": [
+          30,
+          30
+        ]
+      }
+    },
+    "peak_ram_mb": 1905.2,
+    "model_load_seconds": 1.8
+  },
+  "multilingual": {
+    "label": "l2-multilingual",
+    "summary": {
+      "ocr": {
+        "Canada": {
+          "files": 4,
+          "char_accuracy": 0.9836,
+          "word_accuracy": 0.9826,
+          "accented_word_accuracy": null,
+          "must_read": [
+            22,
+            22
+          ],
+          "mean_confidence": 0.998,
+          "seconds_per_page": 3.0275
+        },
+        "Germany held-out": {
+          "files": 2,
+          "char_accuracy": 0.9246,
+          "word_accuracy": 0.9773,
+          "accented_word_accuracy": 1.0,
+          "must_read": [
+            20,
+            20
+          ],
+          "mean_confidence": 0.9949,
+          "seconds_per_page": 2.785
+        },
+        "Germany": {
+          "files": 3,
+          "char_accuracy": 0.9436,
+          "word_accuracy": 0.9257,
+          "accented_word_accuracy": 1.0,
+          "must_read": [
+            45,
+            45
+          ],
+          "mean_confidence": 0.996,
+          "seconds_per_page": 4.1967
+        },
+        "France": {
+          "files": 2,
+          "char_accuracy": 0.9793,
+          "word_accuracy": 0.9524,
+          "accented_word_accuracy": 0.9286,
+          "must_read": [
+            20,
+            22
+          ],
+          "mean_confidence": 0.9871,
+          "seconds_per_page": 3.285
+        },
+        "India": {
+          "files": 2,
+          "char_accuracy": 0.9846,
+          "word_accuracy": 0.982,
+          "accented_word_accuracy": null,
+          "must_read": [
+            6,
+            6
+          ],
+          "mean_confidence": 0.9941,
+          "seconds_per_page": 3.105
+        },
+        "UK held-out": {
+          "files": 3,
+          "char_accuracy": 0.9836,
+          "word_accuracy": 0.9762,
+          "accented_word_accuracy": null,
+          "must_read": [
+            15,
+            15
+          ],
+          "mean_confidence": 0.9972,
+          "seconds_per_page": 3.1467
+        },
+        "UK": {
+          "files": 3,
+          "char_accuracy": 0.9835,
+          "word_accuracy": 0.957,
+          "accented_word_accuracy": null,
+          "must_read": [
+            21,
+            21
+          ],
+          "mean_confidence": 0.9962,
+          "seconds_per_page": 3.72
+        }
+      },
+      "extraction": {
+        "Canada, digital PDF": {
+          "app": {
+            "key_fields": [
+              12,
+              14
+            ],
+            "currency": [
+              0,
+              2
+            ],
+            "tax_lines": [
+              0,
+              3
+            ],
+            "tax_ids": [
+              0,
+              2
+            ],
+            "line_items": [
+              2,
+              2
+            ]
+          },
+          "proposed": {
+            "key_fields": [
+              14,
+              14
+            ],
+            "currency": [
+              2,
+              2
+            ],
+            "tax_lines": [
+              3,
+              3
+            ],
+            "tax_ids": [
+              2,
+              2
+            ],
+            "line_items": [
+              2,
+              2
+            ]
+          }
+        },
+        "Canada, scan/photo": {
+          "app": {
+            "key_fields": [
+              24,
+              28
+            ],
+            "currency": [
+              0,
+              4
+            ],
+            "tax_lines": [
+              0,
+              6
+            ],
+            "tax_ids": [
+              0,
+              4
+            ],
+            "line_items": [
+              4,
+              4
+            ]
+          },
+          "proposed": {
+            "key_fields": [
+              28,
+              28
+            ],
+            "currency": [
+              4,
+              4
+            ],
+            "tax_lines": [
+              6,
+              6
+            ],
+            "tax_ids": [
+              3,
+              4
+            ],
+            "line_items": [
+              4,
+              4
+            ]
+          }
+        },
+        "Germany held-out, digital PDF": {
+          "app": {
+            "key_fields": [
+              0,
+              7
+            ],
+            "currency": [
+              1,
+              1
+            ],
+            "tax_lines": [
+              0,
+              1
+            ],
+            "tax_ids": [
+              0,
+              1
+            ],
+            "line_items": [
+              0,
+              1
+            ]
+          },
+          "proposed": {
+            "key_fields": [
+              6,
+              7
+            ],
+            "currency": [
+              1,
+              1
+            ],
+            "tax_lines": [
+              1,
+              1
+            ],
+            "tax_ids": [
+              1,
+              1
+            ],
+            "line_items": [
+              0,
+              1
+            ]
+          }
+        },
+        "Germany held-out, scan/photo": {
+          "app": {
+            "key_fields": [
+              0,
+              14
+            ],
+            "currency": [
+              2,
+              2
+            ],
+            "tax_lines": [
+              0,
+              2
+            ],
+            "tax_ids": [
+              0,
+              2
+            ],
+            "line_items": [
+              0,
+              2
+            ]
+          },
+          "proposed": {
+            "key_fields": [
+              12,
+              14
+            ],
+            "currency": [
+              2,
+              2
+            ],
+            "tax_lines": [
+              2,
+              2
+            ],
+            "tax_ids": [
+              2,
+              2
+            ],
+            "line_items": [
+              0,
+              2
+            ]
+          }
+        },
+        "Germany, digital PDF": {
+          "app": {
+            "key_fields": [
+              0,
+              7
+            ],
+            "currency": [
+              1,
+              1
+            ],
+            "tax_lines": [
+              0,
+              2
+            ],
+            "tax_ids": [
+              0,
+              2
+            ],
+            "line_items": [
+              0,
+              1
+            ]
+          },
+          "proposed": {
+            "key_fields": [
+              7,
+              7
+            ],
+            "currency": [
+              1,
+              1
+            ],
+            "tax_lines": [
+              2,
+              2
+            ],
+            "tax_ids": [
+              2,
+              2
+            ],
+            "line_items": [
+              1,
+              1
+            ]
+          }
+        },
+        "Germany, scan/photo": {
+          "app": {
+            "key_fields": [
+              0,
+              21
+            ],
+            "currency": [
+              3,
+              3
+            ],
+            "tax_lines": [
+              0,
+              6
+            ],
+            "tax_ids": [
+              0,
+              6
+            ],
+            "line_items": [
+              0,
+              3
+            ]
+          },
+          "proposed": {
+            "key_fields": [
+              19,
+              21
+            ],
+            "currency": [
+              3,
+              3
+            ],
+            "tax_lines": [
+              4,
+              6
+            ],
+            "tax_ids": [
+              5,
+              6
+            ],
+            "line_items": [
+              3,
+              3
+            ]
+          }
+        },
+        "India, digital PDF": {
+          "app": {
+            "key_fields": [
+              24,
+              24
+            ],
+            "currency": [
+              4,
+              4
+            ],
+            "tax_lines": [
+              5,
+              5
+            ],
+            "tax_ids": [
+              8,
+              8
+            ],
+            "line_items": [
+              3,
+              3
+            ]
+          },
+          "proposed": {
+            "key_fields": [
+              24,
+              24
+            ],
+            "currency": [
+              4,
+              4
+            ],
+            "tax_lines": [
+              5,
+              5
+            ],
+            "tax_ids": [
+              8,
+              8
+            ],
+            "line_items": [
+              3,
+              3
+            ]
+          }
+        },
+        "India, scan/photo": {
+          "app": {
+            "key_fields": [
+              10,
+              12
+            ],
+            "currency": [
+              2,
+              2
+            ],
+            "tax_lines": [
+              4,
+              4
+            ],
+            "tax_ids": [
+              4,
+              4
+            ],
+            "line_items": [
+              2,
+              2
+            ]
+          },
+          "proposed": {
+            "key_fields": [
+              12,
+              12
+            ],
+            "currency": [
+              2,
+              2
+            ],
+            "tax_lines": [
+              4,
+              4
+            ],
+            "tax_ids": [
+              4,
+              4
+            ],
+            "line_items": [
+              2,
+              2
+            ]
+          }
+        },
+        "UK held-out, digital PDF": {
+          "app": {
+            "key_fields": [
+              6,
+              7
+            ],
+            "currency": [
+              0,
+              1
+            ],
+            "tax_lines": [
+              0,
+              1
+            ],
+            "tax_ids": [
+              0,
+              1
+            ],
+            "line_items": [
+              1,
+              1
+            ]
+          },
+          "proposed": {
+            "key_fields": [
+              5,
+              7
+            ],
+            "currency": [
+              1,
+              1
+            ],
+            "tax_lines": [
+              1,
+              1
+            ],
+            "tax_ids": [
+              1,
+              1
+            ],
+            "line_items": [
+              1,
+              1
+            ]
+          }
+        },
+        "UK held-out, scan/photo": {
+          "app": {
+            "key_fields": [
+              15,
+              21
+            ],
+            "currency": [
+              0,
+              3
+            ],
+            "tax_lines": [
+              0,
+              3
+            ],
+            "tax_ids": [
+              0,
+              3
+            ],
+            "line_items": [
+              0,
+              3
+            ]
+          },
+          "proposed": {
+            "key_fields": [
+              15,
+              21
+            ],
+            "currency": [
+              3,
+              3
+            ],
+            "tax_lines": [
+              3,
+              3
+            ],
+            "tax_ids": [
+              3,
+              3
+            ],
+            "line_items": [
+              3,
+              3
+            ]
+          }
+        },
+        "UK, digital PDF": {
+          "app": {
+            "key_fields": [
+              5,
+              7
+            ],
+            "currency": [
+              0,
+              1
+            ],
+            "tax_lines": [
+              0,
+              2
+            ],
+            "tax_ids": [
+              0,
+              1
+            ],
+            "line_items": [
+              1,
+              1
+            ]
+          },
+          "proposed": {
+            "key_fields": [
+              7,
+              7
+            ],
+            "currency": [
+              1,
+              1
+            ],
+            "tax_lines": [
+              2,
+              2
+            ],
+            "tax_ids": [
+              1,
+              1
+            ],
+            "line_items": [
+              1,
+              1
+            ]
+          }
+        },
+        "UK, scan/photo": {
+          "app": {
+            "key_fields": [
+              15,
+              21
+            ],
+            "currency": [
+              0,
+              3
+            ],
+            "tax_lines": [
+              0,
+              6
+            ],
+            "tax_ids": [
+              0,
+              3
+            ],
+            "line_items": [
+              3,
+              3
+            ]
+          },
+          "proposed": {
+            "key_fields": [
+              19,
+              21
+            ],
+            "currency": [
+              3,
+              3
+            ],
+            "tax_lines": [
+              6,
+              6
+            ],
+            "tax_ids": [
+              3,
+              3
+            ],
+            "line_items": [
+              3,
+              3
+            ]
+          }
+        }
+      },
+      "causes": {
+        "Canada": {
+          "app": {
+            "ocr": 0,
+            "rules": 27
+          },
+          "proposed": {
+            "ocr": 1,
+            "rules": 0
+          }
+        },
+        "Germany held-out": {
+          "app": {
+            "ocr": 0,
+            "rules": 30
+          },
+          "proposed": {
+            "ocr": 0,
+            "rules": 6
+          }
+        },
+        "Germany": {
+          "app": {
+            "ocr": 0,
+            "rules": 48
+          },
+          "proposed": {
+            "ocr": 5,
+            "rules": 0
+          }
+        },
+        "India": {
+          "app": {
+            "ocr": 2,
+            "rules": 0
+          },
+          "proposed": {
+            "ocr": 0,
+            "rules": 0
+          }
+        },
+        "UK held-out": {
+          "app": {
+            "ocr": 6,
+            "rules": 16
+          },
+          "proposed": {
+            "ocr": 0,
+            "rules": 8
+          }
+        },
+        "UK": {
+          "app": {
+            "ocr": 0,
+            "rules": 24
+          },
+          "proposed": {
+            "ocr": 2,
+            "rules": 0
+          }
+        }
+      },
+      "speed": {
+        "digital_seconds_per_page": 0.0191,
+        "scan_seconds_per_page": 3.35,
+        "scan_slowest_seconds": 4.3
+      },
+      "overall": {
+        "app": {
+          "key_fields": [
+            111,
+            183
+          ],
+          "currency": [
+            13,
+            27
+          ],
+          "tax_lines": [
+            9,
+            41
+          ],
+          "tax_ids": [
+            12,
+            37
+          ],
+          "line_items": [
+            16,
+            26
+          ],
+          "causes": {
+            "ocr": 8,
+            "rules": 145
+          }
+        },
+        "proposed": {
+          "key_fields": [
+            168,
+            183
+          ],
+          "currency": [
+            27,
+            27
+          ],
+          "tax_lines": [
+            39,
+            41
+          ],
+          "tax_ids": [
+            35,
+            37
+          ],
+          "line_items": [
+            23,
+            26
+          ],
+          "causes": {
+            "ocr": 8,
+            "rules": 14
+          }
+        }
+      },
+      "language": {
+        "langdetect": [
+          30,
+          30
+        ],
+        "lingua": [
+          30,
+          30
+        ]
+      }
+    },
+    "peak_ram_mb": 1919.0,
+    "model_load_seconds": 1.6
+  },
+  "combined": {
+    "label": "l2-combined",
+    "summary": {
+      "ocr": {
+        "Canada": {
+          "files": 4,
+          "char_accuracy": 0.9824,
+          "word_accuracy": 0.9926,
+          "accented_word_accuracy": null,
+          "must_read": [
+            22,
+            22
+          ],
+          "mean_confidence": 0.9982,
+          "seconds_per_page": 4.9025
+        },
+        "Germany held-out": {
+          "files": 2,
+          "char_accuracy": 0.919,
+          "word_accuracy": 0.9659,
+          "accented_word_accuracy": 0.9375,
+          "must_read": [
+            19,
+            20
+          ],
+          "mean_confidence": 0.9876,
+          "seconds_per_page": 4.02
+        },
+        "Germany": {
+          "files": 3,
+          "char_accuracy": 0.9517,
+          "word_accuracy": 0.9641,
+          "accented_word_accuracy": 1.0,
+          "must_read": [
+            45,
+            45
+          ],
+          "mean_confidence": 0.9972,
+          "seconds_per_page": 5.39
+        },
+        "France": {
+          "files": 2,
+          "char_accuracy": 0.9808,
+          "word_accuracy": 0.9667,
+          "accented_word_accuracy": 0.9286,
+          "must_read": [
+            20,
+            22
+          ],
+          "mean_confidence": 0.9964,
+          "seconds_per_page": 4.8
+        },
+        "India": {
+          "files": 2,
+          "char_accuracy": 0.9866,
+          "word_accuracy": 0.991,
+          "accented_word_accuracy": null,
+          "must_read": [
+            6,
+            6
+          ],
+          "mean_confidence": 0.995,
+          "seconds_per_page": 4.995
+        },
+        "UK held-out": {
+          "files": 3,
+          "char_accuracy": 0.9819,
+          "word_accuracy": 0.9762,
+          "accented_word_accuracy": null,
+          "must_read": [
+            15,
+            15
+          ],
+          "mean_confidence": 0.9947,
+          "seconds_per_page": 4.69
+        },
+        "UK": {
+          "files": 3,
+          "char_accuracy": 0.9878,
+          "word_accuracy": 0.9866,
+          "accented_word_accuracy": null,
+          "must_read": [
+            21,
+            21
+          ],
+          "mean_confidence": 0.9977,
+          "seconds_per_page": 5.7233
+        }
+      },
+      "extraction": {
+        "Canada, digital PDF": {
+          "app": {
+            "key_fields": [
+              12,
+              14
+            ],
+            "currency": [
+              0,
+              2
+            ],
+            "tax_lines": [
+              0,
+              3
+            ],
+            "tax_ids": [
+              0,
+              2
+            ],
+            "line_items": [
+              2,
+              2
+            ]
+          },
+          "proposed": {
+            "key_fields": [
+              14,
+              14
+            ],
+            "currency": [
+              2,
+              2
+            ],
+            "tax_lines": [
+              3,
+              3
+            ],
+            "tax_ids": [
+              2,
+              2
+            ],
+            "line_items": [
+              2,
+              2
+            ]
+          }
+        },
+        "Canada, scan/photo": {
+          "app": {
+            "key_fields": [
+              24,
+              28
+            ],
+            "currency": [
+              0,
+              4
+            ],
+            "tax_lines": [
+              0,
+              6
+            ],
+            "tax_ids": [
+              0,
+              4
+            ],
+            "line_items": [
+              4,
+              4
+            ]
+          },
+          "proposed": {
+            "key_fields": [
+              28,
+              28
+            ],
+            "currency": [
+              4,
+              4
+            ],
+            "tax_lines": [
+              6,
+              6
+            ],
+            "tax_ids": [
+              4,
+              4
+            ],
+            "line_items": [
+              4,
+              4
+            ]
+          }
+        },
+        "Germany held-out, digital PDF": {
+          "app": {
+            "key_fields": [
+              0,
+              7
+            ],
+            "currency": [
+              1,
+              1
+            ],
+            "tax_lines": [
+              0,
+              1
+            ],
+            "tax_ids": [
+              0,
+              1
+            ],
+            "line_items": [
+              0,
+              1
+            ]
+          },
+          "proposed": {
+            "key_fields": [
+              6,
+              7
+            ],
+            "currency": [
+              1,
+              1
+            ],
+            "tax_lines": [
+              1,
+              1
+            ],
+            "tax_ids": [
+              1,
+              1
+            ],
+            "line_items": [
+              0,
+              1
+            ]
+          }
+        },
+        "Germany held-out, scan/photo": {
+          "app": {
+            "key_fields": [
+              0,
+              14
+            ],
+            "currency": [
+              2,
+              2
+            ],
+            "tax_lines": [
+              0,
+              2
+            ],
+            "tax_ids": [
+              0,
+              2
+            ],
+            "line_items": [
+              0,
+              2
+            ]
+          },
+          "proposed": {
+            "key_fields": [
+              12,
+              14
+            ],
+            "currency": [
+              2,
+              2
+            ],
+            "tax_lines": [
+              2,
+              2
+            ],
+            "tax_ids": [
+              2,
+              2
+            ],
+            "line_items": [
+              0,
+              2
+            ]
+          }
+        },
+        "Germany, digital PDF": {
+          "app": {
+            "key_fields": [
+              0,
+              7
+            ],
+            "currency": [
+              1,
+              1
+            ],
+            "tax_lines": [
+              0,
+              2
+            ],
+            "tax_ids": [
+              0,
+              2
+            ],
+            "line_items": [
+              0,
+              1
+            ]
+          },
+          "proposed": {
+            "key_fields": [
+              7,
+              7
+            ],
+            "currency": [
+              1,
+              1
+            ],
+            "tax_lines": [
+              2,
+              2
+            ],
+            "tax_ids": [
+              2,
+              2
+            ],
+            "line_items": [
+              1,
+              1
+            ]
+          }
+        },
+        "Germany, scan/photo": {
+          "app": {
+            "key_fields": [
+              0,
+              21
+            ],
+            "currency": [
+              3,
+              3
+            ],
+            "tax_lines": [
+              0,
+              6
+            ],
+            "tax_ids": [
+              0,
+              6
+            ],
+            "line_items": [
+              0,
+              3
+            ]
+          },
+          "proposed": {
+            "key_fields": [
+              21,
+              21
+            ],
+            "currency": [
+              3,
+              3
+            ],
+            "tax_lines": [
+              6,
+              6
+            ],
+            "tax_ids": [
+              6,
+              6
+            ],
+            "line_items": [
+              3,
+              3
+            ]
+          }
+        },
+        "India, digital PDF": {
+          "app": {
+            "key_fields": [
+              24,
+              24
+            ],
+            "currency": [
+              4,
+              4
+            ],
+            "tax_lines": [
+              5,
+              5
+            ],
+            "tax_ids": [
+              8,
+              8
+            ],
+            "line_items": [
+              3,
+              3
+            ]
+          },
+          "proposed": {
+            "key_fields": [
+              24,
+              24
+            ],
+            "currency": [
+              4,
+              4
+            ],
+            "tax_lines": [
+              5,
+              5
+            ],
+            "tax_ids": [
+              8,
+              8
+            ],
+            "line_items": [
+              3,
+              3
+            ]
+          }
+        },
+        "India, scan/photo": {
+          "app": {
+            "key_fields": [
+              12,
+              12
+            ],
+            "currency": [
+              2,
+              2
+            ],
+            "tax_lines": [
+              4,
+              4
+            ],
+            "tax_ids": [
+              4,
+              4
+            ],
+            "line_items": [
+              2,
+              2
+            ]
+          },
+          "proposed": {
+            "key_fields": [
+              12,
+              12
+            ],
+            "currency": [
+              2,
+              2
+            ],
+            "tax_lines": [
+              4,
+              4
+            ],
+            "tax_ids": [
+              4,
+              4
+            ],
+            "line_items": [
+              2,
+              2
+            ]
+          }
+        },
+        "UK held-out, digital PDF": {
+          "app": {
+            "key_fields": [
+              6,
+              7
+            ],
+            "currency": [
+              0,
+              1
+            ],
+            "tax_lines": [
+              0,
+              1
+            ],
+            "tax_ids": [
+              0,
+              1
+            ],
+            "line_items": [
+              1,
+              1
+            ]
+          },
+          "proposed": {
+            "key_fields": [
+              5,
+              7
+            ],
+            "currency": [
+              1,
+              1
+            ],
+            "tax_lines": [
+              1,
+              1
+            ],
+            "tax_ids": [
+              1,
+              1
+            ],
+            "line_items": [
+              1,
+              1
+            ]
+          }
+        },
+        "UK held-out, scan/photo": {
+          "app": {
+            "key_fields": [
+              18,
+              21
+            ],
+            "currency": [
+              0,
+              3
+            ],
+            "tax_lines": [
+              0,
+              3
+            ],
+            "tax_ids": [
+              0,
+              3
+            ],
+            "line_items": [
+              3,
+              3
+            ]
+          },
+          "proposed": {
+            "key_fields": [
+              15,
+              21
+            ],
+            "currency": [
+              3,
+              3
+            ],
+            "tax_lines": [
+              3,
+              3
+            ],
+            "tax_ids": [
+              3,
+              3
+            ],
+            "line_items": [
+              3,
+              3
+            ]
+          }
+        },
+        "UK, digital PDF": {
+          "app": {
+            "key_fields": [
+              5,
+              7
+            ],
+            "currency": [
+              0,
+              1
+            ],
+            "tax_lines": [
+              0,
+              2
+            ],
+            "tax_ids": [
+              0,
+              1
+            ],
+            "line_items": [
+              1,
+              1
+            ]
+          },
+          "proposed": {
+            "key_fields": [
+              7,
+              7
+            ],
+            "currency": [
+              1,
+              1
+            ],
+            "tax_lines": [
+              2,
+              2
+            ],
+            "tax_ids": [
+              1,
+              1
+            ],
+            "line_items": [
+              1,
+              1
+            ]
+          }
+        },
+        "UK, scan/photo": {
+          "app": {
+            "key_fields": [
+              15,
+              21
+            ],
+            "currency": [
+              0,
+              3
+            ],
+            "tax_lines": [
+              0,
+              6
+            ],
+            "tax_ids": [
+              0,
+              3
+            ],
+            "line_items": [
+              3,
+              3
+            ]
+          },
+          "proposed": {
+            "key_fields": [
+              21,
+              21
+            ],
+            "currency": [
+              3,
+              3
+            ],
+            "tax_lines": [
+              6,
+              6
+            ],
+            "tax_ids": [
+              3,
+              3
+            ],
+            "line_items": [
+              3,
+              3
+            ]
+          }
+        }
+      },
+      "causes": {
+        "Canada": {
+          "app": {
+            "ocr": 0,
+            "rules": 27
+          },
+          "proposed": {
+            "ocr": 0,
+            "rules": 0
+          }
+        },
+        "Germany held-out": {
+          "app": {
+            "ocr": 0,
+            "rules": 30
+          },
+          "proposed": {
+            "ocr": 0,
+            "rules": 6
+          }
+        },
+        "Germany": {
+          "app": {
+            "ocr": 0,
+            "rules": 48
+          },
+          "proposed": {
+            "ocr": 0,
+            "rules": 0
+          }
+        },
+        "India": {
+          "app": {
+            "ocr": 0,
+            "rules": 0
+          },
+          "proposed": {
+            "ocr": 0,
+            "rules": 0
+          }
+        },
+        "UK held-out": {
+          "app": {
+            "ocr": 0,
+            "rules": 16
+          },
+          "proposed": {
+            "ocr": 0,
+            "rules": 8
+          }
+        },
+        "UK": {
+          "app": {
+            "ocr": 0,
+            "rules": 24
+          },
+          "proposed": {
+            "ocr": 0,
+            "rules": 0
+          }
+        }
+      },
+      "speed": {
+        "digital_seconds_per_page": 0.0145,
+        "scan_seconds_per_page": 4.9816,
+        "scan_slowest_seconds": 6.48
+      },
+      "overall": {
+        "app": {
+          "key_fields": [
+            116,
+            183
+          ],
+          "currency": [
+            13,
+            27
+          ],
+          "tax_lines": [
+            9,
+            41
+          ],
+          "tax_ids": [
+            12,
+            37
+          ],
+          "line_items": [
+            19,
+            26
+          ],
+          "causes": {
+            "ocr": 0,
+            "rules": 145
+          }
+        },
+        "proposed": {
+          "key_fields": [
+            172,
+            183
+          ],
+          "currency": [
+            27,
+            27
+          ],
+          "tax_lines": [
+            41,
+            41
+          ],
+          "tax_ids": [
+            37,
+            37
+          ],
+          "line_items": [
+            23,
+            26
+          ],
+          "causes": {
+            "ocr": 0,
+            "rules": 14
+          }
+        }
+      },
+      "language": {
+        "langdetect": [
+          30,
+          30
+        ],
+        "lingua": [
+          30,
+          30
+        ]
+      }
+    },
+    "peak_ram_mb": 2498.2,
+    "model_load_seconds": 2.5
+  },
+  "by-language": {
+    "label": "l2-by-language",
+    "summary": {
+      "ocr": {
+        "Canada": {
+          "files": 4,
+          "char_accuracy": 0.9824,
+          "word_accuracy": 0.9926,
+          "accented_word_accuracy": null,
+          "must_read": [
+            22,
+            22
+          ],
+          "mean_confidence": 0.9982,
+          "seconds_per_page": 2.76
+        },
+        "Germany held-out": {
+          "files": 2,
+          "char_accuracy": 0.919,
+          "word_accuracy": 0.9659,
+          "accented_word_accuracy": 0.9375,
+          "must_read": [
+            19,
+            20
+          ],
+          "mean_confidence": 0.9876,
+          "seconds_per_page": 4.11
+        },
+        "Germany": {
+          "files": 3,
+          "char_accuracy": 0.9517,
+          "word_accuracy": 0.9641,
+          "accented_word_accuracy": 1.0,
+          "must_read": [
+            45,
+            45
+          ],
+          "mean_confidence": 0.9972,
+          "seconds_per_page": 5.3833
+        },
+        "France": {
+          "files": 2,
+          "char_accuracy": 0.9808,
+          "word_accuracy": 0.9667,
+          "accented_word_accuracy": 0.9286,
+          "must_read": [
+            20,
+            22
+          ],
+          "mean_confidence": 0.9964,
+          "seconds_per_page": 2.785
+        },
+        "India": {
+          "files": 2,
+          "char_accuracy": 0.9866,
+          "word_accuracy": 0.991,
+          "accented_word_accuracy": null,
+          "must_read": [
+            6,
+            6
+          ],
+          "mean_confidence": 0.995,
+          "seconds_per_page": 2.865
+        },
+        "UK held-out": {
+          "files": 3,
+          "char_accuracy": 0.9819,
+          "word_accuracy": 0.9762,
+          "accented_word_accuracy": null,
+          "must_read": [
+            15,
+            15
+          ],
+          "mean_confidence": 0.9947,
+          "seconds_per_page": 2.6067
+        },
+        "UK": {
+          "files": 3,
+          "char_accuracy": 0.9878,
+          "word_accuracy": 0.9866,
+          "accented_word_accuracy": null,
+          "must_read": [
+            21,
+            21
+          ],
+          "mean_confidence": 0.9977,
+          "seconds_per_page": 3.4133
+        }
+      },
+      "extraction": {
+        "Canada, digital PDF": {
+          "app": {
+            "key_fields": [
+              12,
+              14
+            ],
+            "currency": [
+              0,
+              2
+            ],
+            "tax_lines": [
+              0,
+              3
+            ],
+            "tax_ids": [
+              0,
+              2
+            ],
+            "line_items": [
+              2,
+              2
+            ]
+          },
+          "proposed": {
+            "key_fields": [
+              14,
+              14
+            ],
+            "currency": [
+              2,
+              2
+            ],
+            "tax_lines": [
+              3,
+              3
+            ],
+            "tax_ids": [
+              2,
+              2
+            ],
+            "line_items": [
+              2,
+              2
+            ]
+          }
+        },
+        "Canada, scan/photo": {
+          "app": {
+            "key_fields": [
+              24,
+              28
+            ],
+            "currency": [
+              0,
+              4
+            ],
+            "tax_lines": [
+              0,
+              6
+            ],
+            "tax_ids": [
+              0,
+              4
+            ],
+            "line_items": [
+              4,
+              4
+            ]
+          },
+          "proposed": {
+            "key_fields": [
+              28,
+              28
+            ],
+            "currency": [
+              4,
+              4
+            ],
+            "tax_lines": [
+              6,
+              6
+            ],
+            "tax_ids": [
+              4,
+              4
+            ],
+            "line_items": [
+              4,
+              4
+            ]
+          }
+        },
+        "Germany held-out, digital PDF": {
+          "app": {
+            "key_fields": [
+              0,
+              7
+            ],
+            "currency": [
+              1,
+              1
+            ],
+            "tax_lines": [
+              0,
+              1
+            ],
+            "tax_ids": [
+              0,
+              1
+            ],
+            "line_items": [
+              0,
+              1
+            ]
+          },
+          "proposed": {
+            "key_fields": [
+              6,
+              7
+            ],
+            "currency": [
+              1,
+              1
+            ],
+            "tax_lines": [
+              1,
+              1
+            ],
+            "tax_ids": [
+              1,
+              1
+            ],
+            "line_items": [
+              0,
+              1
+            ]
+          }
+        },
+        "Germany held-out, scan/photo": {
+          "app": {
+            "key_fields": [
+              0,
+              14
+            ],
+            "currency": [
+              2,
+              2
+            ],
+            "tax_lines": [
+              0,
+              2
+            ],
+            "tax_ids": [
+              0,
+              2
+            ],
+            "line_items": [
+              0,
+              2
+            ]
+          },
+          "proposed": {
+            "key_fields": [
+              12,
+              14
+            ],
+            "currency": [
+              2,
+              2
+            ],
+            "tax_lines": [
+              2,
+              2
+            ],
+            "tax_ids": [
+              2,
+              2
+            ],
+            "line_items": [
+              0,
+              2
+            ]
+          }
+        },
+        "Germany, digital PDF": {
+          "app": {
+            "key_fields": [
+              0,
+              7
+            ],
+            "currency": [
+              1,
+              1
+            ],
+            "tax_lines": [
+              0,
+              2
+            ],
+            "tax_ids": [
+              0,
+              2
+            ],
+            "line_items": [
+              0,
+              1
+            ]
+          },
+          "proposed": {
+            "key_fields": [
+              7,
+              7
+            ],
+            "currency": [
+              1,
+              1
+            ],
+            "tax_lines": [
+              2,
+              2
+            ],
+            "tax_ids": [
+              2,
+              2
+            ],
+            "line_items": [
+              1,
+              1
+            ]
+          }
+        },
+        "Germany, scan/photo": {
+          "app": {
+            "key_fields": [
+              0,
+              21
+            ],
+            "currency": [
+              3,
+              3
+            ],
+            "tax_lines": [
+              0,
+              6
+            ],
+            "tax_ids": [
+              0,
+              6
+            ],
+            "line_items": [
+              0,
+              3
+            ]
+          },
+          "proposed": {
+            "key_fields": [
+              21,
+              21
+            ],
+            "currency": [
+              3,
+              3
+            ],
+            "tax_lines": [
+              6,
+              6
+            ],
+            "tax_ids": [
+              6,
+              6
+            ],
+            "line_items": [
+              3,
+              3
+            ]
+          }
+        },
+        "India, digital PDF": {
+          "app": {
+            "key_fields": [
+              24,
+              24
+            ],
+            "currency": [
+              4,
+              4
+            ],
+            "tax_lines": [
+              5,
+              5
+            ],
+            "tax_ids": [
+              8,
+              8
+            ],
+            "line_items": [
+              3,
+              3
+            ]
+          },
+          "proposed": {
+            "key_fields": [
+              24,
+              24
+            ],
+            "currency": [
+              4,
+              4
+            ],
+            "tax_lines": [
+              5,
+              5
+            ],
+            "tax_ids": [
+              8,
+              8
+            ],
+            "line_items": [
+              3,
+              3
+            ]
+          }
+        },
+        "India, scan/photo": {
+          "app": {
+            "key_fields": [
+              12,
+              12
+            ],
+            "currency": [
+              2,
+              2
+            ],
+            "tax_lines": [
+              4,
+              4
+            ],
+            "tax_ids": [
+              4,
+              4
+            ],
+            "line_items": [
+              2,
+              2
+            ]
+          },
+          "proposed": {
+            "key_fields": [
+              12,
+              12
+            ],
+            "currency": [
+              2,
+              2
+            ],
+            "tax_lines": [
+              4,
+              4
+            ],
+            "tax_ids": [
+              4,
+              4
+            ],
+            "line_items": [
+              2,
+              2
+            ]
+          }
+        },
+        "UK held-out, digital PDF": {
+          "app": {
+            "key_fields": [
+              6,
+              7
+            ],
+            "currency": [
+              0,
+              1
+            ],
+            "tax_lines": [
+              0,
+              1
+            ],
+            "tax_ids": [
+              0,
+              1
+            ],
+            "line_items": [
+              1,
+              1
+            ]
+          },
+          "proposed": {
+            "key_fields": [
+              5,
+              7
+            ],
+            "currency": [
+              1,
+              1
+            ],
+            "tax_lines": [
+              1,
+              1
+            ],
+            "tax_ids": [
+              1,
+              1
+            ],
+            "line_items": [
+              1,
+              1
+            ]
+          }
+        },
+        "UK held-out, scan/photo": {
+          "app": {
+            "key_fields": [
+              18,
+              21
+            ],
+            "currency": [
+              0,
+              3
+            ],
+            "tax_lines": [
+              0,
+              3
+            ],
+            "tax_ids": [
+              0,
+              3
+            ],
+            "line_items": [
+              3,
+              3
+            ]
+          },
+          "proposed": {
+            "key_fields": [
+              15,
+              21
+            ],
+            "currency": [
+              3,
+              3
+            ],
+            "tax_lines": [
+              3,
+              3
+            ],
+            "tax_ids": [
+              3,
+              3
+            ],
+            "line_items": [
+              3,
+              3
+            ]
+          }
+        },
+        "UK, digital PDF": {
+          "app": {
+            "key_fields": [
+              5,
+              7
+            ],
+            "currency": [
+              0,
+              1
+            ],
+            "tax_lines": [
+              0,
+              2
+            ],
+            "tax_ids": [
+              0,
+              1
+            ],
+            "line_items": [
+              1,
+              1
+            ]
+          },
+          "proposed": {
+            "key_fields": [
+              7,
+              7
+            ],
+            "currency": [
+              1,
+              1
+            ],
+            "tax_lines": [
+              2,
+              2
+            ],
+            "tax_ids": [
+              1,
+              1
+            ],
+            "line_items": [
+              1,
+              1
+            ]
+          }
+        },
+        "UK, scan/photo": {
+          "app": {
+            "key_fields": [
+              15,
+              21
+            ],
+            "currency": [
+              0,
+              3
+            ],
+            "tax_lines": [
+              0,
+              6
+            ],
+            "tax_ids": [
+              0,
+              3
+            ],
+            "line_items": [
+              3,
+              3
+            ]
+          },
+          "proposed": {
+            "key_fields": [
+              21,
+              21
+            ],
+            "currency": [
+              3,
+              3
+            ],
+            "tax_lines": [
+              6,
+              6
+            ],
+            "tax_ids": [
+              3,
+              3
+            ],
+            "line_items": [
+              3,
+              3
+            ]
+          }
+        }
+      },
+      "causes": {
+        "Canada": {
+          "app": {
+            "ocr": 0,
+            "rules": 27
+          },
+          "proposed": {
+            "ocr": 0,
+            "rules": 0
+          }
+        },
+        "Germany held-out": {
+          "app": {
+            "ocr": 0,
+            "rules": 30
+          },
+          "proposed": {
+            "ocr": 0,
+            "rules": 6
+          }
+        },
+        "Germany": {
+          "app": {
+            "ocr": 0,
+            "rules": 48
+          },
+          "proposed": {
+            "ocr": 0,
+            "rules": 0
+          }
+        },
+        "India": {
+          "app": {
+            "ocr": 0,
+            "rules": 0
+          },
+          "proposed": {
+            "ocr": 0,
+            "rules": 0
+          }
+        },
+        "UK held-out": {
+          "app": {
+            "ocr": 0,
+            "rules": 16
+          },
+          "proposed": {
+            "ocr": 0,
+            "rules": 8
+          }
+        },
+        "UK": {
+          "app": {
+            "ocr": 0,
+            "rules": 24
+          },
+          "proposed": {
+            "ocr": 0,
+            "rules": 0
+          }
+        }
+      },
+      "speed": {
+        "digital_seconds_per_page": 0.0218,
+        "scan_seconds_per_page": 3.4089,
+        "scan_slowest_seconds": 5.64
+      },
+      "overall": {
+        "app": {
+          "key_fields": [
+            116,
+            183
+          ],
+          "currency": [
+            13,
+            27
+          ],
+          "tax_lines": [
+            9,
+            41
+          ],
+          "tax_ids": [
+            12,
+            37
+          ],
+          "line_items": [
+            19,
+            26
+          ],
+          "causes": {
+            "ocr": 0,
+            "rules": 145
+          }
+        },
+        "proposed": {
+          "key_fields": [
+            172,
+            183
+          ],
+          "currency": [
+            27,
+            27
+          ],
+          "tax_lines": [
+            41,
+            41
+          ],
+          "tax_ids": [
+            37,
+            37
+          ],
+          "line_items": [
+            23,
+            26
+          ],
+          "causes": {
+            "ocr": 0,
+            "rules": 14
+          }
+        }
+      },
+      "language": {
+        "langdetect": [
+          30,
+          30
+        ],
+        "lingua": [
+          30,
+          30
+        ]
+      }
+    },
+    "peak_ram_mb": 2456.1,
+    "model_load_seconds": 2.4
+  }
+}

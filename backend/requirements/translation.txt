@@ -1,0 +1,7 @@
+# OPTIONAL (L5): offline German -> English translation of item descriptions.
+# The app works fully without it. Install:  pip install -r requirements\translation.txt
+# Then download the model once:            python manage.py download_translation_model
+# CTranslate2 (MIT) runs the Argos Translate model; SentencePiece (Apache-2.0) splits words.
+# No PyTorch. Nothing is sent anywhere: translation runs on your PC.
+ctranslate2>=4.5,<5
+sentencepiece>=0.2,<0.3

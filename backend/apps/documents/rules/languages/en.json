@@ -1,0 +1,77 @@
+{
+  "_help": "English label words. Each entry is a pattern (regular expression, lower case). A label printed on the invoice is matched against these. Add a new wording on a new line; keep the quotes and commas. The language is only a hint: labels of ALL language files are always used.",
+  "language": "en",
+  "name": "English",
+  "fields": {
+    "against_invoice": ["^(against|ref(erence)?\\s+invoice|against\\s+(inv|invoice|bill))"],
+    "due_date": ["^(due\\s*date|payment\\s*due|due\\s*on|due)$", "^payment\\s+due\\s+date$"],
+    "number": [
+      "^(tax\\s+|vat\\s+)?(invoice|inv|bill|receipt|rcpt|voucher|document|doc)\\s*(no|number|num|#)\\b",
+      "^(invoice|inv|bill|receipt)\\s*#",
+      "^(invoice|bill|receipt)$"
+    ],
+    "date": [
+      "^((tax\\s+|vat\\s+)?(invoice|inv|bill|receipt|rcpt|voucher|payment)\\s*)?(date|dated|dt)$",
+      "^date\\s+of\\s+(issue|invoice)$",
+      "^issue\\s+date$",
+      "^(tax\\s+point|supply)\\s+date$"
+    ],
+    "place_of_supply": ["^place\\s*of\\s*supply"],
+    "payment_mode": ["^(payment\\s*mode|mode\\s*of\\s*payment|paid\\s*(by|via)|payment\\s*method)"],
+    "payment_reference": ["(utr|reference|ref\\s*no|transaction\\s*(id|no)|txn|cheque\\s*no|chq\\s*no|neft|rtgs|imps)"],
+    "taxable_value": [
+      "^(total\\s+)?(taxable\\s*(value|amount|amt)|sub\\s*-?\\s*total|amount\\s+before\\s+tax)",
+      "^net\\s+(total|amount)$",
+      "^total\\s+\\(?(net|excl(uding)?\\.?\\s+(vat|tax|gst))\\)?$",
+      "^total\\s+excl"
+    ],
+    "cgst": ["^(total\\s+)?cgst\\b"],
+    "sgst": ["^(total\\s+)?(sgst|utgst)\\b"],
+    "igst": ["^(total\\s+)?igst\\b"],
+    "cess": ["^(total\\s+)?cess\\b"],
+    "round_off": ["^round(ed|ing)?\\s*(off|of)?\\b"],
+    "total": [
+      "^(grand\\s+total|total\\s+amount|invoice\\s+(total|value|amount)|total\\s+invoice\\s+(value|amount)|net\\s+payable|amount\\s+(payable|due|received|paid)|total\\s+payable|total\\s+due|balance\\s+due|total(\\s+inr|\\s+rs|\\s+[a-z]{3})?$|amount$)",
+      "^total\\s+\\(?(gross|incl(uding)?\\.?\\s+(vat|tax|gst|hst))\\)?$",
+      "^total\\s+incl"
+    ]
+  },
+  "total_rank": [
+    ["^grand\\s+total", 5],
+    ["^amount\\s+(received|paid)", 5],
+    ["^(total\\s+invoice|invoice\\s+(total|value|amount))", 4],
+    ["^total\\s+\\(?(gross|incl)", 4],
+    ["^(net\\s+payable|total\\s+payable|total\\s+due|amount\\s+payable|balance\\s+due|amount\\s+due)", 3],
+    ["^total\\s+amount", 2]
+  ],
+  "buyer_labels": [
+    "bill(ed)?\\s*to", "buyer", "customer", "consignee", "ship(ped)?\\s*to", "sold\\s*to", "invoice\\s*to",
+    "received\\s*from", "recipient", "details\\s+of\\s+(receiver|buyer)", "party", "client"
+  ],
+  "title_words": [
+    "tax\\s+invoice", "vat\\s+invoice", "proforma\\s+invoice", "invoice", "bill\\s+of\\s+supply", "payment\\s+receipt",
+    "receipt", "credit\\s+note", "debit\\s+note", "original\\s+for\\s+recipient", "duplicate\\s+for\\s+transporter",
+    "triplicate\\s+for\\s+supplier", "original", "duplicate"
+  ],
+  "receipt_words": ["payment\\s+receipt", "receipt", "payment\\s+advice", "payment\\s+confirmation"],
+  "invoice_words": ["invoice", "bill\\s+of\\s+supply"],
+  "columns": {
+    "description": ["(description|particular|item|product|goods|service|details)"],
+    "hsn": ["(hsn|sac)"],
+    "qty": ["^(qty|quantity|nos|units?|hours|hrs)\\b"],
+    "rate": ["^(rate|price|unit\\s*price|mrp|unit\\s*cost)"],
+    "gst_rate": ["(gst\\s*%|gst\\s*rate|tax\\s*%|tax\\s*rate|vat\\s*%|vat\\s*rate|^%$|^gst$|^vat$)"],
+    "amount": ["(amount|amt|total|value|net)"]
+  },
+  "header_words": [
+    "#", "s.no", "sno", "sr", "no", "sl", "description", "particulars", "item", "items", "product", "goods",
+    "services", "hsn", "sac", "hsn/sac", "qty", "quantity", "uom", "unit", "units", "rate", "price", "mrp", "gst",
+    "gst%", "%", "tax", "taxable", "cgst", "sgst", "igst", "disc", "discount", "amount", "amt", "total", "value",
+    "vat", "vat%", "hours", "hrs", "net", "cost"
+  ],
+  "months": {
+    "jan": 1, "january": 1, "feb": 2, "february": 2, "mar": 3, "march": 3, "apr": 4, "april": 4, "may": 5,
+    "jun": 6, "june": 6, "jul": 7, "july": 7, "aug": 8, "august": 8, "sep": 9, "sept": 9, "september": 9,
+    "oct": 10, "october": 10, "nov": 11, "november": 11, "dec": 12, "december": 12
+  }
+}
